@@ -1,0 +1,317 @@
+{
+  "config": {
+    "dataset_sha256": "540c3ccee0e6e6b917b5f0ff806a4bb2f8faa149119733109ab11c7e64dd1e49",
+    "runner_sha256": "d23751b2b03030835502eb3ebf6d9761055375ecd701c702d329ab9bfd1b1fbf",
+    "model": "qwen3.5:9b",
+    "model_digest": "d63f830f28d515fefea546f213fca7a75e9dd5176ef51a6deabc952d1c99a911",
+    "ollama_version": "0.40.16",
+    "options": {
+      "temperature": 0,
+      "seed": 42,
+      "num_ctx": 8192,
+      "num_predict": 2048
+    },
+    "think": false,
+    "variant": "166.1"
+  },
+  "cases": [
+    {
+      "case_id": "166.1.1",
+      "task_id": "Racket/4",
+      "edit_type": "compound",
+      "affected": false,
+      "predictions": {
+        "direct": {
+          "affected": false,
+          "calls": [
+            {
+              "response": "{\n  \"affected\": false\n}",
+              "thinking_present": false,
+              "stop_reason": "stop",
+              "prompt_tokens": 356,
+              "output_tokens": 9,
+              "duration_seconds": 0.962425083
+            }
+          ]
+        },
+        "marked": {
+          "affected": false,
+          "calls": [
+            {
+              "response": "{\"affected\": false}",
+              "thinking_present": false,
+              "stop_reason": "stop",
+              "prompt_tokens": 442,
+              "output_tokens": 5,
+              "duration_seconds": 0.990696042
+            }
+          ]
+        },
+        "predict_outputs": {
+          "affected": false,
+          "calls": [
+            {
+              "response": "{\"kind\": \"return\", \"value\": 0}",
+              "thinking_present": false,
+              "stop_reason": "stop",
+              "prompt_tokens": 307,
+              "output_tokens": 12,
+              "duration_seconds": 0.826399042
+            },
+            {
+              "response": "{\"kind\": \"return\", \"value\": 0}",
+              "thinking_present": false,
+              "stop_reason": "stop",
+              "prompt_tokens": 307,
+              "output_tokens": 12,
+              "duration_seconds": 0.825166458
+            }
+          ]
+        }
+      }
+    },
+    {
+      "case_id": "166.1.2",
+      "task_id": "Racket/4",
+      "edit_type": "compound",
+      "affected": true,
+      "predictions": {
+        "direct": {
+          "affected": true,
+          "calls": [
+            {
+              "response": "{\"affected\": true}",
+              "thinking_present": false,
+              "stop_reason": "stop",
+              "prompt_tokens": 373,
+              "output_tokens": 5,
+              "duration_seconds": 0.899839959
+            }
+          ]
+        },
+        "marked": {
+          "affected": true,
+          "calls": [
+            {
+              "response": "{\"affected\": true}",
+              "thinking_present": false,
+              "stop_reason": "stop",
+              "prompt_tokens": 459,
+              "output_tokens": 5,
+              "duration_seconds": 0.490724291
+            }
+          ]
+        },
+        "predict_outputs": {
+          "affected": false,
+          "calls": [
+            {
+              "response": "{\"kind\": \"return\", \"value\": 1}",
+              "thinking_present": false,
+              "stop_reason": "stop",
+              "prompt_tokens": 324,
+              "output_tokens": 12,
+              "duration_seconds": 0.692458292
+            },
+            {
+              "response": "{\"kind\": \"return\", \"value\": 1}",
+              "thinking_present": false,
+              "stop_reason": "stop",
+              "prompt_tokens": 324,
+              "output_tokens": 12,
+              "duration_seconds": 0.701862875
+            }
+          ]
+        }
+      }
+    },
+    {
+      "case_id": "166.1.3",
+      "task_id": "Racket/4",
+      "edit_type": "compound",
+      "affected": true,
+      "predictions": {
+        "direct": {
+          "affected": true,
+          "calls": [
+            {
+              "response": "{\"affected\": true}",
+              "thinking_present": false,
+              "stop_reason": "stop",
+              "prompt_tokens": 365,
+              "output_tokens": 5,
+              "duration_seconds": 0.353642041
+            }
+          ]
+        },
+        "marked": {
+          "affected": true,
+          "calls": [
+            {
+              "response": "{\"affected\": true}",
+              "thinking_present": false,
+              "stop_reason": "stop",
+              "prompt_tokens": 451,
+              "output_tokens": 5,
+              "duration_seconds": 0.494378792
+            }
+          ]
+        },
+        "predict_outputs": {
+          "affected": false,
+          "calls": [
+            {
+              "response": "{\"kind\": \"return\", \"value\": 6}",
+              "thinking_present": false,
+              "stop_reason": "stop",
+              "prompt_tokens": 316,
+              "output_tokens": 12,
+              "duration_seconds": 0.555640084
+            },
+            {
+              "response": "{\"kind\": \"return\", \"value\": 6}",
+              "thinking_present": false,
+              "stop_reason": "stop",
+              "prompt_tokens": 316,
+              "output_tokens": 12,
+              "duration_seconds": 0.559454834
+            }
+          ]
+        }
+      }
+    },
+    {
+      "case_id": "166.1.4",
+      "task_id": "Racket/4",
+      "edit_type": "compound",
+      "affected": false,
+      "predictions": {
+        "direct": {
+          "affected": true,
+          "calls": [
+            {
+              "response": "{\"affected\": true}",
+              "thinking_present": false,
+              "stop_reason": "stop",
+              "prompt_tokens": 359,
+              "output_tokens": 5,
+              "duration_seconds": 0.298791375
+            }
+          ]
+        },
+        "marked": {
+          "affected": true,
+          "calls": [
+            {
+              "response": "{\"affected\": true}",
+              "thinking_present": false,
+              "stop_reason": "stop",
+              "prompt_tokens": 445,
+              "output_tokens": 5,
+              "duration_seconds": 0.533532667
+            }
+          ]
+        },
+        "predict_outputs": {
+          "affected": false,
+          "calls": [
+            {
+              "response": "{\"kind\": \"return\", \"value\": 10}",
+              "thinking_present": false,
+              "stop_reason": "stop",
+              "prompt_tokens": 310,
+              "output_tokens": 13,
+              "duration_seconds": 0.600998583
+            },
+            {
+              "response": "{\"kind\": \"return\", \"value\": 10}",
+              "thinking_present": false,
+              "stop_reason": "stop",
+              "prompt_tokens": 310,
+              "output_tokens": 13,
+              "duration_seconds": 0.557715
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "overall": {
+    "direct": {
+      "cases": 4,
+      "correct": 3,
+      "balanced_accuracy": 0.75,
+      "f1": 0.8,
+      "missed_change_rate": 0.0,
+      "false_alarm_rate": 0.5,
+      "invalid_responses": 0,
+      "model_calls": 4,
+      "prompt_tokens": 1453,
+      "output_tokens": 24
+    },
+    "marked": {
+      "cases": 4,
+      "correct": 3,
+      "balanced_accuracy": 0.75,
+      "f1": 0.8,
+      "missed_change_rate": 0.0,
+      "false_alarm_rate": 0.5,
+      "invalid_responses": 0,
+      "model_calls": 4,
+      "prompt_tokens": 1797,
+      "output_tokens": 20
+    },
+    "predict_outputs": {
+      "cases": 4,
+      "correct": 2,
+      "balanced_accuracy": 0.5,
+      "f1": 0.0,
+      "missed_change_rate": 1.0,
+      "false_alarm_rate": 0.0,
+      "invalid_responses": 0,
+      "model_calls": 8,
+      "prompt_tokens": 2514,
+      "output_tokens": 98
+    }
+  },
+  "by_edit_type": {
+    "compound": {
+      "direct": {
+        "cases": 4,
+        "correct": 3,
+        "balanced_accuracy": 0.75,
+        "f1": 0.8,
+        "missed_change_rate": 0.0,
+        "false_alarm_rate": 0.5,
+        "invalid_responses": 0,
+        "model_calls": 4,
+        "prompt_tokens": 1453,
+        "output_tokens": 24
+      },
+      "marked": {
+        "cases": 4,
+        "correct": 3,
+        "balanced_accuracy": 0.75,
+        "f1": 0.8,
+        "missed_change_rate": 0.0,
+        "false_alarm_rate": 0.5,
+        "invalid_responses": 0,
+        "model_calls": 4,
+        "prompt_tokens": 1797,
+        "output_tokens": 20
+      },
+      "predict_outputs": {
+        "cases": 4,
+        "correct": 2,
+        "balanced_accuracy": 0.5,
+        "f1": 0.0,
+        "missed_change_rate": 1.0,
+        "false_alarm_rate": 0.0,
+        "invalid_responses": 0,
+        "model_calls": 8,
+        "prompt_tokens": 2514,
+        "output_tokens": 98
+      }
+    }
+  }
+}

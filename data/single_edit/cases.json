@@ -1,0 +1,842 @@
+[
+  {
+    "id": 220,
+    "function": "maximize_value",
+    "edits": [
+      {
+        "type": "arithmetic",
+        "before": "        for budget in range(n, price - 1, -1):",
+        "after": "        for budget in range(n, price + 1, -1):",
+        "inputs": [
+          "(1500, 6, [[500, 5], [400, 4], [300, 3], [200, 2], [100, 1], [50, 1]])",
+          "(700, 4, [[350, 3], [200, 2], [100, 5], [50, 2]])",
+          "(200, 2, [[100, 1], [50, 2]])",
+          "(1000, 5, [[800, 2], [400, 5], [300, 5], [400, 3], [200, 2]])"
+        ]
+      },
+      {
+        "type": "sequence handling",
+        "before": "            dp[budget] = max(dp[budget], dp[budget - price] + value)",
+        "after": "            dp[budget] = max(dp[(budget) - 1], dp[budget - price] + value)",
+        "inputs": [
+          "(1500, 6, [[500, 5], [400, 4], [300, 3], [200, 2], [100, 1], [50, 1]])",
+          "(200, 2, [[100, 1], [50, 2]])",
+          "(1000, 5, [[800, 2], [400, 5], [300, 5], [400, 3], [200, 2]])",
+          "(500, 3, [[300, 4], [200, 3], [100, 2]])"
+        ]
+      }
+    ]
+  },
+  {
+    "id": 4,
+    "function": "steps_to_palindrome",
+    "edits": [
+      {
+        "type": "comparison",
+        "before": "        if n == 0:",
+        "after": "        if n != 0:",
+        "inputs": [
+          "(10, '87')",
+          "(9, '87')",
+          "(10, '56')",
+          "(2, '1001')"
+        ]
+      },
+      {
+        "type": "arithmetic",
+        "before": "        total = int(num, base_num) + int(rev, base_num)",
+        "after": "        total = int(num, base_num) - int(rev, base_num)",
+        "inputs": [
+          "(10, '87')",
+          "(16, '1A3')",
+          "(2, '1001')",
+          "(10, '56')"
+        ]
+      }
+    ]
+  },
+  {
+    "id": 194,
+    "function": "length_of_last_word",
+    "edits": [
+      {
+        "type": "comparison",
+        "before": "    last_word = s[last_space + 1:] if last_space != -1 else s",
+        "after": "    last_word = s[last_space + 1:] if last_space == -1 else s",
+        "inputs": [
+          "('luffy is still joyboy',)",
+          "(' fly me to the moon ',)",
+          "('single',)",
+          "('',)"
+        ]
+      },
+      {
+        "type": "arithmetic",
+        "before": "    last_word = s[last_space + 1:] if last_space != -1 else s",
+        "after": "    last_word = s[last_space - 1:] if last_space != -1 else s",
+        "inputs": [
+          "(' fly me to the moon ',)",
+          "('luffy is still joyboy',)",
+          "('single',)",
+          "(' ',)"
+        ]
+      }
+    ]
+  },
+  {
+    "id": 87,
+    "function": "diagonal_sum",
+    "edits": [
+      {
+        "type": "sequence handling",
+        "before": "        total -= matrix[n // 2][n // 2]",
+        "after": "        total -= matrix[(n // 2) - 1][n // 2]",
+        "inputs": [
+          "([[2, 0, 0], [0, 1, 0], [0, 0, 3]],)",
+          "([[1, 2], [3, 4]],)",
+          "([[1, 2, 3], [4, 5, 6], [7, 8, 9]],)",
+          "([[5]],)"
+        ]
+      },
+      {
+        "type": "arithmetic",
+        "before": "    if n % 2 == 1:",
+        "after": "    if n // 2 == 1:",
+        "inputs": [
+          "([[5]],)",
+          "([[1, 2, 3], [4, 5, 6], [7, 8, 9]],)",
+          "([[2, 0, 0], [0, 1, 0], [0, 0, 3]],)",
+          "([[1, 2], [3, 4]],)"
+        ]
+      }
+    ]
+  },
+  {
+    "id": 138,
+    "function": "total_surface_area",
+    "edits": [
+      {
+        "type": "comparison",
+        "before": "            if v > 0:",
+        "after": "            if v >= 0:",
+        "inputs": [
+          "([[1, 1, 1], [1, 0, 1], [1, 1, 1]],)",
+          "([[1, 2], [3, 4]],)",
+          "([[2]],)",
+          "([[1, 0], [0, 2]],)"
+        ]
+      },
+      {
+        "type": "sequence handling",
+        "before": "            neighbor = grid[i][j+1] if j < cols - 1 else 0",
+        "after": "            neighbor = grid[(i) - 1][j+1] if j < cols - 1 else 0",
+        "inputs": [
+          "([[1, 1, 1], [1, 0, 1], [1, 1, 1]],)",
+          "([[1, 0], [0, 2]],)",
+          "([[2]],)",
+          "([[1, 2], [3, 4]],)"
+        ]
+      }
+    ]
+  },
+  {
+    "id": 56,
+    "function": "dominant_index",
+    "edits": [
+      {
+        "type": "comparison",
+        "before": "    if max_value >= 2 * (second_max if second_max != float('-inf') else 0):",
+        "after": "    if max_value >= 2 * (second_max if second_max == float('-inf') else 0):",
+        "inputs": [
+          "([3, 6, 1, 0],)",
+          "([5, 1, 5, 0, 2],)",
+          "([1, 2, 3, 4],)",
+          "([1],)"
+        ]
+      },
+      {
+        "type": "sequence handling",
+        "before": "    max_value = nums[0]",
+        "after": "    max_value = nums[(0) - 1]",
+        "inputs": [
+          "([1],)",
+          "([0, 0, 0, 1],)",
+          "([3, 6, 1, 0],)",
+          "([5, 1, 5, 0, 2],)"
+        ]
+      }
+    ]
+  },
+  {
+    "id": 9,
+    "function": "count_coloring_methods",
+    "edits": [
+      {
+        "type": "arithmetic",
+        "before": "    sign = -1 if n % 2 else 1",
+        "after": "    sign = -1 if n // 2 else 1",
+        "inputs": [
+          "(999, 66)",
+          "(2, 2)",
+          "(5, 3)",
+          "(2, 3)"
+        ]
+      },
+      {
+        "type": "comparison",
+        "before": "    if n == 1:",
+        "after": "    if n != 1:",
+        "inputs": [
+          "(5, 3)",
+          "(2, 2)",
+          "(4, 2)",
+          "(2, 3)"
+        ]
+      }
+    ]
+  },
+  {
+    "id": 222,
+    "function": "sum_of_xor_subarrays",
+    "edits": [
+      {
+        "type": "sequence handling",
+        "before": "                cnt1[k] += 1",
+        "after": "                cnt1[(k) - 1] += 1",
+        "inputs": [
+          "([1, 2, 3, 4, 5], 5)",
+          "([1, 1, 1], 3)",
+          "([16, 16, 16, 16, 16, 16], 6)",
+          "([0, 0, 0, 0], 4)"
+        ]
+      },
+      {
+        "type": "arithmetic",
+        "before": "        total += zeros * ones * (1 << k)",
+        "after": "        total += zeros + ones * (1 << k)",
+        "inputs": [
+          "([10, 20, 30, 40, 50], 5)",
+          "([4, 5, 7, 9], 4)",
+          "([0, 0, 0, 0], 4)",
+          "([2, 3, 1], 3)"
+        ]
+      }
+    ]
+  },
+  {
+    "id": 15,
+    "function": "expected_cuts",
+    "edits": [
+      {
+        "type": "sequence handling",
+        "before": "            col_pref[a][b] = (col_pref[a - 1][b] + E[a][b]) % MOD",
+        "after": "            col_pref[a][b] = (col_pref[a - 1][(b) - 1] + E[a][b]) % MOD",
+        "inputs": [
+          "(10, 1, 5)",
+          "(2, 4, 10)",
+          "(2, 4, 2)",
+          "(5, 5, 12)"
+        ]
+      },
+      {
+        "type": "arithmetic",
+        "before": "                    E[a][b] = (1 + s * inv[denom]) % MOD",
+        "after": "                    E[a][b] = (1 - s * inv[denom]) % MOD",
+        "inputs": [
+          "(6, 7, 20)",
+          "(8, 8, 30)",
+          "(2, 4, 10)",
+          "(2, 4, 8)"
+        ]
+      }
+    ]
+  },
+  {
+    "id": 182,
+    "function": "max_lexicographic_string",
+    "edits": [
+      {
+        "type": "comparison",
+        "before": "            if 10 <= v2 <= 26:",
+        "after": "            if 10 <= v2 < 26:",
+        "inputs": [
+          "('123242526',)",
+          "('231819',)",
+          "('102',)",
+          "('26',)"
+        ]
+      },
+      {
+        "type": "sequence handling",
+        "before": "            v1 = ord(s[i]) - ord('0')",
+        "after": "            v1 = ord(s[(i) - 1]) - ord('0')",
+        "inputs": [
+          "('231819',)",
+          "('102',)",
+          "('123242526',)",
+          "('26',)"
+        ]
+      }
+    ]
+  },
+  {
+    "id": 61,
+    "function": "get_prime",
+    "edits": [
+      {
+        "type": "arithmetic",
+        "before": "    for i in range(2, int(n**0.5) + 1):",
+        "after": "    for i in range(2, int(n**0.5) - 1):",
+        "inputs": [
+          "(2,)",
+          "(20,)",
+          "(3,)",
+          "(10,)"
+        ]
+      },
+      {
+        "type": "sequence handling",
+        "before": "                sieve[j] = False",
+        "after": "                sieve[(j) - 1] = False",
+        "inputs": [
+          "(2,)",
+          "(10,)",
+          "(20,)",
+          "(3,)"
+        ]
+      }
+    ]
+  },
+  {
+    "id": 83,
+    "function": "spiral_order",
+    "edits": [
+      {
+        "type": "comparison",
+        "before": "    while top <= bottom and left <= right:",
+        "after": "    while top < bottom and left <= right:",
+        "inputs": [
+          "([[1, 2, 3], [4, 5, 6], [7, 8, 9]],)",
+          "([[1, 2, 3], [4, 5, 6], [7, 8, 9], [10, 11, 12]],)",
+          "([[1, 2, 3, 4, 5]],)",
+          "([[1, 2], [3, 4]],)"
+        ]
+      },
+      {
+        "type": "arithmetic",
+        "before": "            for j in range(right, left - 1, -1):",
+        "after": "            for j in range(right, left + 1, -1):",
+        "inputs": [
+          "([[1, 2, 3], [4, 5, 6], [7, 8, 9]],)",
+          "([[1, 2, 3, 4], [5, 6, 7, 8], [9, 10, 11, 12], [13, 14, 15, 16]],)",
+          "([[1], [2], [3], [4], [5]],)",
+          "([[1, 2, 3, 4, 5]],)"
+        ]
+      }
+    ]
+  },
+  {
+    "id": 178,
+    "function": "final_min_weight_fish",
+    "edits": [
+      {
+        "type": "comparison",
+        "before": "        if len(heap) < 2:",
+        "after": "        if len(heap) <= 2:",
+        "inputs": [
+          "(3, [1, 2, 3, 4])",
+          "(2, [3, 2, 1])",
+          "(1, [1, 2, 3])",
+          "(2, [4, 3, 2, 1])"
+        ]
+      },
+      {
+        "type": "sequence handling",
+        "before": "    return heap[0] if heap else 0",
+        "after": "    return heap[(0) - 1] if heap else 0",
+        "inputs": [
+          "(2, [3, 2, 1])",
+          "(2, [4, 3, 2, 1])",
+          "(2, [5, 4, 3, 2, 1])",
+          "(3, [1, 2, 3, 4])"
+        ]
+      }
+    ]
+  },
+  {
+    "id": 204,
+    "function": "find_target_positions",
+    "edits": [
+      {
+        "type": "comparison",
+        "before": "        while left <= right:",
+        "after": "        while left < right:",
+        "inputs": [
+          "('1 2 3 4 5', 1)",
+          "('5 7 7 8 8 10', 8)",
+          "('1 2 3 3 3 4 5', 3)",
+          "('5 7 7 8 8 10', 6)"
+        ]
+      },
+      {
+        "type": "sequence handling",
+        "before": "            if arr[mid] == target:",
+        "after": "            if arr[(mid) - 1] == target:",
+        "inputs": [
+          "('1 2 3 4 5', 1)",
+          "('1 1 1 1 1', 1)",
+          "('5 7 7 8 8 10', 6)",
+          "('5 7 7 8 8 10', 8)"
+        ]
+      }
+    ]
+  },
+  {
+    "id": 129,
+    "function": "count_flu_infections",
+    "edits": [
+      {
+        "type": "arithmetic",
+        "before": "                q.append((nx, ny, d + 1))",
+        "after": "                q.append((nx, ny, d - 1))",
+        "inputs": [
+          "([['.', '.', '.', '.', '#'], ['.', '#', '.', '@', '.'], ['.', '#', '@', '.', '.'], ['#', '.', '.', '.', '.'], ['#', '.', '.', '.', '.']], 4)",
+          "([['.', '.', '.', '.', '#'], ['.', '#', '.', '#', '.'], ['.', '#', '#', '.', '.'], ['#', '.', '.', '.', '.'], ['#', '.', '.', '.', '.']], 100)",
+          "([['.', '.', '.', '.', '#'], ['.', '#', '.', '@', '.'], ['.', '#', '@', '.', '.'], ['#', '.', '.', '.', '.'], ['#', '.', '.', '.', '.']], 2)",
+          "([['.', '.', '.', '.', '#'], ['.', '#', '.', '@', '.'], ['.', '#', '@', '.', '.'], ['#', '.', '.', '.', '.'], ['#', '.', '.', '.', '.']], 1)"
+        ]
+      },
+      {
+        "type": "comparison",
+        "before": "            if 0 <= nx < n and 0 <= ny < m and dormitory[nx][ny] == '.':",
+        "after": "            if 0 <= nx < n and 0 <= ny < m and dormitory[nx][ny] != '.':",
+        "inputs": [
+          "([['.', '.', '.', '.', '#'], ['.', '#', '.', '@', '.'], ['.', '#', '@', '.', '.'], ['#', '.', '.', '.', '.'], ['#', '.', '.', '.', '.']], 1)",
+          "([['.', '.', '.', '.', '#'], ['.', '#', '.', '@', '.'], ['.', '#', '@', '.', '.'], ['#', '.', '.', '.', '.'], ['#', '.', '.', '.', '.']], 2)",
+          "([['.', '.', '.', '.', '#'], ['.', '#', '.', '#', '.'], ['.', '#', '#', '.', '.'], ['#', '.', '.', '.', '.'], ['#', '.', '.', '.', '.']], 100)",
+          "([['.', '.', '.', '.', '#'], ['.', '#', '.', '@', '.'], ['.', '#', '@', '.', '.'], ['#', '.', '.', '.', '.'], ['#', '.', '.', '.', '.']], 4)"
+        ]
+      }
+    ]
+  },
+  {
+    "id": 82,
+    "function": "remove_invalid_parentheses",
+    "edits": [
+      {
+        "type": "arithmetic",
+        "before": "                dfs(idx + 1, path, lcount, rcount, lrem, rrem - 1)",
+        "after": "                dfs(idx + 1, path, lcount, rcount, lrem, rrem + 1)",
+        "inputs": [
+          "('(a)())()',)",
+          "(')(',)",
+          "(')',)",
+          "('()())()',)"
+        ]
+      },
+      {
+        "type": "comparison",
+        "before": "            if lrem == 0 and rrem == 0:",
+        "after": "            if lrem == 0 and rrem != 0:",
+        "inputs": [
+          "('()())()',)",
+          "(')(',)",
+          "('',)",
+          "('(a)())()',)"
+        ]
+      }
+    ]
+  },
+  {
+    "id": 35,
+    "function": "count_prime_sums",
+    "edits": [
+      {
+        "type": "arithmetic",
+        "before": "        if n % 2 == 0 or n % 3 == 0:",
+        "after": "        if n % 2 == 0 or n // 3 == 0:",
+        "inputs": [
+          "([10, 20, 30, 40], 2)",
+          "([1, 2, 3, 4], 2)",
+          "([1, 2, 3, 4, 5, 6], 3)",
+          "([11, 13, 17, 19, 23, 29], 3)"
+        ]
+      },
+      {
+        "type": "comparison",
+        "before": "            if n % i == 0 or n % (i + 2) == 0:",
+        "after": "            if n % i != 0 or n % (i + 2) == 0:",
+        "inputs": [
+          "([3, 7, 12, 19], 3)",
+          "([10, 20, 30, 40], 2)",
+          "([11, 13, 17, 19, 23, 29], 3)",
+          "([1, 2, 3, 4, 5, 6], 3)"
+        ]
+      }
+    ]
+  },
+  {
+    "id": 209,
+    "function": "most_frequent_target_after_key",
+    "edits": [
+      {
+        "type": "sequence handling",
+        "before": "            counts[nums[i + 1]] += 1",
+        "after": "            counts[nums[(i + 1) - 1]] += 1",
+        "inputs": [
+          "([1, 1, 1, 2, 2, 2, 1, 3, 3], 1)",
+          "([1, 2, 1, 2, 3, 1, 2, 3], 1)",
+          "([1, 2, 3, 1, 2, 3, 1, 2], 2)",
+          "([7, 7, 7, 8, 8, 9, 7, 9, 9], 7)"
+        ]
+      },
+      {
+        "type": "arithmetic",
+        "before": "            counts[nums[i + 1]] += 1",
+        "after": "            counts[nums[i - 1]] += 1",
+        "inputs": [
+          "([2, 2, 2, 2, 2, 3], 2)",
+          "([1, 1, 1, 2, 2, 2, 1, 3, 3], 1)",
+          "([1, 2, 3, 1, 2, 3, 1, 2], 2)",
+          "([7, 7, 7, 8, 8, 9, 7, 9, 9], 7)"
+        ]
+      }
+    ]
+  },
+  {
+    "id": 225,
+    "function": "find_intervals",
+    "edits": [
+      {
+        "type": "sequence handling",
+        "before": "    start = prev = nums[0]",
+        "after": "    start = prev = nums[(0) - 1]",
+        "inputs": [
+          "([0, 2, 3, 4, 6, 8, 9],)",
+          "([],)",
+          "([1],)",
+          "([0, 1, 2, 4, 5, 7],)"
+        ]
+      },
+      {
+        "type": "comparison",
+        "before": "            if start == prev:",
+        "after": "            if start != prev:",
+        "inputs": [
+          "([0, 2, 3, 4, 6, 8, 9],)",
+          "([1],)",
+          "([0, 1, 2, 4, 5, 7],)",
+          "([],)"
+        ]
+      }
+    ]
+  },
+  {
+    "id": 147,
+    "function": "calculate_model_surface_area",
+    "edits": [
+      {
+        "type": "arithmetic",
+        "before": "                        surface_area += h - neighbor_h",
+        "after": "                        surface_area += h + neighbor_h",
+        "inputs": [
+          "(4, 4, [[0, 0, 0, 0], [0, 2, 2, 0], [0, 2, 2, 0], [0, 0, 0, 0]])",
+          "(3, 3, [[1, 1, 1], [2, 1, 2], [1, 1, 1]])",
+          "(2, 3, [[2, 3, 2], [1, 0, 1]])",
+          "(2, 2, [[1, 0], [0, 1]])"
+        ]
+      },
+      {
+        "type": "comparison",
+        "before": "                    neighbor_h = grid[ni][nj] if 0 <= ni < n and 0 <= nj < m else 0",
+        "after": "                    neighbor_h = grid[ni][nj] if 0 <= ni < n and 0 < nj < m else 0",
+        "inputs": [
+          "(3, 3, [[1, 1, 1], [2, 1, 2], [1, 1, 1]])",
+          "(2, 2, [[1, 0], [0, 1]])",
+          "(2, 3, [[2, 3, 2], [1, 0, 1]])",
+          "(4, 4, [[0, 0, 0, 0], [0, 2, 2, 0], [0, 2, 2, 0], [0, 0, 0, 0]])"
+        ]
+      }
+    ]
+  },
+  {
+    "id": 203,
+    "function": "next_permutation",
+    "edits": [
+      {
+        "type": "sequence handling",
+        "before": "        nums[left], nums[right] = nums[right], nums[left]",
+        "after": "        nums[(left) - 1], nums[right] = nums[right], nums[left]",
+        "inputs": [
+          "([1, 1, 5],)",
+          "([3, 2, 1],)",
+          "([1, 2, 3],)",
+          "([1, 3, 2],)"
+        ]
+      },
+      {
+        "type": "arithmetic",
+        "before": "    while i >= 0 and nums[i] >= nums[i + 1]:",
+        "after": "    while i >= 0 and nums[i] >= nums[i - 1]:",
+        "inputs": [
+          "([1, 2, 3],)",
+          "([1, 1, 5],)",
+          "([1, 3, 2],)",
+          "([2, 1, 3],)"
+        ]
+      }
+    ]
+  },
+  {
+    "id": 166,
+    "function": "last_stone_weight",
+    "edits": [
+      {
+        "type": "comparison",
+        "before": "        if heaviest != second_heaviest:",
+        "after": "        if heaviest == second_heaviest:",
+        "inputs": [
+          "([2, 7, 4, 1, 8, 1],)",
+          "([],)",
+          "([8, 10, 4],)",
+          "([20, 15, 10, 5],)"
+        ]
+      },
+      {
+        "type": "arithmetic",
+        "before": "            heapq.heappush(max_heap, -(heaviest - second_heaviest))",
+        "after": "            heapq.heappush(max_heap, -(heaviest + second_heaviest))",
+        "inputs": [
+          "([20, 15, 10, 5],)",
+          "([2, 7, 4, 1, 8, 1],)",
+          "([10],)",
+          "([],)"
+        ]
+      }
+    ]
+  },
+  {
+    "id": 92,
+    "function": "days_in_month",
+    "edits": [
+      {
+        "type": "comparison",
+        "before": "    is_leap = (year % 4 == 0 and (year % 100 != 0 or year % 400 == 0))",
+        "after": "    is_leap = (year % 4 == 0 and (year % 100 != 0 or year % 400 != 0))",
+        "inputs": [
+          "(2021, 2)",
+          "(2000, 2)",
+          "(2021, 12)",
+          "(1900, 2)"
+        ]
+      },
+      {
+        "type": "arithmetic",
+        "before": "    is_leap = (year % 4 == 0 and (year % 100 != 0 or year % 400 == 0))",
+        "after": "    is_leap = (year // 4 == 0 and (year % 100 != 0 or year % 400 == 0))",
+        "inputs": [
+          "(2024, 2)",
+          "(2021, 12)",
+          "(1900, 2)",
+          "(2000, 2)"
+        ]
+      }
+    ]
+  },
+  {
+    "id": 14,
+    "function": "count_balanced_subsequences",
+    "edits": [
+      {
+        "type": "comparison",
+        "before": "    if k < 0 or k > n or k > m:",
+        "after": "    if k < 0 or k > n or k >= m:",
+        "inputs": [
+          "(6, 1, 1)",
+          "(2, 2, 2)",
+          "(2000, 2000, 1000)",
+          "(5, 5, 2)"
+        ]
+      },
+      {
+        "type": "arithmetic",
+        "before": "    return (nCr(total, k) - nCr(total, k - 1)) % MOD",
+        "after": "    return (nCr(total, k) - nCr(total, k + 1)) % MOD",
+        "inputs": [
+          "(6, 1, 1)",
+          "(2, 2, 2)",
+          "(1, 6, 1)",
+          "(3, 2, 3)"
+        ]
+      }
+    ]
+  },
+  {
+    "id": 179,
+    "function": "count_prime_pairs",
+    "edits": [
+      {
+        "type": "sequence handling",
+        "before": "    for p in range(2, half + 1):",
+        "after": "    for p in range(2, (half + 1) - 1):",
+        "inputs": [
+          "(14,)",
+          "(10,)",
+          "(100,)",
+          "(20,)"
+        ]
+      },
+      {
+        "type": "arithmetic",
+        "before": "    for p in range(2, half + 1):",
+        "after": "    for p in range(2, half - 1):",
+        "inputs": [
+          "(26,)",
+          "(10,)",
+          "(20,)",
+          "(100,)"
+        ]
+      }
+    ]
+  },
+  {
+    "id": 205,
+    "function": "find_substring_index",
+    "edits": [
+      {
+        "type": "sequence handling",
+        "before": "    for i in range(limit):",
+        "after": "    for i in range((limit) - 1):",
+        "inputs": [
+          "('teststring', 'string')",
+          "('abcd', 'e')",
+          "('openai', 'ai')",
+          "('banana', 'na')"
+        ]
+      },
+      {
+        "type": "arithmetic",
+        "before": "    limit = len(haystack) - n + 1",
+        "after": "    limit = len(haystack) - n - 1",
+        "inputs": [
+          "('banana', 'na')",
+          "('apple', 'pp')",
+          "('hello', 'll')",
+          "('openai', 'ai')"
+        ]
+      }
+    ]
+  },
+  {
+    "id": 85,
+    "function": "traverse_diagonally",
+    "edits": [
+      {
+        "type": "comparison",
+        "before": "        if d % 2 == 0:",
+        "after": "        if d % 2 != 0:",
+        "inputs": [
+          "([[1, 2, 3], [4, 5, 6], [7, 8, 9]],)",
+          "([[1, 2], [3, 4]],)",
+          "([[1, 2, 3, 4, 5]],)",
+          "([[1], [2], [3], [4], [5]],)"
+        ]
+      },
+      {
+        "type": "arithmetic",
+        "before": "        if d % 2 == 0:",
+        "after": "        if d // 2 == 0:",
+        "inputs": [
+          "([[1, 2, 3], [4, 5, 6], [7, 8, 9]],)",
+          "([[1], [2], [3], [4], [5]],)",
+          "([[1, 2, 3, 4, 5]],)",
+          "([[1, 2], [3, 4]],)"
+        ]
+      }
+    ]
+  },
+  {
+    "id": 68,
+    "function": "final_position",
+    "edits": [
+      {
+        "type": "sequence handling",
+        "before": "    for i in range(rem):",
+        "after": "    for i in range((rem) - 1):",
+        "inputs": [
+          "('EESSWWNN', 8)",
+          "('ENWS', 5)",
+          "('SSSEEE', 6)",
+          "('NESW', 2)"
+        ]
+      },
+      {
+        "type": "arithmetic",
+        "before": "    y = cycle_dy * full_cycles",
+        "after": "    y = cycle_dy + full_cycles",
+        "inputs": [
+          "('NNSS', 3)",
+          "('SSSEEE', 6)",
+          "('EESSWWNN', 8)",
+          "('NESW', 2)"
+        ]
+      }
+    ]
+  },
+  {
+    "id": 58,
+    "function": "goldbach_conjecture",
+    "edits": [
+      {
+        "type": "sequence handling",
+        "before": "            if sieve[even - p]:",
+        "after": "            if sieve[(even - p) - 1]:",
+        "inputs": [
+          "(10,)",
+          "(0,)",
+          "(2,)",
+          "(4,)"
+        ]
+      },
+      {
+        "type": "comparison",
+        "before": "            if p > even // 2:",
+        "after": "            if p >= even // 2:",
+        "inputs": [
+          "(12,)",
+          "(4,)",
+          "(2,)",
+          "(0,)"
+        ]
+      }
+    ]
+  },
+  {
+    "id": 86,
+    "function": "longest_increasing_path",
+    "edits": [
+      {
+        "type": "sequence handling",
+        "before": "            return dp[i][j]",
+        "after": "            return dp[i][(j) - 1]",
+        "inputs": [
+          "([[1, 10, 2], [9, 3, 3], [8, 4, 5], [7, 6, 6]],)",
+          "([[9, 9, 4], [6, 6, 8], [2, 1, 1]],)",
+          "([[1]],)",
+          "([[3, 4, 5], [3, 2, 6], [2, 2, 1]],)"
+        ]
+      },
+      {
+        "type": "comparison",
+        "before": "            if 0 <= ni < m and 0 <= nj < n and matrix[ni][nj] > matrix[i][j]:",
+        "after": "            if 0 < ni < m and 0 <= nj < n and matrix[ni][nj] > matrix[i][j]:",
+        "inputs": [
+          "([[1]],)",
+          "([[1, 2, 3], [8, 9, 4], [7, 6, 5]],)",
+          "([[3, 4, 5], [3, 2, 6], [2, 2, 1]],)",
+          "([[1, 10, 2, 11], [9, 3, 3, 12], [8, 4, 5, 13], [7, 6, 6, 14]],)"
+        ]
+      }
+    ]
+  }
+]

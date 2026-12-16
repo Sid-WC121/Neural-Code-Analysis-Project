@@ -1,0 +1,2956 @@
+{
+  "config": {
+    "dataset_sha256": "540c3ccee0e6e6b917b5f0ff806a4bb2f8faa149119733109ab11c7e64dd1e49",
+    "runner_sha256": "d23751b2b03030835502eb3ebf6d9761055375ecd701c702d329ab9bfd1b1fbf",
+    "model": "qwen3.5:9b",
+    "model_digest": "d63f830f28d515fefea546f213fca7a75e9dd5176ef51a6deabc952d1c99a911",
+    "ollama_version": "0.40.16",
+    "options": {
+      "temperature": 0,
+      "seed": 42,
+      "num_ctx": 8192,
+      "num_predict": 128
+    },
+    "think": true
+  },
+  "cases": [
+    {
+      "case_id": "220.1.1",
+      "task_id": "Tcl/39",
+      "edit_type": "compound",
+      "affected": false,
+      "predictions": {
+        "direct": {
+          "affected": null,
+          "calls": [
+            {
+              "response": "",
+              "thinking_present": true,
+              "stop_reason": "length",
+              "prompt_tokens": 346,
+              "output_tokens": 128,
+              "duration_seconds": 4.890587958
+            }
+          ]
+        },
+        "marked": {
+          "affected": null,
+          "calls": [
+            {
+              "response": "",
+              "thinking_present": true,
+              "stop_reason": "length",
+              "prompt_tokens": 453,
+              "output_tokens": 128,
+              "duration_seconds": 3.030671166
+            }
+          ]
+        },
+        "predict_outputs": {
+          "affected": null,
+          "calls": [
+            {
+              "response": "",
+              "thinking_present": true,
+              "stop_reason": "length",
+              "prompt_tokens": 322,
+              "output_tokens": 128,
+              "duration_seconds": 2.810785917
+            },
+            {
+              "response": "",
+              "thinking_present": true,
+              "stop_reason": "length",
+              "prompt_tokens": 325,
+              "output_tokens": 128,
+              "duration_seconds": 2.417973416
+            }
+          ]
+        }
+      }
+    },
+    {
+      "case_id": "220.1.2",
+      "task_id": "Tcl/39",
+      "edit_type": "compound",
+      "affected": true,
+      "predictions": {
+        "direct": {
+          "affected": null,
+          "calls": [
+            {
+              "response": "",
+              "thinking_present": true,
+              "stop_reason": "length",
+              "prompt_tokens": 329,
+              "output_tokens": 128,
+              "duration_seconds": 2.179113875
+            }
+          ]
+        },
+        "marked": {
+          "affected": null,
+          "calls": [
+            {
+              "response": "",
+              "thinking_present": true,
+              "stop_reason": "length",
+              "prompt_tokens": 436,
+              "output_tokens": 128,
+              "duration_seconds": 2.57778025
+            }
+          ]
+        },
+        "predict_outputs": {
+          "affected": null,
+          "calls": [
+            {
+              "response": "",
+              "thinking_present": true,
+              "stop_reason": "length",
+              "prompt_tokens": 305,
+              "output_tokens": 128,
+              "duration_seconds": 2.577177167
+            },
+            {
+              "response": "",
+              "thinking_present": true,
+              "stop_reason": "length",
+              "prompt_tokens": 308,
+              "output_tokens": 128,
+              "duration_seconds": 2.324129209
+            }
+          ]
+        }
+      }
+    },
+    {
+      "case_id": "220.1.3",
+      "task_id": "Tcl/39",
+      "edit_type": "compound",
+      "affected": true,
+      "predictions": {
+        "direct": {
+          "affected": null,
+          "calls": [
+            {
+              "response": "",
+              "thinking_present": true,
+              "stop_reason": "length",
+              "prompt_tokens": 336,
+              "output_tokens": 128,
+              "duration_seconds": 2.144104708
+            }
+          ]
+        },
+        "marked": {
+          "affected": null,
+          "calls": [
+            {
+              "response": "",
+              "thinking_present": true,
+              "stop_reason": "length",
+              "prompt_tokens": 443,
+              "output_tokens": 128,
+              "duration_seconds": 2.470010417
+            }
+          ]
+        },
+        "predict_outputs": {
+          "affected": null,
+          "calls": [
+            {
+              "response": "",
+              "thinking_present": true,
+              "stop_reason": "length",
+              "prompt_tokens": 312,
+              "output_tokens": 128,
+              "duration_seconds": 2.234852875
+            },
+            {
+              "response": "",
+              "thinking_present": true,
+              "stop_reason": "length",
+              "prompt_tokens": 315,
+              "output_tokens": 128,
+              "duration_seconds": 2.429238208
+            }
+          ]
+        }
+      }
+    },
+    {
+      "case_id": "220.1.4",
+      "task_id": "Tcl/39",
+      "edit_type": "compound",
+      "affected": false,
+      "predictions": {
+        "direct": {
+          "affected": null,
+          "calls": [
+            {
+              "response": "",
+              "thinking_present": true,
+              "stop_reason": "length",
+              "prompt_tokens": 320,
+              "output_tokens": 128,
+              "duration_seconds": 1.73756975
+            }
+          ]
+        },
+        "marked": {
+          "affected": null,
+          "calls": [
+            {
+              "response": "",
+              "thinking_present": true,
+              "stop_reason": "length",
+              "prompt_tokens": 427,
+              "output_tokens": 128,
+              "duration_seconds": 2.598242084
+            }
+          ]
+        },
+        "predict_outputs": {
+          "affected": null,
+          "calls": [
+            {
+              "response": "",
+              "thinking_present": true,
+              "stop_reason": "length",
+              "prompt_tokens": 296,
+              "output_tokens": 128,
+              "duration_seconds": 2.490967708
+            },
+            {
+              "response": "",
+              "thinking_present": true,
+              "stop_reason": "length",
+              "prompt_tokens": 299,
+              "output_tokens": 128,
+              "duration_seconds": 2.300772375
+            }
+          ]
+        }
+      }
+    },
+    {
+      "case_id": "4.1.1",
+      "task_id": "C#/35",
+      "edit_type": "compound",
+      "affected": false,
+      "predictions": {
+        "direct": {
+          "affected": null,
+          "calls": [
+            {
+              "response": "",
+              "thinking_present": true,
+              "stop_reason": "length",
+              "prompt_tokens": 532,
+              "output_tokens": 128,
+              "duration_seconds": 3.147854666
+            }
+          ]
+        },
+        "marked": {
+          "affected": null,
+          "calls": [
+            {
+              "response": "",
+              "thinking_present": true,
+              "stop_reason": "length",
+              "prompt_tokens": 619,
+              "output_tokens": 128,
+              "duration_seconds": 3.243171958
+            }
+          ]
+        },
+        "predict_outputs": {
+          "affected": null,
+          "calls": [
+            {
+              "response": "",
+              "thinking_present": true,
+              "stop_reason": "length",
+              "prompt_tokens": 397,
+              "output_tokens": 128,
+              "duration_seconds": 2.634063042
+            },
+            {
+              "response": "",
+              "thinking_present": true,
+              "stop_reason": "length",
+              "prompt_tokens": 397,
+              "output_tokens": 128,
+              "duration_seconds": 2.586727333
+            }
+          ]
+        }
+      }
+    },
+    {
+      "case_id": "4.1.2",
+      "task_id": "C#/35",
+      "edit_type": "compound",
+      "affected": true,
+      "predictions": {
+        "direct": {
+          "affected": null,
+          "calls": [
+            {
+              "response": "",
+              "thinking_present": true,
+              "stop_reason": "length",
+              "prompt_tokens": 530,
+              "output_tokens": 128,
+              "duration_seconds": 3.117943083
+            }
+          ]
+        },
+        "marked": {
+          "affected": null,
+          "calls": [
+            {
+              "response": "",
+              "thinking_present": true,
+              "stop_reason": "length",
+              "prompt_tokens": 617,
+              "output_tokens": 128,
+              "duration_seconds": 2.315891708
+            }
+          ]
+        },
+        "predict_outputs": {
+          "affected": null,
+          "calls": [
+            {
+              "response": "",
+              "thinking_present": true,
+              "stop_reason": "length",
+              "prompt_tokens": 395,
+              "output_tokens": 128,
+              "duration_seconds": 2.782571042
+            },
+            {
+              "response": "",
+              "thinking_present": true,
+              "stop_reason": "length",
+              "prompt_tokens": 395,
+              "output_tokens": 128,
+              "duration_seconds": 2.725944583
+            }
+          ]
+        }
+      }
+    },
+    {
+      "case_id": "4.1.3",
+      "task_id": "C#/35",
+      "edit_type": "compound",
+      "affected": true,
+      "predictions": {
+        "direct": {
+          "affected": null,
+          "calls": [
+            {
+              "response": "",
+              "thinking_present": true,
+              "stop_reason": "length",
+              "prompt_tokens": 531,
+              "output_tokens": 128,
+              "duration_seconds": 2.2418475
+            }
+          ]
+        },
+        "marked": {
+          "affected": null,
+          "calls": [
+            {
+              "response": "",
+              "thinking_present": true,
+              "stop_reason": "length",
+              "prompt_tokens": 618,
+              "output_tokens": 128,
+              "duration_seconds": 2.291344625
+            }
+          ]
+        },
+        "predict_outputs": {
+          "affected": null,
+          "calls": [
+            {
+              "response": "",
+              "thinking_present": true,
+              "stop_reason": "length",
+              "prompt_tokens": 396,
+              "output_tokens": 128,
+              "duration_seconds": 2.234832875
+            },
+            {
+              "response": "",
+              "thinking_present": true,
+              "stop_reason": "length",
+              "prompt_tokens": 396,
+              "output_tokens": 128,
+              "duration_seconds": 2.273534291
+            }
+          ]
+        }
+      }
+    },
+    {
+      "case_id": "4.1.4",
+      "task_id": "C#/35",
+      "edit_type": "compound",
+      "affected": false,
+      "predictions": {
+        "direct": {
+          "affected": null,
+          "calls": [
+            {
+              "response": "",
+              "thinking_present": true,
+              "stop_reason": "length",
+              "prompt_tokens": 531,
+              "output_tokens": 128,
+              "duration_seconds": 2.2834365
+            }
+          ]
+        },
+        "marked": {
+          "affected": null,
+          "calls": [
+            {
+              "response": "",
+              "thinking_present": true,
+              "stop_reason": "length",
+              "prompt_tokens": 618,
+              "output_tokens": 128,
+              "duration_seconds": 2.163359542
+            }
+          ]
+        },
+        "predict_outputs": {
+          "affected": null,
+          "calls": [
+            {
+              "response": "",
+              "thinking_present": true,
+              "stop_reason": "length",
+              "prompt_tokens": 396,
+              "output_tokens": 128,
+              "duration_seconds": 2.239013916
+            },
+            {
+              "response": "",
+              "thinking_present": true,
+              "stop_reason": "length",
+              "prompt_tokens": 396,
+              "output_tokens": 128,
+              "duration_seconds": 2.458708375
+            }
+          ]
+        }
+      }
+    },
+    {
+      "case_id": "56.1.1",
+      "task_id": "Emacs Lisp/15",
+      "edit_type": "compound",
+      "affected": false,
+      "predictions": {
+        "direct": {
+          "affected": null,
+          "calls": [
+            {
+              "response": "",
+              "thinking_present": true,
+              "stop_reason": "length",
+              "prompt_tokens": 408,
+              "output_tokens": 128,
+              "duration_seconds": 2.637146
+            }
+          ]
+        },
+        "marked": {
+          "affected": null,
+          "calls": [
+            {
+              "response": "",
+              "thinking_present": true,
+              "stop_reason": "length",
+              "prompt_tokens": 512,
+              "output_tokens": 128,
+              "duration_seconds": 2.751204083
+            }
+          ]
+        },
+        "predict_outputs": {
+          "affected": null,
+          "calls": [
+            {
+              "response": "",
+              "thinking_present": true,
+              "stop_reason": "length",
+              "prompt_tokens": 335,
+              "output_tokens": 128,
+              "duration_seconds": 2.63436425
+            },
+            {
+              "response": "",
+              "thinking_present": true,
+              "stop_reason": "length",
+              "prompt_tokens": 338,
+              "output_tokens": 128,
+              "duration_seconds": 2.7308845
+            }
+          ]
+        }
+      }
+    },
+    {
+      "case_id": "56.1.2",
+      "task_id": "Emacs Lisp/15",
+      "edit_type": "compound",
+      "affected": true,
+      "predictions": {
+        "direct": {
+          "affected": null,
+          "calls": [
+            {
+              "response": "",
+              "thinking_present": true,
+              "stop_reason": "length",
+              "prompt_tokens": 408,
+              "output_tokens": 128,
+              "duration_seconds": 2.661477792
+            }
+          ]
+        },
+        "marked": {
+          "affected": null,
+          "calls": [
+            {
+              "response": "",
+              "thinking_present": true,
+              "stop_reason": "length",
+              "prompt_tokens": 512,
+              "output_tokens": 128,
+              "duration_seconds": 2.118418416
+            }
+          ]
+        },
+        "predict_outputs": {
+          "affected": null,
+          "calls": [
+            {
+              "response": "",
+              "thinking_present": true,
+              "stop_reason": "length",
+              "prompt_tokens": 335,
+              "output_tokens": 128,
+              "duration_seconds": 2.741145875
+            },
+            {
+              "response": "",
+              "thinking_present": true,
+              "stop_reason": "length",
+              "prompt_tokens": 338,
+              "output_tokens": 128,
+              "duration_seconds": 2.514143541
+            }
+          ]
+        }
+      }
+    },
+    {
+      "case_id": "56.1.3",
+      "task_id": "Emacs Lisp/15",
+      "edit_type": "compound",
+      "affected": true,
+      "predictions": {
+        "direct": {
+          "affected": null,
+          "calls": [
+            {
+              "response": "",
+              "thinking_present": true,
+              "stop_reason": "length",
+              "prompt_tokens": 408,
+              "output_tokens": 128,
+              "duration_seconds": 2.262694375
+            }
+          ]
+        },
+        "marked": {
+          "affected": null,
+          "calls": [
+            {
+              "response": "",
+              "thinking_present": true,
+              "stop_reason": "length",
+              "prompt_tokens": 512,
+              "output_tokens": 128,
+              "duration_seconds": 2.218899417
+            }
+          ]
+        },
+        "predict_outputs": {
+          "affected": null,
+          "calls": [
+            {
+              "response": "",
+              "thinking_present": true,
+              "stop_reason": "length",
+              "prompt_tokens": 335,
+              "output_tokens": 128,
+              "duration_seconds": 2.260391667
+            },
+            {
+              "response": "",
+              "thinking_present": true,
+              "stop_reason": "length",
+              "prompt_tokens": 338,
+              "output_tokens": 128,
+              "duration_seconds": 2.244959625
+            }
+          ]
+        }
+      }
+    },
+    {
+      "case_id": "56.1.4",
+      "task_id": "Emacs Lisp/15",
+      "edit_type": "compound",
+      "affected": false,
+      "predictions": {
+        "direct": {
+          "affected": null,
+          "calls": [
+            {
+              "response": "",
+              "thinking_present": true,
+              "stop_reason": "length",
+              "prompt_tokens": 399,
+              "output_tokens": 128,
+              "duration_seconds": 1.7904285
+            }
+          ]
+        },
+        "marked": {
+          "affected": null,
+          "calls": [
+            {
+              "response": "",
+              "thinking_present": true,
+              "stop_reason": "length",
+              "prompt_tokens": 503,
+              "output_tokens": 128,
+              "duration_seconds": 2.263431958
+            }
+          ]
+        },
+        "predict_outputs": {
+          "affected": null,
+          "calls": [
+            {
+              "response": "",
+              "thinking_present": true,
+              "stop_reason": "length",
+              "prompt_tokens": 326,
+              "output_tokens": 128,
+              "duration_seconds": 1.881614917
+            },
+            {
+              "response": "",
+              "thinking_present": true,
+              "stop_reason": "length",
+              "prompt_tokens": 329,
+              "output_tokens": 128,
+              "duration_seconds": 2.485421541
+            }
+          ]
+        }
+      }
+    },
+    {
+      "case_id": "9.1.1",
+      "task_id": "C/15",
+      "edit_type": "compound",
+      "affected": false,
+      "predictions": {
+        "direct": {
+          "affected": null,
+          "calls": [
+            {
+              "response": "",
+              "thinking_present": true,
+              "stop_reason": "length",
+              "prompt_tokens": 281,
+              "output_tokens": 128,
+              "duration_seconds": 2.01045575
+            }
+          ]
+        },
+        "marked": {
+          "affected": null,
+          "calls": [
+            {
+              "response": "",
+              "thinking_present": true,
+              "stop_reason": "length",
+              "prompt_tokens": 358,
+              "output_tokens": 128,
+              "duration_seconds": 2.255752833
+            }
+          ]
+        },
+        "predict_outputs": {
+          "affected": null,
+          "calls": [
+            {
+              "response": "",
+              "thinking_present": true,
+              "stop_reason": "length",
+              "prompt_tokens": 270,
+              "output_tokens": 128,
+              "duration_seconds": 2.586485125
+            },
+            {
+              "response": "",
+              "thinking_present": true,
+              "stop_reason": "length",
+              "prompt_tokens": 270,
+              "output_tokens": 128,
+              "duration_seconds": 2.569338083
+            }
+          ]
+        }
+      }
+    },
+    {
+      "case_id": "9.1.2",
+      "task_id": "C/15",
+      "edit_type": "compound",
+      "affected": true,
+      "predictions": {
+        "direct": {
+          "affected": null,
+          "calls": [
+            {
+              "response": "",
+              "thinking_present": true,
+              "stop_reason": "length",
+              "prompt_tokens": 284,
+              "output_tokens": 128,
+              "duration_seconds": 2.131526083
+            }
+          ]
+        },
+        "marked": {
+          "affected": null,
+          "calls": [
+            {
+              "response": "",
+              "thinking_present": true,
+              "stop_reason": "length",
+              "prompt_tokens": 361,
+              "output_tokens": 128,
+              "duration_seconds": 2.2189885
+            }
+          ]
+        },
+        "predict_outputs": {
+          "affected": null,
+          "calls": [
+            {
+              "response": "",
+              "thinking_present": true,
+              "stop_reason": "length",
+              "prompt_tokens": 273,
+              "output_tokens": 128,
+              "duration_seconds": 2.033207583
+            },
+            {
+              "response": "",
+              "thinking_present": true,
+              "stop_reason": "length",
+              "prompt_tokens": 273,
+              "output_tokens": 128,
+              "duration_seconds": 2.199811459
+            }
+          ]
+        }
+      }
+    },
+    {
+      "case_id": "9.1.3",
+      "task_id": "C/15",
+      "edit_type": "compound",
+      "affected": true,
+      "predictions": {
+        "direct": {
+          "affected": null,
+          "calls": [
+            {
+              "response": "",
+              "thinking_present": true,
+              "stop_reason": "length",
+              "prompt_tokens": 285,
+              "output_tokens": 128,
+              "duration_seconds": 1.683586125
+            }
+          ]
+        },
+        "marked": {
+          "affected": null,
+          "calls": [
+            {
+              "response": "",
+              "thinking_present": true,
+              "stop_reason": "length",
+              "prompt_tokens": 362,
+              "output_tokens": 128,
+              "duration_seconds": 2.164584333
+            }
+          ]
+        },
+        "predict_outputs": {
+          "affected": null,
+          "calls": [
+            {
+              "response": "",
+              "thinking_present": true,
+              "stop_reason": "length",
+              "prompt_tokens": 274,
+              "output_tokens": 128,
+              "duration_seconds": 2.063478042
+            },
+            {
+              "response": "",
+              "thinking_present": true,
+              "stop_reason": "length",
+              "prompt_tokens": 274,
+              "output_tokens": 128,
+              "duration_seconds": 2.865228042
+            }
+          ]
+        }
+      }
+    },
+    {
+      "case_id": "9.1.4",
+      "task_id": "C/15",
+      "edit_type": "compound",
+      "affected": false,
+      "predictions": {
+        "direct": {
+          "affected": null,
+          "calls": [
+            {
+              "response": "",
+              "thinking_present": true,
+              "stop_reason": "length",
+              "prompt_tokens": 281,
+              "output_tokens": 128,
+              "duration_seconds": 1.894721292
+            }
+          ]
+        },
+        "marked": {
+          "affected": null,
+          "calls": [
+            {
+              "response": "",
+              "thinking_present": true,
+              "stop_reason": "length",
+              "prompt_tokens": 358,
+              "output_tokens": 128,
+              "duration_seconds": 1.907466959
+            }
+          ]
+        },
+        "predict_outputs": {
+          "affected": null,
+          "calls": [
+            {
+              "response": "",
+              "thinking_present": true,
+              "stop_reason": "length",
+              "prompt_tokens": 270,
+              "output_tokens": 128,
+              "duration_seconds": 2.506441125
+            },
+            {
+              "response": "",
+              "thinking_present": true,
+              "stop_reason": "length",
+              "prompt_tokens": 270,
+              "output_tokens": 128,
+              "duration_seconds": 2.482761583
+            }
+          ]
+        }
+      }
+    },
+    {
+      "case_id": "222.1.1",
+      "task_id": "VimScript/39",
+      "edit_type": "compound",
+      "affected": false,
+      "predictions": {
+        "direct": {
+          "affected": null,
+          "calls": [
+            {
+              "response": "",
+              "thinking_present": true,
+              "stop_reason": "length",
+              "prompt_tokens": 542,
+              "output_tokens": 128,
+              "duration_seconds": 3.34291075
+            }
+          ]
+        },
+        "marked": {
+          "affected": null,
+          "calls": [
+            {
+              "response": "",
+              "thinking_present": true,
+              "stop_reason": "length",
+              "prompt_tokens": 626,
+              "output_tokens": 128,
+              "duration_seconds": 3.495216667
+            }
+          ]
+        },
+        "predict_outputs": {
+          "affected": null,
+          "calls": [
+            {
+              "response": "",
+              "thinking_present": true,
+              "stop_reason": "length",
+              "prompt_tokens": 403,
+              "output_tokens": 128,
+              "duration_seconds": 2.864252125
+            },
+            {
+              "response": "",
+              "thinking_present": true,
+              "stop_reason": "length",
+              "prompt_tokens": 406,
+              "output_tokens": 128,
+              "duration_seconds": 2.909725
+            }
+          ]
+        }
+      }
+    },
+    {
+      "case_id": "222.1.2",
+      "task_id": "VimScript/39",
+      "edit_type": "compound",
+      "affected": true,
+      "predictions": {
+        "direct": {
+          "affected": null,
+          "calls": [
+            {
+              "response": "",
+              "thinking_present": true,
+              "stop_reason": "length",
+              "prompt_tokens": 564,
+              "output_tokens": 128,
+              "duration_seconds": 3.12226425
+            }
+          ]
+        },
+        "marked": {
+          "affected": null,
+          "calls": [
+            {
+              "response": "",
+              "thinking_present": true,
+              "stop_reason": "length",
+              "prompt_tokens": 648,
+              "output_tokens": 128,
+              "duration_seconds": 2.463648834
+            }
+          ]
+        },
+        "predict_outputs": {
+          "affected": null,
+          "calls": [
+            {
+              "response": "",
+              "thinking_present": true,
+              "stop_reason": "length",
+              "prompt_tokens": 425,
+              "output_tokens": 128,
+              "duration_seconds": 2.344662583
+            },
+            {
+              "response": "",
+              "thinking_present": true,
+              "stop_reason": "length",
+              "prompt_tokens": 428,
+              "output_tokens": 128,
+              "duration_seconds": 2.711206334
+            }
+          ]
+        }
+      }
+    },
+    {
+      "case_id": "222.1.3",
+      "task_id": "VimScript/39",
+      "edit_type": "compound",
+      "affected": true,
+      "predictions": {
+        "direct": {
+          "affected": null,
+          "calls": [
+            {
+              "response": "",
+              "thinking_present": true,
+              "stop_reason": "length",
+              "prompt_tokens": 550,
+              "output_tokens": 128,
+              "duration_seconds": 2.513667167
+            }
+          ]
+        },
+        "marked": {
+          "affected": null,
+          "calls": [
+            {
+              "response": "",
+              "thinking_present": true,
+              "stop_reason": "length",
+              "prompt_tokens": 634,
+              "output_tokens": 128,
+              "duration_seconds": 2.350298708
+            }
+          ]
+        },
+        "predict_outputs": {
+          "affected": null,
+          "calls": [
+            {
+              "response": "",
+              "thinking_present": true,
+              "stop_reason": "length",
+              "prompt_tokens": 411,
+              "output_tokens": 128,
+              "duration_seconds": 2.06365375
+            },
+            {
+              "response": "",
+              "thinking_present": true,
+              "stop_reason": "length",
+              "prompt_tokens": 414,
+              "output_tokens": 128,
+              "duration_seconds": 2.371144833
+            }
+          ]
+        }
+      }
+    },
+    {
+      "case_id": "222.1.4",
+      "task_id": "VimScript/39",
+      "edit_type": "compound",
+      "affected": false,
+      "predictions": {
+        "direct": {
+          "affected": null,
+          "calls": [
+            {
+              "response": "",
+              "thinking_present": true,
+              "stop_reason": "length",
+              "prompt_tokens": 545,
+              "output_tokens": 128,
+              "duration_seconds": 2.461950375
+            }
+          ]
+        },
+        "marked": {
+          "affected": null,
+          "calls": [
+            {
+              "response": "",
+              "thinking_present": true,
+              "stop_reason": "length",
+              "prompt_tokens": 629,
+              "output_tokens": 128,
+              "duration_seconds": 2.289017958
+            }
+          ]
+        },
+        "predict_outputs": {
+          "affected": null,
+          "calls": [
+            {
+              "response": "",
+              "thinking_present": true,
+              "stop_reason": "length",
+              "prompt_tokens": 406,
+              "output_tokens": 128,
+              "duration_seconds": 2.350486125
+            },
+            {
+              "response": "",
+              "thinking_present": true,
+              "stop_reason": "length",
+              "prompt_tokens": 409,
+              "output_tokens": 128,
+              "duration_seconds": 2.349377959
+            }
+          ]
+        }
+      }
+    },
+    {
+      "case_id": "15.1.1",
+      "task_id": "C/42",
+      "edit_type": "compound",
+      "affected": false,
+      "predictions": {
+        "direct": {
+          "affected": null,
+          "calls": [
+            {
+              "response": "",
+              "thinking_present": true,
+              "stop_reason": "length",
+              "prompt_tokens": 863,
+              "output_tokens": 128,
+              "duration_seconds": 3.885876
+            }
+          ]
+        },
+        "marked": {
+          "affected": null,
+          "calls": [
+            {
+              "response": "",
+              "thinking_present": true,
+              "stop_reason": "length",
+              "prompt_tokens": 997,
+              "output_tokens": 128,
+              "duration_seconds": 4.126574833
+            }
+          ]
+        },
+        "predict_outputs": {
+          "affected": null,
+          "calls": [
+            {
+              "response": "",
+              "thinking_present": true,
+              "stop_reason": "length",
+              "prompt_tokens": 561,
+              "output_tokens": 128,
+              "duration_seconds": 3.256709041
+            },
+            {
+              "response": "",
+              "thinking_present": true,
+              "stop_reason": "length",
+              "prompt_tokens": 564,
+              "output_tokens": 128,
+              "duration_seconds": 3.148377459
+            }
+          ]
+        }
+      }
+    },
+    {
+      "case_id": "15.1.2",
+      "task_id": "C/42",
+      "edit_type": "compound",
+      "affected": true,
+      "predictions": {
+        "direct": {
+          "affected": null,
+          "calls": [
+            {
+              "response": "",
+              "thinking_present": true,
+              "stop_reason": "length",
+              "prompt_tokens": 862,
+              "output_tokens": 128,
+              "duration_seconds": 3.720430084
+            }
+          ]
+        },
+        "marked": {
+          "affected": null,
+          "calls": [
+            {
+              "response": "",
+              "thinking_present": true,
+              "stop_reason": "length",
+              "prompt_tokens": 996,
+              "output_tokens": 128,
+              "duration_seconds": 2.541140958
+            }
+          ]
+        },
+        "predict_outputs": {
+          "affected": null,
+          "calls": [
+            {
+              "response": "",
+              "thinking_present": true,
+              "stop_reason": "length",
+              "prompt_tokens": 560,
+              "output_tokens": 128,
+              "duration_seconds": 2.4560765
+            },
+            {
+              "response": "",
+              "thinking_present": true,
+              "stop_reason": "length",
+              "prompt_tokens": 563,
+              "output_tokens": 128,
+              "duration_seconds": 2.663493625
+            }
+          ]
+        }
+      }
+    },
+    {
+      "case_id": "15.1.3",
+      "task_id": "C/42",
+      "edit_type": "compound",
+      "affected": false,
+      "predictions": {
+        "direct": {
+          "affected": null,
+          "calls": [
+            {
+              "response": "",
+              "thinking_present": true,
+              "stop_reason": "length",
+              "prompt_tokens": 862,
+              "output_tokens": 128,
+              "duration_seconds": 2.167544958
+            }
+          ]
+        },
+        "marked": {
+          "affected": null,
+          "calls": [
+            {
+              "response": "",
+              "thinking_present": true,
+              "stop_reason": "length",
+              "prompt_tokens": 996,
+              "output_tokens": 128,
+              "duration_seconds": 2.357555416
+            }
+          ]
+        },
+        "predict_outputs": {
+          "affected": null,
+          "calls": [
+            {
+              "response": "",
+              "thinking_present": true,
+              "stop_reason": "length",
+              "prompt_tokens": 560,
+              "output_tokens": 128,
+              "duration_seconds": 2.488808167
+            },
+            {
+              "response": "",
+              "thinking_present": true,
+              "stop_reason": "length",
+              "prompt_tokens": 563,
+              "output_tokens": 128,
+              "duration_seconds": 2.442802208
+            }
+          ]
+        }
+      }
+    },
+    {
+      "case_id": "15.1.4",
+      "task_id": "C/42",
+      "edit_type": "compound",
+      "affected": true,
+      "predictions": {
+        "direct": {
+          "affected": null,
+          "calls": [
+            {
+              "response": "",
+              "thinking_present": true,
+              "stop_reason": "length",
+              "prompt_tokens": 863,
+              "output_tokens": 128,
+              "duration_seconds": 4.207815917
+            }
+          ]
+        },
+        "marked": {
+          "affected": null,
+          "calls": [
+            {
+              "response": "",
+              "thinking_present": true,
+              "stop_reason": "length",
+              "prompt_tokens": 997,
+              "output_tokens": 128,
+              "duration_seconds": 2.490373334
+            }
+          ]
+        },
+        "predict_outputs": {
+          "affected": null,
+          "calls": [
+            {
+              "response": "",
+              "thinking_present": true,
+              "stop_reason": "length",
+              "prompt_tokens": 561,
+              "output_tokens": 128,
+              "duration_seconds": 2.508199125
+            },
+            {
+              "response": "",
+              "thinking_present": true,
+              "stop_reason": "length",
+              "prompt_tokens": 564,
+              "output_tokens": 128,
+              "duration_seconds": 2.112198041
+            }
+          ]
+        }
+      }
+    },
+    {
+      "case_id": "61.1.1",
+      "task_id": "Erlang/20",
+      "edit_type": "compound",
+      "affected": false,
+      "predictions": {
+        "direct": {
+          "affected": null,
+          "calls": [
+            {
+              "response": "",
+              "thinking_present": true,
+              "stop_reason": "length",
+              "prompt_tokens": 306,
+              "output_tokens": 128,
+              "duration_seconds": 2.199358334
+            }
+          ]
+        },
+        "marked": {
+          "affected": null,
+          "calls": [
+            {
+              "response": "",
+              "thinking_present": true,
+              "stop_reason": "length",
+              "prompt_tokens": 398,
+              "output_tokens": 128,
+              "duration_seconds": 2.799389416
+            }
+          ]
+        },
+        "predict_outputs": {
+          "affected": null,
+          "calls": [
+            {
+              "response": "",
+              "thinking_present": true,
+              "stop_reason": "length",
+              "prompt_tokens": 279,
+              "output_tokens": 128,
+              "duration_seconds": 2.758013042
+            },
+            {
+              "response": "",
+              "thinking_present": true,
+              "stop_reason": "length",
+              "prompt_tokens": 282,
+              "output_tokens": 128,
+              "duration_seconds": 2.709765834
+            }
+          ]
+        }
+      }
+    },
+    {
+      "case_id": "61.1.2",
+      "task_id": "Erlang/20",
+      "edit_type": "compound",
+      "affected": true,
+      "predictions": {
+        "direct": {
+          "affected": null,
+          "calls": [
+            {
+              "response": "",
+              "thinking_present": true,
+              "stop_reason": "length",
+              "prompt_tokens": 307,
+              "output_tokens": 128,
+              "duration_seconds": 2.24265175
+            }
+          ]
+        },
+        "marked": {
+          "affected": null,
+          "calls": [
+            {
+              "response": "",
+              "thinking_present": true,
+              "stop_reason": "length",
+              "prompt_tokens": 399,
+              "output_tokens": 128,
+              "duration_seconds": 2.673513917
+            }
+          ]
+        },
+        "predict_outputs": {
+          "affected": null,
+          "calls": [
+            {
+              "response": "",
+              "thinking_present": true,
+              "stop_reason": "length",
+              "prompt_tokens": 280,
+              "output_tokens": 128,
+              "duration_seconds": 2.702682917
+            },
+            {
+              "response": "",
+              "thinking_present": true,
+              "stop_reason": "length",
+              "prompt_tokens": 283,
+              "output_tokens": 128,
+              "duration_seconds": 2.732477333
+            }
+          ]
+        }
+      }
+    },
+    {
+      "case_id": "61.1.3",
+      "task_id": "Erlang/20",
+      "edit_type": "compound",
+      "affected": true,
+      "predictions": {
+        "direct": {
+          "affected": null,
+          "calls": [
+            {
+              "response": "",
+              "thinking_present": true,
+              "stop_reason": "length",
+              "prompt_tokens": 307,
+              "output_tokens": 128,
+              "duration_seconds": 2.327470458
+            }
+          ]
+        },
+        "marked": {
+          "affected": null,
+          "calls": [
+            {
+              "response": "",
+              "thinking_present": true,
+              "stop_reason": "length",
+              "prompt_tokens": 399,
+              "output_tokens": 128,
+              "duration_seconds": 2.391465792
+            }
+          ]
+        },
+        "predict_outputs": {
+          "affected": null,
+          "calls": [
+            {
+              "response": "",
+              "thinking_present": true,
+              "stop_reason": "length",
+              "prompt_tokens": 280,
+              "output_tokens": 128,
+              "duration_seconds": 2.934568625
+            },
+            {
+              "response": "",
+              "thinking_present": true,
+              "stop_reason": "length",
+              "prompt_tokens": 283,
+              "output_tokens": 128,
+              "duration_seconds": 2.829955917
+            }
+          ]
+        }
+      }
+    },
+    {
+      "case_id": "61.1.4",
+      "task_id": "Erlang/20",
+      "edit_type": "compound",
+      "affected": false,
+      "predictions": {
+        "direct": {
+          "affected": null,
+          "calls": [
+            {
+              "response": "",
+              "thinking_present": true,
+              "stop_reason": "length",
+              "prompt_tokens": 306,
+              "output_tokens": 128,
+              "duration_seconds": 1.777226625
+            }
+          ]
+        },
+        "marked": {
+          "affected": null,
+          "calls": [
+            {
+              "response": "",
+              "thinking_present": true,
+              "stop_reason": "length",
+              "prompt_tokens": 398,
+              "output_tokens": 128,
+              "duration_seconds": 2.521350042
+            }
+          ]
+        },
+        "predict_outputs": {
+          "affected": null,
+          "calls": [
+            {
+              "response": "",
+              "thinking_present": true,
+              "stop_reason": "length",
+              "prompt_tokens": 279,
+              "output_tokens": 128,
+              "duration_seconds": 2.654481208
+            },
+            {
+              "response": "",
+              "thinking_present": true,
+              "stop_reason": "length",
+              "prompt_tokens": 282,
+              "output_tokens": 128,
+              "duration_seconds": 2.609823541
+            }
+          ]
+        }
+      }
+    },
+    {
+      "case_id": "82.1.1",
+      "task_id": "Groovy/16",
+      "edit_type": "compound",
+      "affected": false,
+      "predictions": {
+        "direct": {
+          "affected": null,
+          "calls": [
+            {
+              "response": "",
+              "thinking_present": true,
+              "stop_reason": "length",
+              "prompt_tokens": 842,
+              "output_tokens": 128,
+              "duration_seconds": 3.884308709
+            }
+          ]
+        },
+        "marked": {
+          "affected": null,
+          "calls": [
+            {
+              "response": "",
+              "thinking_present": true,
+              "stop_reason": "length",
+              "prompt_tokens": 959,
+              "output_tokens": 128,
+              "duration_seconds": 4.224927959
+            }
+          ]
+        },
+        "predict_outputs": {
+          "affected": null,
+          "calls": [
+            {
+              "response": "",
+              "thinking_present": true,
+              "stop_reason": "length",
+              "prompt_tokens": 550,
+              "output_tokens": 128,
+              "duration_seconds": 3.35807325
+            },
+            {
+              "response": "",
+              "thinking_present": true,
+              "stop_reason": "length",
+              "prompt_tokens": 550,
+              "output_tokens": 128,
+              "duration_seconds": 3.392261917
+            }
+          ]
+        }
+      }
+    },
+    {
+      "case_id": "82.1.2",
+      "task_id": "Groovy/16",
+      "edit_type": "compound",
+      "affected": true,
+      "predictions": {
+        "direct": {
+          "affected": null,
+          "calls": [
+            {
+              "response": "",
+              "thinking_present": true,
+              "stop_reason": "length",
+              "prompt_tokens": 845,
+              "output_tokens": 128,
+              "duration_seconds": 3.813209708
+            }
+          ]
+        },
+        "marked": {
+          "affected": null,
+          "calls": [
+            {
+              "response": "",
+              "thinking_present": true,
+              "stop_reason": "length",
+              "prompt_tokens": 962,
+              "output_tokens": 128,
+              "duration_seconds": 2.522668708
+            }
+          ]
+        },
+        "predict_outputs": {
+          "affected": null,
+          "calls": [
+            {
+              "response": "",
+              "thinking_present": true,
+              "stop_reason": "length",
+              "prompt_tokens": 553,
+              "output_tokens": 128,
+              "duration_seconds": 2.995695458
+            },
+            {
+              "response": "",
+              "thinking_present": true,
+              "stop_reason": "length",
+              "prompt_tokens": 553,
+              "output_tokens": 128,
+              "duration_seconds": 3.016798584
+            }
+          ]
+        }
+      }
+    },
+    {
+      "case_id": "82.1.3",
+      "task_id": "Groovy/16",
+      "edit_type": "compound",
+      "affected": true,
+      "predictions": {
+        "direct": {
+          "affected": null,
+          "calls": [
+            {
+              "response": "",
+              "thinking_present": true,
+              "stop_reason": "length",
+              "prompt_tokens": 842,
+              "output_tokens": 128,
+              "duration_seconds": 2.400730333
+            }
+          ]
+        },
+        "marked": {
+          "affected": null,
+          "calls": [
+            {
+              "response": "",
+              "thinking_present": true,
+              "stop_reason": "length",
+              "prompt_tokens": 959,
+              "output_tokens": 128,
+              "duration_seconds": 2.421481167
+            }
+          ]
+        },
+        "predict_outputs": {
+          "affected": null,
+          "calls": [
+            {
+              "response": "",
+              "thinking_present": true,
+              "stop_reason": "length",
+              "prompt_tokens": 550,
+              "output_tokens": 128,
+              "duration_seconds": 2.392056709
+            },
+            {
+              "response": "",
+              "thinking_present": true,
+              "stop_reason": "length",
+              "prompt_tokens": 550,
+              "output_tokens": 128,
+              "duration_seconds": 2.69192125
+            }
+          ]
+        }
+      }
+    },
+    {
+      "case_id": "82.1.4",
+      "task_id": "Groovy/16",
+      "edit_type": "compound",
+      "affected": false,
+      "predictions": {
+        "direct": {
+          "affected": null,
+          "calls": [
+            {
+              "response": "",
+              "thinking_present": true,
+              "stop_reason": "length",
+              "prompt_tokens": 843,
+              "output_tokens": 128,
+              "duration_seconds": 2.31615425
+            }
+          ]
+        },
+        "marked": {
+          "affected": null,
+          "calls": [
+            {
+              "response": "",
+              "thinking_present": true,
+              "stop_reason": "length",
+              "prompt_tokens": 960,
+              "output_tokens": 128,
+              "duration_seconds": 2.647893125
+            }
+          ]
+        },
+        "predict_outputs": {
+          "affected": null,
+          "calls": [
+            {
+              "response": "",
+              "thinking_present": true,
+              "stop_reason": "length",
+              "prompt_tokens": 551,
+              "output_tokens": 128,
+              "duration_seconds": 2.362611667
+            },
+            {
+              "response": "",
+              "thinking_present": true,
+              "stop_reason": "length",
+              "prompt_tokens": 551,
+              "output_tokens": 128,
+              "duration_seconds": 2.455832041
+            }
+          ]
+        }
+      }
+    },
+    {
+      "case_id": "35.1.1",
+      "task_id": "Common Lisp/36",
+      "edit_type": "compound",
+      "affected": false,
+      "predictions": {
+        "direct": {
+          "affected": null,
+          "calls": [
+            {
+              "response": "",
+              "thinking_present": true,
+              "stop_reason": "length",
+              "prompt_tokens": 465,
+              "output_tokens": 128,
+              "duration_seconds": 2.863328334
+            }
+          ]
+        },
+        "marked": {
+          "affected": null,
+          "calls": [
+            {
+              "response": "",
+              "thinking_present": true,
+              "stop_reason": "length",
+              "prompt_tokens": 584,
+              "output_tokens": 128,
+              "duration_seconds": 3.410137125
+            }
+          ]
+        },
+        "predict_outputs": {
+          "affected": null,
+          "calls": [
+            {
+              "response": "",
+              "thinking_present": true,
+              "stop_reason": "length",
+              "prompt_tokens": 369,
+              "output_tokens": 128,
+              "duration_seconds": 2.8519985
+            },
+            {
+              "response": "",
+              "thinking_present": true,
+              "stop_reason": "length",
+              "prompt_tokens": 369,
+              "output_tokens": 128,
+              "duration_seconds": 2.7772015
+            }
+          ]
+        }
+      }
+    },
+    {
+      "case_id": "35.1.2",
+      "task_id": "Common Lisp/36",
+      "edit_type": "compound",
+      "affected": false,
+      "predictions": {
+        "direct": {
+          "affected": null,
+          "calls": [
+            {
+              "response": "",
+              "thinking_present": true,
+              "stop_reason": "length",
+              "prompt_tokens": 461,
+              "output_tokens": 128,
+              "duration_seconds": 2.71766
+            }
+          ]
+        },
+        "marked": {
+          "affected": null,
+          "calls": [
+            {
+              "response": "",
+              "thinking_present": true,
+              "stop_reason": "length",
+              "prompt_tokens": 580,
+              "output_tokens": 128,
+              "duration_seconds": 2.550131583
+            }
+          ]
+        },
+        "predict_outputs": {
+          "affected": null,
+          "calls": [
+            {
+              "response": "",
+              "thinking_present": true,
+              "stop_reason": "length",
+              "prompt_tokens": 365,
+              "output_tokens": 128,
+              "duration_seconds": 2.83689925
+            },
+            {
+              "response": "",
+              "thinking_present": true,
+              "stop_reason": "length",
+              "prompt_tokens": 365,
+              "output_tokens": 128,
+              "duration_seconds": 2.833104875
+            }
+          ]
+        }
+      }
+    },
+    {
+      "case_id": "35.1.3",
+      "task_id": "Common Lisp/36",
+      "edit_type": "compound",
+      "affected": true,
+      "predictions": {
+        "direct": {
+          "affected": null,
+          "calls": [
+            {
+              "response": "",
+              "thinking_present": true,
+              "stop_reason": "length",
+              "prompt_tokens": 473,
+              "output_tokens": 128,
+              "duration_seconds": 2.204011708
+            }
+          ]
+        },
+        "marked": {
+          "affected": null,
+          "calls": [
+            {
+              "response": "",
+              "thinking_present": true,
+              "stop_reason": "length",
+              "prompt_tokens": 592,
+              "output_tokens": 128,
+              "duration_seconds": 2.601509
+            }
+          ]
+        },
+        "predict_outputs": {
+          "affected": null,
+          "calls": [
+            {
+              "response": "",
+              "thinking_present": true,
+              "stop_reason": "length",
+              "prompt_tokens": 377,
+              "output_tokens": 128,
+              "duration_seconds": 2.524894833
+            },
+            {
+              "response": "",
+              "thinking_present": true,
+              "stop_reason": "length",
+              "prompt_tokens": 377,
+              "output_tokens": 128,
+              "duration_seconds": 2.53039625
+            }
+          ]
+        }
+      }
+    },
+    {
+      "case_id": "35.1.4",
+      "task_id": "Common Lisp/36",
+      "edit_type": "compound",
+      "affected": true,
+      "predictions": {
+        "direct": {
+          "affected": null,
+          "calls": [
+            {
+              "response": "",
+              "thinking_present": true,
+              "stop_reason": "length",
+              "prompt_tokens": 467,
+              "output_tokens": 128,
+              "duration_seconds": 2.020981917
+            }
+          ]
+        },
+        "marked": {
+          "affected": null,
+          "calls": [
+            {
+              "response": "",
+              "thinking_present": true,
+              "stop_reason": "length",
+              "prompt_tokens": 586,
+              "output_tokens": 128,
+              "duration_seconds": 2.692682917
+            }
+          ]
+        },
+        "predict_outputs": {
+          "affected": null,
+          "calls": [
+            {
+              "response": "",
+              "thinking_present": true,
+              "stop_reason": "length",
+              "prompt_tokens": 371,
+              "output_tokens": 128,
+              "duration_seconds": 2.571494
+            },
+            {
+              "response": "",
+              "thinking_present": true,
+              "stop_reason": "length",
+              "prompt_tokens": 371,
+              "output_tokens": 128,
+              "duration_seconds": 2.46116025
+            }
+          ]
+        }
+      }
+    },
+    {
+      "case_id": "225.1.1",
+      "task_id": "Visual Basic/35",
+      "edit_type": "compound",
+      "affected": true,
+      "predictions": {
+        "direct": {
+          "affected": null,
+          "calls": [
+            {
+              "response": "",
+              "thinking_present": true,
+              "stop_reason": "length",
+              "prompt_tokens": 398,
+              "output_tokens": 128,
+              "duration_seconds": 2.84186925
+            }
+          ]
+        },
+        "marked": {
+          "affected": null,
+          "calls": [
+            {
+              "response": "",
+              "thinking_present": true,
+              "stop_reason": "length",
+              "prompt_tokens": 470,
+              "output_tokens": 128,
+              "duration_seconds": 2.867061792
+            }
+          ]
+        },
+        "predict_outputs": {
+          "affected": null,
+          "calls": [
+            {
+              "response": "",
+              "thinking_present": true,
+              "stop_reason": "length",
+              "prompt_tokens": 333,
+              "output_tokens": 128,
+              "duration_seconds": 2.3976315
+            },
+            {
+              "response": "",
+              "thinking_present": true,
+              "stop_reason": "length",
+              "prompt_tokens": 336,
+              "output_tokens": 128,
+              "duration_seconds": 2.383072833
+            }
+          ]
+        }
+      }
+    },
+    {
+      "case_id": "225.1.2",
+      "task_id": "Visual Basic/35",
+      "edit_type": "compound",
+      "affected": false,
+      "predictions": {
+        "direct": {
+          "affected": null,
+          "calls": [
+            {
+              "response": "",
+              "thinking_present": true,
+              "stop_reason": "length",
+              "prompt_tokens": 383,
+              "output_tokens": 128,
+              "duration_seconds": 2.744640792
+            }
+          ]
+        },
+        "marked": {
+          "affected": null,
+          "calls": [
+            {
+              "response": "",
+              "thinking_present": true,
+              "stop_reason": "length",
+              "prompt_tokens": 455,
+              "output_tokens": 128,
+              "duration_seconds": 2.163150333
+            }
+          ]
+        },
+        "predict_outputs": {
+          "affected": null,
+          "calls": [
+            {
+              "response": "",
+              "thinking_present": true,
+              "stop_reason": "length",
+              "prompt_tokens": 318,
+              "output_tokens": 128,
+              "duration_seconds": 2.816387875
+            },
+            {
+              "response": "",
+              "thinking_present": true,
+              "stop_reason": "length",
+              "prompt_tokens": 321,
+              "output_tokens": 128,
+              "duration_seconds": 2.565820416
+            }
+          ]
+        }
+      }
+    },
+    {
+      "case_id": "225.1.3",
+      "task_id": "Visual Basic/35",
+      "edit_type": "compound",
+      "affected": false,
+      "predictions": {
+        "direct": {
+          "affected": null,
+          "calls": [
+            {
+              "response": "",
+              "thinking_present": true,
+              "stop_reason": "length",
+              "prompt_tokens": 381,
+              "output_tokens": 128,
+              "duration_seconds": 2.263790541
+            }
+          ]
+        },
+        "marked": {
+          "affected": null,
+          "calls": [
+            {
+              "response": "",
+              "thinking_present": true,
+              "stop_reason": "length",
+              "prompt_tokens": 453,
+              "output_tokens": 128,
+              "duration_seconds": 2.396564125
+            }
+          ]
+        },
+        "predict_outputs": {
+          "affected": null,
+          "calls": [
+            {
+              "response": "",
+              "thinking_present": true,
+              "stop_reason": "length",
+              "prompt_tokens": 316,
+              "output_tokens": 128,
+              "duration_seconds": 2.157477916
+            },
+            {
+              "response": "",
+              "thinking_present": true,
+              "stop_reason": "length",
+              "prompt_tokens": 319,
+              "output_tokens": 128,
+              "duration_seconds": 2.575724792
+            }
+          ]
+        }
+      }
+    },
+    {
+      "case_id": "225.1.4",
+      "task_id": "Visual Basic/35",
+      "edit_type": "compound",
+      "affected": true,
+      "predictions": {
+        "direct": {
+          "affected": null,
+          "calls": [
+            {
+              "response": "",
+              "thinking_present": true,
+              "stop_reason": "length",
+              "prompt_tokens": 401,
+              "output_tokens": 128,
+              "duration_seconds": 2.202648917
+            }
+          ]
+        },
+        "marked": {
+          "affected": null,
+          "calls": [
+            {
+              "response": "",
+              "thinking_present": true,
+              "stop_reason": "length",
+              "prompt_tokens": 473,
+              "output_tokens": 128,
+              "duration_seconds": 2.43669425
+            }
+          ]
+        },
+        "predict_outputs": {
+          "affected": null,
+          "calls": [
+            {
+              "response": "",
+              "thinking_present": true,
+              "stop_reason": "length",
+              "prompt_tokens": 336,
+              "output_tokens": 128,
+              "duration_seconds": 2.1298315
+            },
+            {
+              "response": "",
+              "thinking_present": true,
+              "stop_reason": "length",
+              "prompt_tokens": 339,
+              "output_tokens": 128,
+              "duration_seconds": 2.058270625
+            }
+          ]
+        }
+      }
+    },
+    {
+      "case_id": "147.1.1",
+      "task_id": "PowerShell/31",
+      "edit_type": "compound",
+      "affected": false,
+      "predictions": {
+        "direct": {
+          "affected": null,
+          "calls": [
+            {
+              "response": "",
+              "thinking_present": true,
+              "stop_reason": "length",
+              "prompt_tokens": 468,
+              "output_tokens": 128,
+              "duration_seconds": 3.367557333
+            }
+          ]
+        },
+        "marked": {
+          "affected": null,
+          "calls": [
+            {
+              "response": "",
+              "thinking_present": true,
+              "stop_reason": "length",
+              "prompt_tokens": 579,
+              "output_tokens": 128,
+              "duration_seconds": 3.576960459
+            }
+          ]
+        },
+        "predict_outputs": {
+          "affected": null,
+          "calls": [
+            {
+              "response": "",
+              "thinking_present": true,
+              "stop_reason": "length",
+              "prompt_tokens": 370,
+              "output_tokens": 128,
+              "duration_seconds": 2.79292875
+            },
+            {
+              "response": "",
+              "thinking_present": true,
+              "stop_reason": "length",
+              "prompt_tokens": 370,
+              "output_tokens": 128,
+              "duration_seconds": 2.831906667
+            }
+          ]
+        }
+      }
+    },
+    {
+      "case_id": "147.1.2",
+      "task_id": "PowerShell/31",
+      "edit_type": "compound",
+      "affected": true,
+      "predictions": {
+        "direct": {
+          "affected": null,
+          "calls": [
+            {
+              "response": "",
+              "thinking_present": true,
+              "stop_reason": "length",
+              "prompt_tokens": 474,
+              "output_tokens": 128,
+              "duration_seconds": 3.14885925
+            }
+          ]
+        },
+        "marked": {
+          "affected": null,
+          "calls": [
+            {
+              "response": "",
+              "thinking_present": true,
+              "stop_reason": "length",
+              "prompt_tokens": 585,
+              "output_tokens": 128,
+              "duration_seconds": 2.49720775
+            }
+          ]
+        },
+        "predict_outputs": {
+          "affected": null,
+          "calls": [
+            {
+              "response": "",
+              "thinking_present": true,
+              "stop_reason": "length",
+              "prompt_tokens": 376,
+              "output_tokens": 128,
+              "duration_seconds": 2.486158875
+            },
+            {
+              "response": "",
+              "thinking_present": true,
+              "stop_reason": "length",
+              "prompt_tokens": 376,
+              "output_tokens": 128,
+              "duration_seconds": 2.551257167
+            }
+          ]
+        }
+      }
+    },
+    {
+      "case_id": "147.1.3",
+      "task_id": "PowerShell/31",
+      "edit_type": "compound",
+      "affected": false,
+      "predictions": {
+        "direct": {
+          "affected": null,
+          "calls": [
+            {
+              "response": "",
+              "thinking_present": true,
+              "stop_reason": "length",
+              "prompt_tokens": 504,
+              "output_tokens": 128,
+              "duration_seconds": 3.100470542
+            }
+          ]
+        },
+        "marked": {
+          "affected": null,
+          "calls": [
+            {
+              "response": "",
+              "thinking_present": true,
+              "stop_reason": "length",
+              "prompt_tokens": 615,
+              "output_tokens": 128,
+              "duration_seconds": 2.510682667
+            }
+          ]
+        },
+        "predict_outputs": {
+          "affected": null,
+          "calls": [
+            {
+              "response": "",
+              "thinking_present": true,
+              "stop_reason": "length",
+              "prompt_tokens": 406,
+              "output_tokens": 128,
+              "duration_seconds": 2.549133958
+            },
+            {
+              "response": "",
+              "thinking_present": true,
+              "stop_reason": "length",
+              "prompt_tokens": 406,
+              "output_tokens": 128,
+              "duration_seconds": 2.667917167
+            }
+          ]
+        }
+      }
+    },
+    {
+      "case_id": "147.1.4",
+      "task_id": "PowerShell/31",
+      "edit_type": "compound",
+      "affected": true,
+      "predictions": {
+        "direct": {
+          "affected": null,
+          "calls": [
+            {
+              "response": "",
+              "thinking_present": true,
+              "stop_reason": "length",
+              "prompt_tokens": 483,
+              "output_tokens": 128,
+              "duration_seconds": 2.371255375
+            }
+          ]
+        },
+        "marked": {
+          "affected": null,
+          "calls": [
+            {
+              "response": "",
+              "thinking_present": true,
+              "stop_reason": "length",
+              "prompt_tokens": 594,
+              "output_tokens": 128,
+              "duration_seconds": 2.431087625
+            }
+          ]
+        },
+        "predict_outputs": {
+          "affected": null,
+          "calls": [
+            {
+              "response": "",
+              "thinking_present": true,
+              "stop_reason": "length",
+              "prompt_tokens": 385,
+              "output_tokens": 128,
+              "duration_seconds": 2.480087792
+            },
+            {
+              "response": "",
+              "thinking_present": true,
+              "stop_reason": "length",
+              "prompt_tokens": 385,
+              "output_tokens": 128,
+              "duration_seconds": 2.295481583
+            }
+          ]
+        }
+      }
+    },
+    {
+      "case_id": "166.1.1",
+      "task_id": "Racket/4",
+      "edit_type": "compound",
+      "affected": false,
+      "predictions": {
+        "direct": {
+          "affected": null,
+          "calls": [
+            {
+              "response": "",
+              "thinking_present": true,
+              "stop_reason": "length",
+              "prompt_tokens": 354,
+              "output_tokens": 128,
+              "duration_seconds": 2.243496041
+            }
+          ]
+        },
+        "marked": {
+          "affected": null,
+          "calls": [
+            {
+              "response": "",
+              "thinking_present": true,
+              "stop_reason": "length",
+              "prompt_tokens": 440,
+              "output_tokens": 128,
+              "duration_seconds": 3.197915375
+            }
+          ]
+        },
+        "predict_outputs": {
+          "affected": null,
+          "calls": [
+            {
+              "response": "",
+              "thinking_present": true,
+              "stop_reason": "length",
+              "prompt_tokens": 305,
+              "output_tokens": 128,
+              "duration_seconds": 2.560460417
+            },
+            {
+              "response": "",
+              "thinking_present": true,
+              "stop_reason": "length",
+              "prompt_tokens": 305,
+              "output_tokens": 128,
+              "duration_seconds": 2.699618125
+            }
+          ]
+        }
+      }
+    },
+    {
+      "case_id": "166.1.2",
+      "task_id": "Racket/4",
+      "edit_type": "compound",
+      "affected": true,
+      "predictions": {
+        "direct": {
+          "affected": null,
+          "calls": [
+            {
+              "response": "",
+              "thinking_present": true,
+              "stop_reason": "length",
+              "prompt_tokens": 371,
+              "output_tokens": 128,
+              "duration_seconds": 2.180341458
+            }
+          ]
+        },
+        "marked": {
+          "affected": null,
+          "calls": [
+            {
+              "response": "",
+              "thinking_present": true,
+              "stop_reason": "length",
+              "prompt_tokens": 457,
+              "output_tokens": 128,
+              "duration_seconds": 2.678368917
+            }
+          ]
+        },
+        "predict_outputs": {
+          "affected": null,
+          "calls": [
+            {
+              "response": "",
+              "thinking_present": true,
+              "stop_reason": "length",
+              "prompt_tokens": 322,
+              "output_tokens": 128,
+              "duration_seconds": 2.794239
+            },
+            {
+              "response": "",
+              "thinking_present": true,
+              "stop_reason": "length",
+              "prompt_tokens": 322,
+              "output_tokens": 128,
+              "duration_seconds": 2.77310325
+            }
+          ]
+        }
+      }
+    },
+    {
+      "case_id": "166.1.3",
+      "task_id": "Racket/4",
+      "edit_type": "compound",
+      "affected": true,
+      "predictions": {
+        "direct": {
+          "affected": null,
+          "calls": [
+            {
+              "response": "",
+              "thinking_present": true,
+              "stop_reason": "length",
+              "prompt_tokens": 363,
+              "output_tokens": 128,
+              "duration_seconds": 1.745568209
+            }
+          ]
+        },
+        "marked": {
+          "affected": null,
+          "calls": [
+            {
+              "response": "",
+              "thinking_present": true,
+              "stop_reason": "length",
+              "prompt_tokens": 449,
+              "output_tokens": 128,
+              "duration_seconds": 2.686530458
+            }
+          ]
+        },
+        "predict_outputs": {
+          "affected": null,
+          "calls": [
+            {
+              "response": "",
+              "thinking_present": true,
+              "stop_reason": "length",
+              "prompt_tokens": 314,
+              "output_tokens": 128,
+              "duration_seconds": 2.568216417
+            },
+            {
+              "response": "",
+              "thinking_present": true,
+              "stop_reason": "length",
+              "prompt_tokens": 314,
+              "output_tokens": 128,
+              "duration_seconds": 2.5901975
+            }
+          ]
+        }
+      }
+    },
+    {
+      "case_id": "166.1.4",
+      "task_id": "Racket/4",
+      "edit_type": "compound",
+      "affected": false,
+      "predictions": {
+        "direct": {
+          "affected": null,
+          "calls": [
+            {
+              "response": "",
+              "thinking_present": true,
+              "stop_reason": "length",
+              "prompt_tokens": 357,
+              "output_tokens": 128,
+              "duration_seconds": 1.864587
+            }
+          ]
+        },
+        "marked": {
+          "affected": null,
+          "calls": [
+            {
+              "response": "",
+              "thinking_present": true,
+              "stop_reason": "length",
+              "prompt_tokens": 443,
+              "output_tokens": 128,
+              "duration_seconds": 2.708931583
+            }
+          ]
+        },
+        "predict_outputs": {
+          "affected": null,
+          "calls": [
+            {
+              "response": "",
+              "thinking_present": true,
+              "stop_reason": "length",
+              "prompt_tokens": 308,
+              "output_tokens": 128,
+              "duration_seconds": 2.210790916
+            },
+            {
+              "response": "",
+              "thinking_present": true,
+              "stop_reason": "length",
+              "prompt_tokens": 308,
+              "output_tokens": 128,
+              "duration_seconds": 2.802237625
+            }
+          ]
+        }
+      }
+    },
+    {
+      "case_id": "58.1.1",
+      "task_id": "Emacs Lisp/23",
+      "edit_type": "compound",
+      "affected": true,
+      "predictions": {
+        "direct": {
+          "affected": null,
+          "calls": [
+            {
+              "response": "",
+              "thinking_present": true,
+              "stop_reason": "length",
+              "prompt_tokens": 552,
+              "output_tokens": 128,
+              "duration_seconds": 3.577787542
+            }
+          ]
+        },
+        "marked": {
+          "affected": null,
+          "calls": [
+            {
+              "response": "",
+              "thinking_present": true,
+              "stop_reason": "length",
+              "prompt_tokens": 630,
+              "output_tokens": 128,
+              "duration_seconds": 3.22943825
+            }
+          ]
+        },
+        "predict_outputs": {
+          "affected": null,
+          "calls": [
+            {
+              "response": "",
+              "thinking_present": true,
+              "stop_reason": "length",
+              "prompt_tokens": 404,
+              "output_tokens": 128,
+              "duration_seconds": 2.981594417
+            },
+            {
+              "response": "",
+              "thinking_present": true,
+              "stop_reason": "length",
+              "prompt_tokens": 407,
+              "output_tokens": 128,
+              "duration_seconds": 3.039777291
+            }
+          ]
+        }
+      }
+    },
+    {
+      "case_id": "58.1.2",
+      "task_id": "Emacs Lisp/23",
+      "edit_type": "compound",
+      "affected": false,
+      "predictions": {
+        "direct": {
+          "affected": null,
+          "calls": [
+            {
+              "response": "",
+              "thinking_present": true,
+              "stop_reason": "length",
+              "prompt_tokens": 551,
+              "output_tokens": 128,
+              "duration_seconds": 3.187763791
+            }
+          ]
+        },
+        "marked": {
+          "affected": null,
+          "calls": [
+            {
+              "response": "",
+              "thinking_present": true,
+              "stop_reason": "length",
+              "prompt_tokens": 629,
+              "output_tokens": 128,
+              "duration_seconds": 2.426255959
+            }
+          ]
+        },
+        "predict_outputs": {
+          "affected": null,
+          "calls": [
+            {
+              "response": "",
+              "thinking_present": true,
+              "stop_reason": "length",
+              "prompt_tokens": 403,
+              "output_tokens": 128,
+              "duration_seconds": 2.541071584
+            },
+            {
+              "response": "",
+              "thinking_present": true,
+              "stop_reason": "length",
+              "prompt_tokens": 406,
+              "output_tokens": 128,
+              "duration_seconds": 2.627258125
+            }
+          ]
+        }
+      }
+    },
+    {
+      "case_id": "58.1.3",
+      "task_id": "Emacs Lisp/23",
+      "edit_type": "compound",
+      "affected": true,
+      "predictions": {
+        "direct": {
+          "affected": null,
+          "calls": [
+            {
+              "response": "",
+              "thinking_present": true,
+              "stop_reason": "length",
+              "prompt_tokens": 552,
+              "output_tokens": 128,
+              "duration_seconds": 2.365655667
+            }
+          ]
+        },
+        "marked": {
+          "affected": null,
+          "calls": [
+            {
+              "response": "",
+              "thinking_present": true,
+              "stop_reason": "length",
+              "prompt_tokens": 630,
+              "output_tokens": 128,
+              "duration_seconds": 2.347590625
+            }
+          ]
+        },
+        "predict_outputs": {
+          "affected": null,
+          "calls": [
+            {
+              "response": "",
+              "thinking_present": true,
+              "stop_reason": "length",
+              "prompt_tokens": 404,
+              "output_tokens": 128,
+              "duration_seconds": 2.581894292
+            },
+            {
+              "response": "",
+              "thinking_present": true,
+              "stop_reason": "length",
+              "prompt_tokens": 407,
+              "output_tokens": 128,
+              "duration_seconds": 2.67633
+            }
+          ]
+        }
+      }
+    },
+    {
+      "case_id": "58.1.4",
+      "task_id": "Emacs Lisp/23",
+      "edit_type": "compound",
+      "affected": false,
+      "predictions": {
+        "direct": {
+          "affected": null,
+          "calls": [
+            {
+              "response": "",
+              "thinking_present": true,
+              "stop_reason": "length",
+              "prompt_tokens": 551,
+              "output_tokens": 128,
+              "duration_seconds": 2.256591458
+            }
+          ]
+        },
+        "marked": {
+          "affected": null,
+          "calls": [
+            {
+              "response": "",
+              "thinking_present": true,
+              "stop_reason": "length",
+              "prompt_tokens": 629,
+              "output_tokens": 128,
+              "duration_seconds": 2.5598465
+            }
+          ]
+        },
+        "predict_outputs": {
+          "affected": null,
+          "calls": [
+            {
+              "response": "",
+              "thinking_present": true,
+              "stop_reason": "length",
+              "prompt_tokens": 403,
+              "output_tokens": 128,
+              "duration_seconds": 2.482944666
+            },
+            {
+              "response": "",
+              "thinking_present": true,
+              "stop_reason": "length",
+              "prompt_tokens": 406,
+              "output_tokens": 128,
+              "duration_seconds": 2.46557575
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "overall": {
+    "direct": {
+      "cases": 52,
+      "correct": 0,
+      "balanced_accuracy": 0.0,
+      "f1": 0.0,
+      "missed_change_rate": 0.0,
+      "false_alarm_rate": 0.0,
+      "invalid_responses": 52,
+      "model_calls": 52,
+      "prompt_tokens": 25467,
+      "output_tokens": 6656
+    },
+    "marked": {
+      "cases": 52,
+      "correct": 0,
+      "balanced_accuracy": 0.0,
+      "f1": 0.0,
+      "missed_change_rate": 0.0,
+      "false_alarm_rate": 0.0,
+      "invalid_responses": 52,
+      "model_calls": 52,
+      "prompt_tokens": 30539,
+      "output_tokens": 6656
+    },
+    "predict_outputs": {
+      "cases": 52,
+      "correct": 0,
+      "balanced_accuracy": 0.0,
+      "f1": 0.0,
+      "missed_change_rate": 0.0,
+      "false_alarm_rate": 0.0,
+      "invalid_responses": 52,
+      "model_calls": 104,
+      "prompt_tokens": 39346,
+      "output_tokens": 13312
+    }
+  },
+  "by_edit_type": {
+    "compound": {
+      "direct": {
+        "cases": 52,
+        "correct": 0,
+        "balanced_accuracy": 0.0,
+        "f1": 0.0,
+        "missed_change_rate": 0.0,
+        "false_alarm_rate": 0.0,
+        "invalid_responses": 52,
+        "model_calls": 52,
+        "prompt_tokens": 25467,
+        "output_tokens": 6656
+      },
+      "marked": {
+        "cases": 52,
+        "correct": 0,
+        "balanced_accuracy": 0.0,
+        "f1": 0.0,
+        "missed_change_rate": 0.0,
+        "false_alarm_rate": 0.0,
+        "invalid_responses": 52,
+        "model_calls": 52,
+        "prompt_tokens": 30539,
+        "output_tokens": 6656
+      },
+      "predict_outputs": {
+        "cases": 52,
+        "correct": 0,
+        "balanced_accuracy": 0.0,
+        "f1": 0.0,
+        "missed_change_rate": 0.0,
+        "false_alarm_rate": 0.0,
+        "invalid_responses": 52,
+        "model_calls": 104,
+        "prompt_tokens": 39346,
+        "output_tokens": 13312
+      }
+    }
+  }
+}

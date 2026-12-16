@@ -1,0 +1,316 @@
+{
+  "seed": 42,
+  "single_edit_plan_sha256": "80b462a5689996e574c6d16709adb9cded9cd88442f237eedd04b7a3aa595aa2",
+  "benchmark_sha256": "5dd9439393ceb3031d2e0fc8713553e2949440fb94f0c83b2c25c9c0b4756319",
+  "python_image": "python@sha256:07d4824036af339fa1b6ef769cc99d9c10a141769538b52b3b597c84f7a7b535",
+  "tasks": [
+    {
+      "id": 220,
+      "function": "maximize_value",
+      "edit_types": [
+        "arithmetic",
+        "sequence handling"
+      ],
+      "test_inputs": 5,
+      "eligible_changed_inputs": 3,
+      "eligible_unchanged_inputs": 2
+    },
+    {
+      "id": 4,
+      "function": "steps_to_palindrome",
+      "edit_types": [
+        "comparison",
+        "arithmetic"
+      ],
+      "test_inputs": 5,
+      "eligible_changed_inputs": 3,
+      "eligible_unchanged_inputs": 2
+    },
+    {
+      "id": 194,
+      "function": "length_of_last_word",
+      "edit_types": [
+        "comparison",
+        "arithmetic"
+      ],
+      "excluded": "Both edits target the same source line"
+    },
+    {
+      "id": 87,
+      "function": "diagonal_sum",
+      "edit_types": [
+        "sequence handling",
+        "arithmetic"
+      ],
+      "test_inputs": 5,
+      "excluded": "Fewer than two changed or two unchanged returning inputs"
+    },
+    {
+      "id": 138,
+      "function": "total_surface_area",
+      "edit_types": [
+        "comparison",
+        "sequence handling"
+      ],
+      "test_inputs": 4,
+      "excluded": "Fewer than two changed or two unchanged returning inputs"
+    },
+    {
+      "id": 56,
+      "function": "dominant_index",
+      "edit_types": [
+        "comparison",
+        "sequence handling"
+      ],
+      "test_inputs": 5,
+      "eligible_changed_inputs": 3,
+      "eligible_unchanged_inputs": 2
+    },
+    {
+      "id": 9,
+      "function": "count_coloring_methods",
+      "edit_types": [
+        "arithmetic",
+        "comparison"
+      ],
+      "test_inputs": 9,
+      "eligible_changed_inputs": 7,
+      "eligible_unchanged_inputs": 2
+    },
+    {
+      "id": 222,
+      "function": "sum_of_xor_subarrays",
+      "edit_types": [
+        "sequence handling",
+        "arithmetic"
+      ],
+      "test_inputs": 11,
+      "eligible_changed_inputs": 8,
+      "eligible_unchanged_inputs": 3
+    },
+    {
+      "id": 15,
+      "function": "expected_cuts",
+      "edit_types": [
+        "sequence handling",
+        "arithmetic"
+      ],
+      "test_inputs": 11,
+      "eligible_changed_inputs": 9,
+      "eligible_unchanged_inputs": 2
+    },
+    {
+      "id": 182,
+      "function": "max_lexicographic_string",
+      "edit_types": [
+        "comparison",
+        "sequence handling"
+      ],
+      "test_inputs": 4,
+      "excluded": "Fewer than two changed or two unchanged returning inputs"
+    },
+    {
+      "id": 61,
+      "function": "get_prime",
+      "edit_types": [
+        "arithmetic",
+        "sequence handling"
+      ],
+      "test_inputs": 4,
+      "eligible_changed_inputs": 2,
+      "eligible_unchanged_inputs": 2
+    },
+    {
+      "id": 83,
+      "function": "spiral_order",
+      "edit_types": [
+        "comparison",
+        "arithmetic"
+      ],
+      "test_inputs": 8,
+      "excluded": "Fewer than two changed or two unchanged returning inputs"
+    },
+    {
+      "id": 178,
+      "function": "final_min_weight_fish",
+      "edit_types": [
+        "comparison",
+        "sequence handling"
+      ],
+      "test_inputs": 5,
+      "excluded": "Fewer than two changed or two unchanged returning inputs"
+    },
+    {
+      "id": 204,
+      "function": "find_target_positions",
+      "edit_types": [
+        "comparison",
+        "sequence handling"
+      ],
+      "test_inputs": 7,
+      "excluded": "Fewer than two changed or two unchanged returning inputs"
+    },
+    {
+      "id": 129,
+      "function": "count_flu_infections",
+      "edit_types": [
+        "arithmetic",
+        "comparison"
+      ],
+      "test_inputs": 4,
+      "excluded": "Fewer than two changed or two unchanged returning inputs"
+    },
+    {
+      "id": 82,
+      "function": "remove_invalid_parentheses",
+      "edit_types": [
+        "arithmetic",
+        "comparison"
+      ],
+      "test_inputs": 7,
+      "eligible_changed_inputs": 3,
+      "eligible_unchanged_inputs": 4
+    },
+    {
+      "id": 35,
+      "function": "count_prime_sums",
+      "edit_types": [
+        "arithmetic",
+        "comparison"
+      ],
+      "test_inputs": 5,
+      "eligible_changed_inputs": 3,
+      "eligible_unchanged_inputs": 2
+    },
+    {
+      "id": 209,
+      "function": "most_frequent_target_after_key",
+      "edit_types": [
+        "sequence handling",
+        "arithmetic"
+      ],
+      "excluded": "Both edits target the same source line"
+    },
+    {
+      "id": 225,
+      "function": "find_intervals",
+      "edit_types": [
+        "sequence handling",
+        "comparison"
+      ],
+      "test_inputs": 4,
+      "eligible_changed_inputs": 2,
+      "eligible_unchanged_inputs": 2
+    },
+    {
+      "id": 147,
+      "function": "calculate_model_surface_area",
+      "edit_types": [
+        "arithmetic",
+        "comparison"
+      ],
+      "test_inputs": 4,
+      "eligible_changed_inputs": 2,
+      "eligible_unchanged_inputs": 2
+    },
+    {
+      "id": 203,
+      "function": "next_permutation",
+      "edit_types": [
+        "sequence handling",
+        "arithmetic"
+      ],
+      "test_inputs": 7,
+      "excluded": "Fewer than two changed or two unchanged returning inputs"
+    },
+    {
+      "id": 166,
+      "function": "last_stone_weight",
+      "edit_types": [
+        "comparison",
+        "arithmetic"
+      ],
+      "test_inputs": 5,
+      "eligible_changed_inputs": 2,
+      "eligible_unchanged_inputs": 3
+    },
+    {
+      "id": 92,
+      "function": "days_in_month",
+      "edit_types": [
+        "comparison",
+        "arithmetic"
+      ],
+      "excluded": "Both edits target the same source line"
+    },
+    {
+      "id": 14,
+      "function": "count_balanced_subsequences",
+      "edit_types": [
+        "comparison",
+        "arithmetic"
+      ],
+      "test_inputs": 14,
+      "excluded": "Fewer than two changed or two unchanged returning inputs"
+    },
+    {
+      "id": 179,
+      "function": "count_prime_pairs",
+      "edit_types": [
+        "sequence handling",
+        "arithmetic"
+      ],
+      "excluded": "Both edits target the same source line"
+    },
+    {
+      "id": 205,
+      "function": "find_substring_index",
+      "edit_types": [
+        "sequence handling",
+        "arithmetic"
+      ],
+      "test_inputs": 6,
+      "excluded": "Fewer than two changed or two unchanged returning inputs"
+    },
+    {
+      "id": 85,
+      "function": "traverse_diagonally",
+      "edit_types": [
+        "comparison",
+        "arithmetic"
+      ],
+      "excluded": "Both edits target the same source line"
+    },
+    {
+      "id": 68,
+      "function": "final_position",
+      "edit_types": [
+        "sequence handling",
+        "arithmetic"
+      ],
+      "test_inputs": 7,
+      "excluded": "Fewer than two changed or two unchanged returning inputs"
+    },
+    {
+      "id": 58,
+      "function": "goldbach_conjecture",
+      "edit_types": [
+        "sequence handling",
+        "comparison"
+      ],
+      "test_inputs": 5,
+      "eligible_changed_inputs": 3,
+      "eligible_unchanged_inputs": 2
+    },
+    {
+      "id": 86,
+      "function": "longest_increasing_path",
+      "edit_types": [
+        "sequence handling",
+        "comparison"
+      ],
+      "test_inputs": 7,
+      "excluded": "Fewer than two changed or two unchanged returning inputs"
+    }
+  ]
+}

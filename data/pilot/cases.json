@@ -1,0 +1,92 @@
+[
+  {
+    "id": 1,
+    "function": "determine_winner",
+    "edits": [
+      {
+        "type": "comparison",
+        "before": "if a_wins > b_wins:",
+        "after": "if a_wins >= b_wins:",
+        "inputs": ["(1, [0], [0])", "(2, [0], [2, 5])", "(3, [0], [2])", "(3, [0], [5])"]
+      },
+      {
+        "type": "arithmetic",
+        "before": "b_wins += 1",
+        "after": "b_wins += 2",
+        "inputs": ["(2, [0], [2, 5])", "(3, [0], [2, 2, 5])", "(3, [0], [2])", "(3, [0], [5])"]
+      }
+    ]
+  },
+  {
+    "id": 3,
+    "function": "find_longest_and_shortest_word",
+    "edits": [
+      {
+        "type": "sequence handling",
+        "before": "longest = max(words, key=len)",
+        "after": "longest = max(reversed(words), key=len)",
+        "inputs": ["('go up cat dog',)", "('red fox',)", "('a longer',)", "('tiny',)"]
+      },
+      {
+        "type": "string handling",
+        "before": "[A-Za-z]+",
+        "after": "[A-Za-z0-9]+",
+        "inputs": ["('abc 1234',)", "('ab12 z',)", "('Alpha, beta',)", "('a ! b',)"]
+      }
+    ]
+  },
+  {
+    "id": 7,
+    "function": "find_equal_opponents",
+    "edits": [
+      {
+        "type": "comparison",
+        "before": "abs(c1 - c2) <= 5",
+        "after": "abs(c1 - c2) < 5",
+        "inputs": ["([(90, 90, 90), (85, 90, 90)],)", "([(90, 90, 90), (95, 86, 90)],)", "([(90, 90, 90), (94, 90, 90)],)", "([(90, 90, 90), (96, 90, 90)],)"]
+      },
+      {
+        "type": "comparison",
+        "before": "abs(total1 - (c2 + m2 + e2)) <= 10",
+        "after": "abs(total1 - (c2 + m2 + e2)) <= 15",
+        "inputs": ["([(90, 90, 90), (94, 94, 94)],)", "([(90, 90, 90), (85, 85, 85)],)", "([(90, 90, 90), (95, 95, 90)],)", "([(90, 90, 90), (96, 91, 91)],)"]
+      }
+    ]
+  },
+  {
+    "id": 10,
+    "function": "create_id",
+    "edits": [
+      {
+        "type": "sequence handling",
+        "before": "rev2 = word2[::-1]",
+        "after": "rev2 = word2",
+        "inputs": ["('fish', 'cat')", "('a', 'hey')", "('ace', 'pop')", "('aa', 'z')"]
+      },
+      {
+        "type": "sequence handling",
+        "before": "itertools.zip_longest(word1, rev2, fillvalue='')",
+        "after": "zip(word1, rev2)",
+        "inputs": ["('abc', 'de')", "('a', 'hey')", "('abc', 'def')", "('a', 'z')"]
+      }
+    ]
+  },
+  {
+    "id": 23,
+    "function": "min_path_sum",
+    "edits": [
+      {
+        "type": "arithmetic",
+        "before": "dp[0][0] = grid[0][0]",
+        "after": "dp[0][0] = 0",
+        "inputs": ["([[8]],)", "([[1, 3], [4, 2]],)", "([[0]],)", "([[0, 3], [4, 2]],)"]
+      },
+      {
+        "type": "sequence handling",
+        "before": "dp[i][j] = grid[i][j] + min",
+        "after": "dp[i][j] = grid[i][j - 1] + min",
+        "inputs": ["([[1, 3], [4, 2]],)", "([[1, 1], [2, 7]],)", "([[8, 3]],)", "([[1, 3], [4, 4]],)"]
+      }
+    ]
+  }
+]

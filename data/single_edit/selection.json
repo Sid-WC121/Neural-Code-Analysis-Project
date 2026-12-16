@@ -1,0 +1,1269 @@
+{
+  "seed": 42,
+  "benchmark_sha256": "5dd9439393ceb3031d2e0fc8713553e2949440fb94f0c83b2c25c9c0b4756319",
+  "python_image": "python@sha256:07d4824036af339fa1b6ef769cc99d9c10a141769538b52b3b597c84f7a7b535",
+  "pilot_ids_excluded": [
+    1,
+    3,
+    7,
+    10,
+    23
+  ],
+  "edit_counts": {
+    "arithmetic": 22,
+    "sequence handling": 18,
+    "comparison": 20
+  },
+  "tasks": [
+    {
+      "id": 76,
+      "function": "word_score",
+      "test_inputs": 3,
+      "viable_edits": {},
+      "selected": false
+    },
+    {
+      "id": 213,
+      "function": "latest_departure_time",
+      "test_inputs": 6,
+      "viable_edits": {},
+      "selected": false
+    },
+    {
+      "id": 112,
+      "function": "bacteria_distribution",
+      "test_inputs": 2,
+      "viable_edits": {},
+      "selected": false
+    },
+    {
+      "id": 220,
+      "function": "maximize_value",
+      "test_inputs": 5,
+      "viable_edits": {
+        "arithmetic": 1,
+        "sequence handling": 3
+      },
+      "selected": true
+    },
+    {
+      "id": 122,
+      "function": "days_between_dates",
+      "test_inputs": 4,
+      "viable_edits": {},
+      "selected": false
+    },
+    {
+      "id": 132,
+      "function": "count_distribution_methods",
+      "test_inputs": 3,
+      "viable_edits": {},
+      "selected": false
+    },
+    {
+      "id": 20,
+      "function": "maximum_swap",
+      "test_inputs": 3,
+      "viable_edits": {},
+      "selected": false
+    },
+    {
+      "id": 4,
+      "function": "steps_to_palindrome",
+      "test_inputs": 5,
+      "viable_edits": {
+        "comparison": 1,
+        "arithmetic": 1
+      },
+      "selected": true
+    },
+    {
+      "id": 74,
+      "function": "day_of_year",
+      "test_inputs": 4,
+      "viable_edits": {
+        "comparison": 2
+      },
+      "selected": false
+    },
+    {
+      "id": 53,
+      "function": "find_common_favorites",
+      "test_inputs": 4,
+      "viable_edits": {
+        "comparison": 1
+      },
+      "selected": false
+    },
+    {
+      "id": 149,
+      "function": "get_special_primes",
+      "test_inputs": 2,
+      "viable_edits": {},
+      "selected": false
+    },
+    {
+      "id": 194,
+      "function": "length_of_last_word",
+      "test_inputs": 6,
+      "viable_edits": {
+        "comparison": 1,
+        "arithmetic": 1
+      },
+      "selected": true
+    },
+    {
+      "id": 140,
+      "function": "generate_snail_matrix",
+      "test_inputs": 3,
+      "viable_edits": {},
+      "selected": false
+    },
+    {
+      "id": 87,
+      "function": "diagonal_sum",
+      "test_inputs": 5,
+      "viable_edits": {
+        "arithmetic": 1,
+        "sequence handling": 2
+      },
+      "selected": true
+    },
+    {
+      "id": 180,
+      "function": "find_longest_palindrome",
+      "test_inputs": 6,
+      "viable_edits": {},
+      "selected": false
+    },
+    {
+      "id": 190,
+      "function": "generate_palindromes",
+      "test_inputs": 3,
+      "viable_edits": {},
+      "selected": false
+    },
+    {
+      "id": 54,
+      "function": "find_shortest_subarray_with_same_degree",
+      "test_inputs": 5,
+      "viable_edits": {
+        "arithmetic": 2
+      },
+      "selected": false
+    },
+    {
+      "id": 142,
+      "function": "min_level_diff_sum",
+      "test_inputs": 5,
+      "viable_edits": {},
+      "selected": false
+    },
+    {
+      "id": 38,
+      "function": "max_sum_in_grid",
+      "test_inputs": 2,
+      "viable_edits": {},
+      "selected": false
+    },
+    {
+      "id": 6,
+      "function": "count_queue_arrangements",
+      "test_inputs": 3,
+      "viable_edits": {},
+      "selected": false
+    },
+    {
+      "id": 181,
+      "function": "sum_of_unique_chars_scores",
+      "test_inputs": 3,
+      "viable_edits": {},
+      "selected": false
+    },
+    {
+      "id": 22,
+      "function": "min_steps",
+      "test_inputs": 3,
+      "viable_edits": {},
+      "selected": false
+    },
+    {
+      "id": 51,
+      "function": "total_time",
+      "test_inputs": 4,
+      "viable_edits": {
+        "arithmetic": 1
+      },
+      "selected": false
+    },
+    {
+      "id": 138,
+      "function": "total_surface_area",
+      "test_inputs": 4,
+      "viable_edits": {
+        "comparison": 1,
+        "sequence handling": 3
+      },
+      "selected": true
+    },
+    {
+      "id": 211,
+      "function": "find_missing_number",
+      "test_inputs": 5,
+      "viable_edits": {},
+      "selected": false
+    },
+    {
+      "id": 184,
+      "function": "count_plane_sections",
+      "test_inputs": 2,
+      "viable_edits": {},
+      "selected": false
+    },
+    {
+      "id": 56,
+      "function": "dominant_index",
+      "test_inputs": 5,
+      "viable_edits": {
+        "comparison": 1,
+        "sequence handling": 2
+      },
+      "selected": true
+    },
+    {
+      "id": 121,
+      "function": "get_next_day_date",
+      "test_inputs": 4,
+      "viable_edits": {},
+      "selected": false
+    },
+    {
+      "id": 9,
+      "function": "count_coloring_methods",
+      "test_inputs": 9,
+      "viable_edits": {
+        "comparison": 1,
+        "arithmetic": 1
+      },
+      "selected": true
+    },
+    {
+      "id": 221,
+      "function": "shift_characters",
+      "test_inputs": 3,
+      "viable_edits": {},
+      "selected": false
+    },
+    {
+      "id": 45,
+      "function": "find_indices",
+      "test_inputs": 3,
+      "viable_edits": {},
+      "selected": false
+    },
+    {
+      "id": 134,
+      "function": "max_distinct_letters",
+      "test_inputs": 3,
+      "viable_edits": {},
+      "selected": false
+    },
+    {
+      "id": 19,
+      "function": "find_longest_consecutive_ones_length",
+      "test_inputs": 6,
+      "viable_edits": {},
+      "selected": false
+    },
+    {
+      "id": 44,
+      "function": "find_original_stick_length",
+      "test_inputs": 3,
+      "viable_edits": {},
+      "selected": false
+    },
+    {
+      "id": 171,
+      "function": "find_optimal_meeting_place",
+      "test_inputs": 3,
+      "viable_edits": {},
+      "selected": false
+    },
+    {
+      "id": 79,
+      "function": "find_missing_and_duplicate_ids",
+      "test_inputs": 2,
+      "viable_edits": {},
+      "selected": false
+    },
+    {
+      "id": 71,
+      "function": "maximum_minimum_distance",
+      "test_inputs": 5,
+      "viable_edits": {
+        "comparison": 1
+      },
+      "selected": false
+    },
+    {
+      "id": 222,
+      "function": "sum_of_xor_subarrays",
+      "test_inputs": 11,
+      "viable_edits": {
+        "arithmetic": 1,
+        "sequence handling": 5
+      },
+      "selected": true
+    },
+    {
+      "id": 40,
+      "function": "decipher",
+      "test_inputs": 3,
+      "viable_edits": {},
+      "selected": false
+    },
+    {
+      "id": 197,
+      "function": "max_apples_collected",
+      "test_inputs": 5,
+      "viable_edits": {
+        "arithmetic": 1
+      },
+      "selected": false
+    },
+    {
+      "id": 196,
+      "function": "w",
+      "test_inputs": 6,
+      "viable_edits": {},
+      "selected": false
+    },
+    {
+      "id": 70,
+      "function": "max_contests",
+      "test_inputs": 5,
+      "viable_edits": {},
+      "selected": false
+    },
+    {
+      "id": 15,
+      "function": "expected_cuts",
+      "test_inputs": 11,
+      "viable_edits": {
+        "arithmetic": 6,
+        "sequence handling": 9
+      },
+      "selected": true
+    },
+    {
+      "id": 160,
+      "function": "count_chess_placements",
+      "test_inputs": 3,
+      "viable_edits": {},
+      "selected": false
+    },
+    {
+      "id": 182,
+      "function": "max_lexicographic_string",
+      "test_inputs": 4,
+      "viable_edits": {
+        "comparison": 2,
+        "arithmetic": 2,
+        "sequence handling": 1
+      },
+      "selected": true
+    },
+    {
+      "id": 61,
+      "function": "get_prime",
+      "test_inputs": 4,
+      "viable_edits": {
+        "arithmetic": 1,
+        "sequence handling": 2
+      },
+      "selected": true
+    },
+    {
+      "id": 137,
+      "function": "projection_area",
+      "test_inputs": 4,
+      "viable_edits": {
+        "comparison": 1
+      },
+      "selected": false
+    },
+    {
+      "id": 117,
+      "function": "calculate_max_vaccinations",
+      "test_inputs": 8,
+      "viable_edits": {},
+      "selected": false
+    },
+    {
+      "id": 83,
+      "function": "spiral_order",
+      "test_inputs": 8,
+      "viable_edits": {
+        "comparison": 2,
+        "arithmetic": 2,
+        "sequence handling": 5
+      },
+      "selected": true
+    },
+    {
+      "id": 124,
+      "function": "remaining_apples",
+      "test_inputs": 4,
+      "viable_edits": {
+        "arithmetic": 1
+      },
+      "selected": false
+    },
+    {
+      "id": 116,
+      "function": "count_words",
+      "test_inputs": 7,
+      "viable_edits": {},
+      "selected": false
+    },
+    {
+      "id": 106,
+      "function": "transform_letter_case",
+      "test_inputs": 8,
+      "viable_edits": {},
+      "selected": false
+    },
+    {
+      "id": 114,
+      "function": "fill_snake_matrix",
+      "test_inputs": 3,
+      "viable_edits": {},
+      "selected": false
+    },
+    {
+      "id": 161,
+      "function": "knight_tour_paths",
+      "test_inputs": 3,
+      "viable_edits": {},
+      "selected": false
+    },
+    {
+      "id": 52,
+      "function": "binary_search",
+      "test_inputs": 5,
+      "viable_edits": {
+        "sequence handling": 1
+      },
+      "selected": false
+    },
+    {
+      "id": 0,
+      "function": "find_amicable_numbers",
+      "test_inputs": 5,
+      "viable_edits": {},
+      "selected": false
+    },
+    {
+      "id": 183,
+      "function": "max_triangle_path_sum",
+      "test_inputs": 2,
+      "viable_edits": {},
+      "selected": false
+    },
+    {
+      "id": 219,
+      "function": "max_submatrix_sum",
+      "test_inputs": 5,
+      "viable_edits": {
+        "sequence handling": 3
+      },
+      "selected": false
+    },
+    {
+      "id": 24,
+      "function": "num_tile_possibilities",
+      "test_inputs": 3,
+      "viable_edits": {},
+      "selected": false
+    },
+    {
+      "id": 91,
+      "function": "find_number_triplets",
+      "test_inputs": 3,
+      "viable_edits": {},
+      "selected": false
+    },
+    {
+      "id": 113,
+      "function": "count_grass_clusters",
+      "test_inputs": 4,
+      "viable_edits": {},
+      "selected": false
+    },
+    {
+      "id": 46,
+      "function": "will_fish_be_in_danger",
+      "test_inputs": 5,
+      "viable_edits": {
+        "arithmetic": 1
+      },
+      "selected": false
+    },
+    {
+      "id": 178,
+      "function": "final_min_weight_fish",
+      "test_inputs": 5,
+      "viable_edits": {
+        "comparison": 1,
+        "sequence handling": 1
+      },
+      "selected": true
+    },
+    {
+      "id": 201,
+      "function": "evaluate_hand",
+      "test_inputs": 4,
+      "viable_edits": {},
+      "selected": false
+    },
+    {
+      "id": 148,
+      "function": "calculate_water_collection_time",
+      "test_inputs": 5,
+      "viable_edits": {},
+      "selected": false
+    },
+    {
+      "id": 89,
+      "function": "count_maze_paths",
+      "test_inputs": 3,
+      "viable_edits": {},
+      "selected": false
+    },
+    {
+      "id": 126,
+      "function": "compare_cards",
+      "test_inputs": 6,
+      "viable_edits": {
+        "comparison": 2
+      },
+      "selected": false
+    },
+    {
+      "id": 27,
+      "function": "is_divisible_into_three_palindromes",
+      "test_inputs": 3,
+      "viable_edits": {},
+      "selected": false
+    },
+    {
+      "id": 21,
+      "function": "find_added_letter",
+      "test_inputs": 3,
+      "viable_edits": {},
+      "selected": false
+    },
+    {
+      "id": 202,
+      "function": "min_operations_to_zero",
+      "test_inputs": 7,
+      "viable_edits": {
+        "comparison": 1
+      },
+      "selected": false
+    },
+    {
+      "id": 163,
+      "function": "minimum_cost_path",
+      "test_inputs": 2,
+      "viable_edits": {},
+      "selected": false
+    },
+    {
+      "id": 204,
+      "function": "find_target_positions",
+      "test_inputs": 7,
+      "viable_edits": {
+        "comparison": 1,
+        "sequence handling": 1
+      },
+      "selected": true
+    },
+    {
+      "id": 75,
+      "function": "hex_to_oct",
+      "test_inputs": 5,
+      "viable_edits": {
+        "arithmetic": 2
+      },
+      "selected": false
+    },
+    {
+      "id": 95,
+      "function": "find_largest_substring",
+      "test_inputs": 3,
+      "viable_edits": {},
+      "selected": false
+    },
+    {
+      "id": 188,
+      "function": "count_paths",
+      "test_inputs": 3,
+      "viable_edits": {},
+      "selected": false
+    },
+    {
+      "id": 55,
+      "function": "flood_fill",
+      "test_inputs": 3,
+      "viable_edits": {},
+      "selected": false
+    },
+    {
+      "id": 115,
+      "function": "is_lucky_word",
+      "test_inputs": 4,
+      "viable_edits": {},
+      "selected": false
+    },
+    {
+      "id": 90,
+      "function": "max_removable_lamps",
+      "test_inputs": 5,
+      "viable_edits": {
+        "arithmetic": 1
+      },
+      "selected": false
+    },
+    {
+      "id": 63,
+      "function": "remove_duplicates_list",
+      "test_inputs": 3,
+      "viable_edits": {},
+      "selected": false
+    },
+    {
+      "id": 216,
+      "function": "find_max_population_year",
+      "test_inputs": 7,
+      "viable_edits": {
+        "comparison": 1
+      },
+      "selected": false
+    },
+    {
+      "id": 96,
+      "function": "can_travel_maze",
+      "test_inputs": 3,
+      "viable_edits": {},
+      "selected": false
+    },
+    {
+      "id": 129,
+      "function": "count_flu_infections",
+      "test_inputs": 4,
+      "viable_edits": {
+        "comparison": 2,
+        "arithmetic": 1,
+        "sequence handling": 5
+      },
+      "selected": true
+    },
+    {
+      "id": 120,
+      "function": "sum_and_simplify_fractions",
+      "test_inputs": 4,
+      "viable_edits": {},
+      "selected": false
+    },
+    {
+      "id": 146,
+      "function": "get_most_frequent_dice_sum",
+      "test_inputs": 4,
+      "viable_edits": {},
+      "selected": false
+    },
+    {
+      "id": 157,
+      "function": "second_smallest_number",
+      "test_inputs": 5,
+      "viable_edits": {},
+      "selected": false
+    },
+    {
+      "id": 41,
+      "function": "expand_string",
+      "test_inputs": 3,
+      "viable_edits": {},
+      "selected": false
+    },
+    {
+      "id": 26,
+      "function": "count_longest_increasing_subsequences",
+      "test_inputs": 3,
+      "viable_edits": {},
+      "selected": false
+    },
+    {
+      "id": 154,
+      "function": "generate_numbers",
+      "test_inputs": 3,
+      "viable_edits": {},
+      "selected": false
+    },
+    {
+      "id": 135,
+      "function": "calculate_function_value",
+      "test_inputs": 5,
+      "viable_edits": {},
+      "selected": false
+    },
+    {
+      "id": 200,
+      "function": "check_integer_preferences",
+      "test_inputs": 6,
+      "viable_edits": {
+        "arithmetic": 1
+      },
+      "selected": false
+    },
+    {
+      "id": 73,
+      "function": "remove_middle_stars",
+      "test_inputs": 3,
+      "viable_edits": {},
+      "selected": false
+    },
+    {
+      "id": 94,
+      "function": "permute",
+      "test_inputs": 3,
+      "viable_edits": {},
+      "selected": false
+    },
+    {
+      "id": 165,
+      "function": "maximum_profit",
+      "test_inputs": 3,
+      "viable_edits": {},
+      "selected": false
+    },
+    {
+      "id": 111,
+      "function": "calculate_mine_proximity",
+      "test_inputs": 3,
+      "viable_edits": {},
+      "selected": false
+    },
+    {
+      "id": 174,
+      "function": "max_herb_value",
+      "test_inputs": 5,
+      "viable_edits": {},
+      "selected": false
+    },
+    {
+      "id": 82,
+      "function": "remove_invalid_parentheses",
+      "test_inputs": 7,
+      "viable_edits": {
+        "comparison": 5,
+        "arithmetic": 4,
+        "sequence handling": 1
+      },
+      "selected": true
+    },
+    {
+      "id": 35,
+      "function": "count_prime_sums",
+      "test_inputs": 5,
+      "viable_edits": {
+        "comparison": 3,
+        "arithmetic": 2
+      },
+      "selected": true
+    },
+    {
+      "id": 209,
+      "function": "most_frequent_target_after_key",
+      "test_inputs": 5,
+      "viable_edits": {
+        "arithmetic": 1,
+        "sequence handling": 2
+      },
+      "selected": true
+    },
+    {
+      "id": 123,
+      "function": "find_most_published_author",
+      "test_inputs": 2,
+      "viable_edits": {},
+      "selected": false
+    },
+    {
+      "id": 60,
+      "function": "extract_numbers",
+      "test_inputs": 5,
+      "viable_edits": {},
+      "selected": false
+    },
+    {
+      "id": 199,
+      "function": "find_test_answers",
+      "test_inputs": 3,
+      "viable_edits": {},
+      "selected": false
+    },
+    {
+      "id": 8,
+      "function": "max_product_partition",
+      "test_inputs": 4,
+      "viable_edits": {
+        "arithmetic": 2
+      },
+      "selected": false
+    },
+    {
+      "id": 37,
+      "function": "horse_control",
+      "test_inputs": 3,
+      "viable_edits": {},
+      "selected": false
+    },
+    {
+      "id": 208,
+      "function": "previous_permutation",
+      "test_inputs": 5,
+      "viable_edits": {
+        "sequence handling": 1
+      },
+      "selected": false
+    },
+    {
+      "id": 110,
+      "function": "reduce_matrix",
+      "test_inputs": 4,
+      "viable_edits": {},
+      "selected": false
+    },
+    {
+      "id": 109,
+      "function": "calculate_image_similarity",
+      "test_inputs": 4,
+      "viable_edits": {},
+      "selected": false
+    },
+    {
+      "id": 143,
+      "function": "my_atoi",
+      "test_inputs": 4,
+      "viable_edits": {},
+      "selected": false
+    },
+    {
+      "id": 136,
+      "function": "min_rounds_to_same_char",
+      "test_inputs": 4,
+      "viable_edits": {},
+      "selected": false
+    },
+    {
+      "id": 225,
+      "function": "find_intervals",
+      "test_inputs": 4,
+      "viable_edits": {
+        "comparison": 2,
+        "arithmetic": 1,
+        "sequence handling": 1
+      },
+      "selected": true
+    },
+    {
+      "id": 147,
+      "function": "calculate_model_surface_area",
+      "test_inputs": 4,
+      "viable_edits": {
+        "comparison": 2,
+        "arithmetic": 1
+      },
+      "selected": true
+    },
+    {
+      "id": 203,
+      "function": "next_permutation",
+      "test_inputs": 7,
+      "viable_edits": {
+        "comparison": 1,
+        "arithmetic": 1,
+        "sequence handling": 6
+      },
+      "selected": true
+    },
+    {
+      "id": 131,
+      "function": "generate_permutations",
+      "test_inputs": 2,
+      "viable_edits": {},
+      "selected": false
+    },
+    {
+      "id": 42,
+      "function": "sort_students_by_birthday",
+      "test_inputs": 3,
+      "viable_edits": {},
+      "selected": false
+    },
+    {
+      "id": 57,
+      "function": "unique_morse_representations",
+      "test_inputs": 3,
+      "viable_edits": {},
+      "selected": false
+    },
+    {
+      "id": 193,
+      "function": "roman_to_int",
+      "test_inputs": 6,
+      "viable_edits": {
+        "comparison": 1
+      },
+      "selected": false
+    },
+    {
+      "id": 152,
+      "function": "decode",
+      "test_inputs": 5,
+      "viable_edits": {
+        "comparison": 1
+      },
+      "selected": false
+    },
+    {
+      "id": 166,
+      "function": "last_stone_weight",
+      "test_inputs": 5,
+      "viable_edits": {
+        "comparison": 1,
+        "arithmetic": 1
+      },
+      "selected": true
+    },
+    {
+      "id": 145,
+      "function": "get_minesweeper_grid",
+      "test_inputs": 2,
+      "viable_edits": {},
+      "selected": false
+    },
+    {
+      "id": 139,
+      "function": "remaining_trees",
+      "test_inputs": 5,
+      "viable_edits": {},
+      "selected": false
+    },
+    {
+      "id": 29,
+      "function": "parse_date",
+      "test_inputs": 5,
+      "viable_edits": {},
+      "selected": false
+    },
+    {
+      "id": 92,
+      "function": "days_in_month",
+      "test_inputs": 6,
+      "viable_edits": {
+        "comparison": 3,
+        "arithmetic": 1
+      },
+      "selected": true
+    },
+    {
+      "id": 88,
+      "function": "count_matches",
+      "test_inputs": 5,
+      "viable_edits": {},
+      "selected": false
+    },
+    {
+      "id": 14,
+      "function": "count_balanced_subsequences",
+      "test_inputs": 14,
+      "viable_edits": {
+        "comparison": 3,
+        "arithmetic": 2
+      },
+      "selected": true
+    },
+    {
+      "id": 93,
+      "function": "average_of_divisible_and_non_divisible",
+      "test_inputs": 4,
+      "viable_edits": {
+        "arithmetic": 1
+      },
+      "selected": false
+    },
+    {
+      "id": 186,
+      "function": "is_jolly_jumper",
+      "test_inputs": 4,
+      "viable_edits": {},
+      "selected": false
+    },
+    {
+      "id": 130,
+      "function": "evaluate_polish_expression",
+      "test_inputs": 5,
+      "viable_edits": {},
+      "selected": false
+    },
+    {
+      "id": 100,
+      "function": "longest_line",
+      "test_inputs": 3,
+      "viable_edits": {},
+      "selected": false
+    },
+    {
+      "id": 78,
+      "function": "longest_consecutive_sequence",
+      "test_inputs": 3,
+      "viable_edits": {},
+      "selected": false
+    },
+    {
+      "id": 62,
+      "function": "quick_sort",
+      "test_inputs": 5,
+      "viable_edits": {
+        "comparison": 2
+      },
+      "selected": false
+    },
+    {
+      "id": 101,
+      "function": "square_permutations",
+      "test_inputs": 3,
+      "viable_edits": {},
+      "selected": false
+    },
+    {
+      "id": 105,
+      "function": "calculate_energy",
+      "test_inputs": 3,
+      "viable_edits": {},
+      "selected": false
+    },
+    {
+      "id": 50,
+      "function": "calculate_level_and_exp",
+      "test_inputs": 3,
+      "viable_edits": {},
+      "selected": false
+    },
+    {
+      "id": 104,
+      "function": "find_nth_ugly_number",
+      "test_inputs": 3,
+      "viable_edits": {},
+      "selected": false
+    },
+    {
+      "id": 127,
+      "function": "determine_choir_position",
+      "test_inputs": 6,
+      "viable_edits": {
+        "arithmetic": 3
+      },
+      "selected": false
+    },
+    {
+      "id": 226,
+      "function": "move_zeros_to_end",
+      "test_inputs": 2,
+      "viable_edits": {},
+      "selected": false
+    },
+    {
+      "id": 179,
+      "function": "count_prime_pairs",
+      "test_inputs": 6,
+      "viable_edits": {
+        "arithmetic": 2,
+        "sequence handling": 1
+      },
+      "selected": true
+    },
+    {
+      "id": 33,
+      "function": "create_largest_number",
+      "test_inputs": 5,
+      "viable_edits": {
+        "sequence handling": 1
+      },
+      "selected": false
+    },
+    {
+      "id": 205,
+      "function": "find_substring_index",
+      "test_inputs": 6,
+      "viable_edits": {
+        "arithmetic": 1,
+        "sequence handling": 1
+      },
+      "selected": true
+    },
+    {
+      "id": 164,
+      "function": "calculate_string_distance",
+      "test_inputs": 5,
+      "viable_edits": {
+        "sequence handling": 3
+      },
+      "selected": false
+    },
+    {
+      "id": 85,
+      "function": "traverse_diagonally",
+      "test_inputs": 5,
+      "viable_edits": {
+        "comparison": 1,
+        "arithmetic": 1
+      },
+      "selected": true
+    },
+    {
+      "id": 68,
+      "function": "final_position",
+      "test_inputs": 7,
+      "viable_edits": {
+        "arithmetic": 2,
+        "sequence handling": 2
+      },
+      "selected": true
+    },
+    {
+      "id": 170,
+      "function": "count_hehe",
+      "test_inputs": 2,
+      "viable_edits": {},
+      "selected": false
+    },
+    {
+      "id": 25,
+      "function": "longest_substring_length",
+      "test_inputs": 3,
+      "viable_edits": {},
+      "selected": false
+    },
+    {
+      "id": 58,
+      "function": "goldbach_conjecture",
+      "test_inputs": 5,
+      "viable_edits": {
+        "comparison": 1,
+        "arithmetic": 3,
+        "sequence handling": 4
+      },
+      "selected": true
+    },
+    {
+      "id": 103,
+      "function": "is_boomerang",
+      "test_inputs": 3,
+      "viable_edits": {},
+      "selected": false
+    },
+    {
+      "id": 86,
+      "function": "longest_increasing_path",
+      "test_inputs": 7,
+      "viable_edits": {
+        "comparison": 3,
+        "sequence handling": 5
+      },
+      "selected": true
+    },
+    {
+      "id": 155,
+      "function": "check_scenario",
+      "test_inputs": 3,
+      "viable_edits": {},
+      "selected": false
+    },
+    {
+      "id": 28,
+      "function": "single_number",
+      "test_inputs": 3,
+      "viable_edits": {},
+      "selected": false
+    },
+    {
+      "id": 107,
+      "function": "longest_common_substring_in_rings",
+      "test_inputs": 2,
+      "viable_edits": {},
+      "selected": false
+    },
+    {
+      "id": 39,
+      "function": "max_energy",
+      "test_inputs": 3,
+      "viable_edits": {},
+      "selected": false
+    },
+    {
+      "id": 151,
+      "function": "polynomial_to_string",
+      "test_inputs": 4,
+      "viable_edits": {
+        "comparison": 1
+      },
+      "selected": false
+    },
+    {
+      "id": 128,
+      "function": "find_pen_purchase_plan",
+      "test_inputs": 3,
+      "viable_edits": {},
+      "selected": false
+    },
+    {
+      "id": 17,
+      "function": "count_triplets",
+      "test_inputs": 10,
+      "viable_edits": {
+        "sequence handling": 1
+      },
+      "selected": false
+    },
+    {
+      "id": 77,
+      "function": "calculate",
+      "test_inputs": 11,
+      "viable_edits": {
+        "comparison": 3,
+        "arithmetic": 2
+      },
+      "selected": false
+    },
+    {
+      "id": 99,
+      "function": "min_insertions",
+      "test_inputs": 4,
+      "viable_edits": {
+        "comparison": 1
+      },
+      "selected": false
+    },
+    {
+      "id": 102,
+      "function": "find_smallest_integer",
+      "test_inputs": 3,
+      "viable_edits": {},
+      "selected": false
+    }
+  ]
+}

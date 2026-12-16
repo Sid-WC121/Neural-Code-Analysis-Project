@@ -1,0 +1,198 @@
+{
+  "config": {
+    "dataset_sha256": "540c3ccee0e6e6b917b5f0ff806a4bb2f8faa149119733109ab11c7e64dd1e49",
+    "runner_sha256": "d23751b2b03030835502eb3ebf6d9761055375ecd701c702d329ab9bfd1b1fbf",
+    "model": "qwen3.5:9b",
+    "model_digest": "d63f830f28d515fefea546f213fca7a75e9dd5176ef51a6deabc952d1c99a911",
+    "ollama_version": "0.40.16",
+    "options": {
+      "temperature": 0,
+      "seed": 42,
+      "num_ctx": 8192,
+      "num_predict": 128
+    },
+    "think": true
+  },
+  "source_functions": 13,
+  "edits": 13,
+  "cases": 52,
+  "affected": 26,
+  "bootstrap": {
+    "cluster": "source function",
+    "paired": true,
+    "repetitions": 10000,
+    "seed": 42,
+    "confidence_level": 0.95,
+    "interval": "percentile"
+  },
+  "overall": {
+    "direct": {
+      "cases": 52,
+      "correct": 0,
+      "balanced_accuracy": 0.0,
+      "f1": 0.0,
+      "missed_change_rate": 0.0,
+      "false_alarm_rate": 0.0,
+      "invalid_responses": 52,
+      "model_calls": 52,
+      "prompt_tokens": 25467,
+      "output_tokens": 6656,
+      "confidence_intervals": {
+        "balanced_accuracy": [
+          0.0,
+          0.0
+        ],
+        "f1": [
+          0.0,
+          0.0
+        ]
+      }
+    },
+    "marked": {
+      "cases": 52,
+      "correct": 0,
+      "balanced_accuracy": 0.0,
+      "f1": 0.0,
+      "missed_change_rate": 0.0,
+      "false_alarm_rate": 0.0,
+      "invalid_responses": 52,
+      "model_calls": 52,
+      "prompt_tokens": 30539,
+      "output_tokens": 6656,
+      "confidence_intervals": {
+        "balanced_accuracy": [
+          0.0,
+          0.0
+        ],
+        "f1": [
+          0.0,
+          0.0
+        ]
+      }
+    },
+    "predict_outputs": {
+      "cases": 52,
+      "correct": 0,
+      "balanced_accuracy": 0.0,
+      "f1": 0.0,
+      "missed_change_rate": 0.0,
+      "false_alarm_rate": 0.0,
+      "invalid_responses": 52,
+      "model_calls": 104,
+      "prompt_tokens": 39346,
+      "output_tokens": 13312,
+      "confidence_intervals": {
+        "balanced_accuracy": [
+          0.0,
+          0.0
+        ],
+        "f1": [
+          0.0,
+          0.0
+        ]
+      }
+    }
+  },
+  "comparisons": [
+    {
+      "method": "marked",
+      "reference": "direct",
+      "metrics": {
+        "balanced_accuracy": {
+          "difference": 0.0,
+          "confidence_interval": [
+            0.0,
+            0.0
+          ]
+        },
+        "f1": {
+          "difference": 0.0,
+          "confidence_interval": [
+            0.0,
+            0.0
+          ]
+        }
+      }
+    },
+    {
+      "method": "predict_outputs",
+      "reference": "direct",
+      "metrics": {
+        "balanced_accuracy": {
+          "difference": 0.0,
+          "confidence_interval": [
+            0.0,
+            0.0
+          ]
+        },
+        "f1": {
+          "difference": 0.0,
+          "confidence_interval": [
+            0.0,
+            0.0
+          ]
+        }
+      }
+    },
+    {
+      "method": "predict_outputs",
+      "reference": "marked",
+      "metrics": {
+        "balanced_accuracy": {
+          "difference": 0.0,
+          "confidence_interval": [
+            0.0,
+            0.0
+          ]
+        },
+        "f1": {
+          "difference": 0.0,
+          "confidence_interval": [
+            0.0,
+            0.0
+          ]
+        }
+      }
+    }
+  ],
+  "by_edit_type": {
+    "compound": {
+      "direct": {
+        "cases": 52,
+        "correct": 0,
+        "balanced_accuracy": 0.0,
+        "f1": 0.0,
+        "missed_change_rate": 0.0,
+        "false_alarm_rate": 0.0,
+        "invalid_responses": 52,
+        "model_calls": 52,
+        "prompt_tokens": 25467,
+        "output_tokens": 6656
+      },
+      "marked": {
+        "cases": 52,
+        "correct": 0,
+        "balanced_accuracy": 0.0,
+        "f1": 0.0,
+        "missed_change_rate": 0.0,
+        "false_alarm_rate": 0.0,
+        "invalid_responses": 52,
+        "model_calls": 52,
+        "prompt_tokens": 30539,
+        "output_tokens": 6656
+      },
+      "predict_outputs": {
+        "cases": 52,
+        "correct": 0,
+        "balanced_accuracy": 0.0,
+        "f1": 0.0,
+        "missed_change_rate": 0.0,
+        "false_alarm_rate": 0.0,
+        "invalid_responses": 52,
+        "model_calls": 104,
+        "prompt_tokens": 39346,
+        "output_tokens": 13312
+      }
+    }
+  }
+}

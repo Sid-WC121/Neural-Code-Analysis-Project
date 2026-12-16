@@ -1,0 +1,957 @@
+{
+  "benchmark_sha256": "5dd9439393ceb3031d2e0fc8713553e2949440fb94f0c83b2c25c9c0b4756319",
+  "python_image": "python@sha256:07d4824036af339fa1b6ef769cc99d9c10a141769538b52b3b597c84f7a7b535",
+  "validated_tasks": [
+    "Tcl/39",
+    "C#/35",
+    "Emacs Lisp/15",
+    "C/15",
+    "VimScript/39",
+    "C/42",
+    "Erlang/20",
+    "Groovy/16",
+    "Common Lisp/36",
+    "Visual Basic/35",
+    "PowerShell/31",
+    "Racket/4",
+    "Emacs Lisp/23"
+  ],
+  "examples": [
+    {
+      "case_id": "220.1.1",
+      "task_id": "Tcl/39",
+      "edit_type": "compound",
+      "function": "maximize_value",
+      "args": "(1000, 5, [[800, 2], [400, 5], [300, 5], [400, 3], [200, 2]])",
+      "affected": false,
+      "original": "def maximize_value(n: int, m: int, item_list: list[list[int]]) -> int:\n    dp = [0] * (n + 1)\n    for (price, importance) in item_list:\n        value = price * importance\n        for budget in range(n, price - 1, -1):\n            dp[budget] = max(dp[budget], dp[budget - price] + value)\n    return dp[n]",
+      "modified": "def maximize_value(n: int, m: int, item_list: list[list[int]]) -> int:\n    dp = [0] * (n + 1)\n    for (price, importance) in item_list:\n        value = price * importance\n        for budget in range(n, price + 1, -1):\n            dp[budget] = max(dp[budget - 1], dp[budget - price] + value)\n    return dp[n]",
+      "original_outcome": {
+        "kind": "return",
+        "value": "3900"
+      },
+      "modified_outcome": {
+        "kind": "return",
+        "value": "3900"
+      }
+    },
+    {
+      "case_id": "220.1.2",
+      "task_id": "Tcl/39",
+      "edit_type": "compound",
+      "function": "maximize_value",
+      "args": "(500, 3, [[300, 4], [200, 3], [100, 2]])",
+      "affected": true,
+      "original": "def maximize_value(n: int, m: int, item_list: list[list[int]]) -> int:\n    dp = [0] * (n + 1)\n    for (price, importance) in item_list:\n        value = price * importance\n        for budget in range(n, price - 1, -1):\n            dp[budget] = max(dp[budget], dp[budget - price] + value)\n    return dp[n]",
+      "modified": "def maximize_value(n: int, m: int, item_list: list[list[int]]) -> int:\n    dp = [0] * (n + 1)\n    for (price, importance) in item_list:\n        value = price * importance\n        for budget in range(n, price + 1, -1):\n            dp[budget] = max(dp[budget - 1], dp[budget - price] + value)\n    return dp[n]",
+      "original_outcome": {
+        "kind": "return",
+        "value": "1800"
+      },
+      "modified_outcome": {
+        "kind": "return",
+        "value": "1400"
+      }
+    },
+    {
+      "case_id": "220.1.3",
+      "task_id": "Tcl/39",
+      "edit_type": "compound",
+      "function": "maximize_value",
+      "args": "(700, 4, [[350, 3], [200, 2], [100, 5], [50, 2]])",
+      "affected": true,
+      "original": "def maximize_value(n: int, m: int, item_list: list[list[int]]) -> int:\n    dp = [0] * (n + 1)\n    for (price, importance) in item_list:\n        value = price * importance\n        for budget in range(n, price - 1, -1):\n            dp[budget] = max(dp[budget], dp[budget - price] + value)\n    return dp[n]",
+      "modified": "def maximize_value(n: int, m: int, item_list: list[list[int]]) -> int:\n    dp = [0] * (n + 1)\n    for (price, importance) in item_list:\n        value = price * importance\n        for budget in range(n, price + 1, -1):\n            dp[budget] = max(dp[budget - 1], dp[budget - price] + value)\n    return dp[n]",
+      "original_outcome": {
+        "kind": "return",
+        "value": "2050"
+      },
+      "modified_outcome": {
+        "kind": "return",
+        "value": "1950"
+      }
+    },
+    {
+      "case_id": "220.1.4",
+      "task_id": "Tcl/39",
+      "edit_type": "compound",
+      "function": "maximize_value",
+      "args": "(200, 2, [[100, 1], [50, 2]])",
+      "affected": false,
+      "original": "def maximize_value(n: int, m: int, item_list: list[list[int]]) -> int:\n    dp = [0] * (n + 1)\n    for (price, importance) in item_list:\n        value = price * importance\n        for budget in range(n, price - 1, -1):\n            dp[budget] = max(dp[budget], dp[budget - price] + value)\n    return dp[n]",
+      "modified": "def maximize_value(n: int, m: int, item_list: list[list[int]]) -> int:\n    dp = [0] * (n + 1)\n    for (price, importance) in item_list:\n        value = price * importance\n        for budget in range(n, price + 1, -1):\n            dp[budget] = max(dp[budget - 1], dp[budget - price] + value)\n    return dp[n]",
+      "original_outcome": {
+        "kind": "return",
+        "value": "200"
+      },
+      "modified_outcome": {
+        "kind": "return",
+        "value": "200"
+      }
+    },
+    {
+      "case_id": "4.1.1",
+      "task_id": "C#/35",
+      "edit_type": "compound",
+      "function": "steps_to_palindrome",
+      "args": "(2, '1001')",
+      "affected": false,
+      "original": "def steps_to_palindrome(base_num: int, num: str) -> str:\n\n    def to_base(n: int) -> str:\n        if n == 0:\n            return '0'\n        digits = []\n        while n > 0:\n            d = n % base_num\n            if d < 10:\n                digits.append(str(d))\n            else:\n                digits.append(chr(ord('A') + d - 10))\n            n //= base_num\n        return ''.join(reversed(digits))\n    num = num.upper()\n    if num == num[::-1]:\n        return 'STEP=0'\n    for step in range(1, 31):\n        rev = num[::-1]\n        total = int(num, base_num) + int(rev, base_num)\n        num = to_base(total)\n        if num == num[::-1]:\n            return f'STEP={step}'\n    return 'Impossible!'",
+      "modified": "def steps_to_palindrome(base_num: int, num: str) -> str:\n\n    def to_base(n: int) -> str:\n        if n != 0:\n            return '0'\n        digits = []\n        while n > 0:\n            d = n % base_num\n            if d < 10:\n                digits.append(str(d))\n            else:\n                digits.append(chr(ord('A') + d - 10))\n            n //= base_num\n        return ''.join(reversed(digits))\n    num = num.upper()\n    if num == num[::-1]:\n        return 'STEP=0'\n    for step in range(1, 31):\n        rev = num[::-1]\n        total = int(num, base_num) - int(rev, base_num)\n        num = to_base(total)\n        if num == num[::-1]:\n            return f'STEP={step}'\n    return 'Impossible!'",
+      "original_outcome": {
+        "kind": "return",
+        "value": "'STEP=0'"
+      },
+      "modified_outcome": {
+        "kind": "return",
+        "value": "'STEP=0'"
+      }
+    },
+    {
+      "case_id": "4.1.2",
+      "task_id": "C#/35",
+      "edit_type": "compound",
+      "function": "steps_to_palindrome",
+      "args": "(9, '87')",
+      "affected": true,
+      "original": "def steps_to_palindrome(base_num: int, num: str) -> str:\n\n    def to_base(n: int) -> str:\n        if n == 0:\n            return '0'\n        digits = []\n        while n > 0:\n            d = n % base_num\n            if d < 10:\n                digits.append(str(d))\n            else:\n                digits.append(chr(ord('A') + d - 10))\n            n //= base_num\n        return ''.join(reversed(digits))\n    num = num.upper()\n    if num == num[::-1]:\n        return 'STEP=0'\n    for step in range(1, 31):\n        rev = num[::-1]\n        total = int(num, base_num) + int(rev, base_num)\n        num = to_base(total)\n        if num == num[::-1]:\n            return f'STEP={step}'\n    return 'Impossible!'",
+      "modified": "def steps_to_palindrome(base_num: int, num: str) -> str:\n\n    def to_base(n: int) -> str:\n        if n != 0:\n            return '0'\n        digits = []\n        while n > 0:\n            d = n % base_num\n            if d < 10:\n                digits.append(str(d))\n            else:\n                digits.append(chr(ord('A') + d - 10))\n            n //= base_num\n        return ''.join(reversed(digits))\n    num = num.upper()\n    if num == num[::-1]:\n        return 'STEP=0'\n    for step in range(1, 31):\n        rev = num[::-1]\n        total = int(num, base_num) - int(rev, base_num)\n        num = to_base(total)\n        if num == num[::-1]:\n            return f'STEP={step}'\n    return 'Impossible!'",
+      "original_outcome": {
+        "kind": "return",
+        "value": "'STEP=6'"
+      },
+      "modified_outcome": {
+        "kind": "return",
+        "value": "'STEP=1'"
+      }
+    },
+    {
+      "case_id": "4.1.3",
+      "task_id": "C#/35",
+      "edit_type": "compound",
+      "function": "steps_to_palindrome",
+      "args": "(10, '87')",
+      "affected": true,
+      "original": "def steps_to_palindrome(base_num: int, num: str) -> str:\n\n    def to_base(n: int) -> str:\n        if n == 0:\n            return '0'\n        digits = []\n        while n > 0:\n            d = n % base_num\n            if d < 10:\n                digits.append(str(d))\n            else:\n                digits.append(chr(ord('A') + d - 10))\n            n //= base_num\n        return ''.join(reversed(digits))\n    num = num.upper()\n    if num == num[::-1]:\n        return 'STEP=0'\n    for step in range(1, 31):\n        rev = num[::-1]\n        total = int(num, base_num) + int(rev, base_num)\n        num = to_base(total)\n        if num == num[::-1]:\n            return f'STEP={step}'\n    return 'Impossible!'",
+      "modified": "def steps_to_palindrome(base_num: int, num: str) -> str:\n\n    def to_base(n: int) -> str:\n        if n != 0:\n            return '0'\n        digits = []\n        while n > 0:\n            d = n % base_num\n            if d < 10:\n                digits.append(str(d))\n            else:\n                digits.append(chr(ord('A') + d - 10))\n            n //= base_num\n        return ''.join(reversed(digits))\n    num = num.upper()\n    if num == num[::-1]:\n        return 'STEP=0'\n    for step in range(1, 31):\n        rev = num[::-1]\n        total = int(num, base_num) - int(rev, base_num)\n        num = to_base(total)\n        if num == num[::-1]:\n            return f'STEP={step}'\n    return 'Impossible!'",
+      "original_outcome": {
+        "kind": "return",
+        "value": "'STEP=4'"
+      },
+      "modified_outcome": {
+        "kind": "return",
+        "value": "'STEP=1'"
+      }
+    },
+    {
+      "case_id": "4.1.4",
+      "task_id": "C#/35",
+      "edit_type": "compound",
+      "function": "steps_to_palindrome",
+      "args": "(10, '56')",
+      "affected": false,
+      "original": "def steps_to_palindrome(base_num: int, num: str) -> str:\n\n    def to_base(n: int) -> str:\n        if n == 0:\n            return '0'\n        digits = []\n        while n > 0:\n            d = n % base_num\n            if d < 10:\n                digits.append(str(d))\n            else:\n                digits.append(chr(ord('A') + d - 10))\n            n //= base_num\n        return ''.join(reversed(digits))\n    num = num.upper()\n    if num == num[::-1]:\n        return 'STEP=0'\n    for step in range(1, 31):\n        rev = num[::-1]\n        total = int(num, base_num) + int(rev, base_num)\n        num = to_base(total)\n        if num == num[::-1]:\n            return f'STEP={step}'\n    return 'Impossible!'",
+      "modified": "def steps_to_palindrome(base_num: int, num: str) -> str:\n\n    def to_base(n: int) -> str:\n        if n != 0:\n            return '0'\n        digits = []\n        while n > 0:\n            d = n % base_num\n            if d < 10:\n                digits.append(str(d))\n            else:\n                digits.append(chr(ord('A') + d - 10))\n            n //= base_num\n        return ''.join(reversed(digits))\n    num = num.upper()\n    if num == num[::-1]:\n        return 'STEP=0'\n    for step in range(1, 31):\n        rev = num[::-1]\n        total = int(num, base_num) - int(rev, base_num)\n        num = to_base(total)\n        if num == num[::-1]:\n            return f'STEP={step}'\n    return 'Impossible!'",
+      "original_outcome": {
+        "kind": "return",
+        "value": "'STEP=1'"
+      },
+      "modified_outcome": {
+        "kind": "return",
+        "value": "'STEP=1'"
+      }
+    },
+    {
+      "case_id": "56.1.1",
+      "task_id": "Emacs Lisp/15",
+      "edit_type": "compound",
+      "function": "dominant_index",
+      "args": "([3, 6, 1, 0],)",
+      "affected": false,
+      "original": "from typing import List\n\ndef dominant_index(nums: List[int]) -> int:\n    if not nums:\n        return -1\n    max_index = 0\n    max_value = nums[0]\n    second_max = float('-inf')\n    for i in range(1, len(nums)):\n        val = nums[i]\n        if val > max_value:\n            second_max = max_value\n            max_value = val\n            max_index = i\n        elif val > second_max:\n            second_max = val\n    if max_value >= 2 * (second_max if second_max != float('-inf') else 0):\n        return max_index\n    return -1",
+      "modified": "from typing import List\n\ndef dominant_index(nums: List[int]) -> int:\n    if not nums:\n        return -1\n    max_index = 0\n    max_value = nums[0 - 1]\n    second_max = float('-inf')\n    for i in range(1, len(nums)):\n        val = nums[i]\n        if val > max_value:\n            second_max = max_value\n            max_value = val\n            max_index = i\n        elif val > second_max:\n            second_max = val\n    if max_value >= 2 * (second_max if second_max == float('-inf') else 0):\n        return max_index\n    return -1",
+      "original_outcome": {
+        "kind": "return",
+        "value": "1"
+      },
+      "modified_outcome": {
+        "kind": "return",
+        "value": "1"
+      }
+    },
+    {
+      "case_id": "56.1.2",
+      "task_id": "Emacs Lisp/15",
+      "edit_type": "compound",
+      "function": "dominant_index",
+      "args": "([1, 2, 3, 4],)",
+      "affected": true,
+      "original": "from typing import List\n\ndef dominant_index(nums: List[int]) -> int:\n    if not nums:\n        return -1\n    max_index = 0\n    max_value = nums[0]\n    second_max = float('-inf')\n    for i in range(1, len(nums)):\n        val = nums[i]\n        if val > max_value:\n            second_max = max_value\n            max_value = val\n            max_index = i\n        elif val > second_max:\n            second_max = val\n    if max_value >= 2 * (second_max if second_max != float('-inf') else 0):\n        return max_index\n    return -1",
+      "modified": "from typing import List\n\ndef dominant_index(nums: List[int]) -> int:\n    if not nums:\n        return -1\n    max_index = 0\n    max_value = nums[0 - 1]\n    second_max = float('-inf')\n    for i in range(1, len(nums)):\n        val = nums[i]\n        if val > max_value:\n            second_max = max_value\n            max_value = val\n            max_index = i\n        elif val > second_max:\n            second_max = val\n    if max_value >= 2 * (second_max if second_max == float('-inf') else 0):\n        return max_index\n    return -1",
+      "original_outcome": {
+        "kind": "return",
+        "value": "-1"
+      },
+      "modified_outcome": {
+        "kind": "return",
+        "value": "0"
+      }
+    },
+    {
+      "case_id": "56.1.3",
+      "task_id": "Emacs Lisp/15",
+      "edit_type": "compound",
+      "function": "dominant_index",
+      "args": "([0, 0, 0, 1],)",
+      "affected": true,
+      "original": "from typing import List\n\ndef dominant_index(nums: List[int]) -> int:\n    if not nums:\n        return -1\n    max_index = 0\n    max_value = nums[0]\n    second_max = float('-inf')\n    for i in range(1, len(nums)):\n        val = nums[i]\n        if val > max_value:\n            second_max = max_value\n            max_value = val\n            max_index = i\n        elif val > second_max:\n            second_max = val\n    if max_value >= 2 * (second_max if second_max != float('-inf') else 0):\n        return max_index\n    return -1",
+      "modified": "from typing import List\n\ndef dominant_index(nums: List[int]) -> int:\n    if not nums:\n        return -1\n    max_index = 0\n    max_value = nums[0 - 1]\n    second_max = float('-inf')\n    for i in range(1, len(nums)):\n        val = nums[i]\n        if val > max_value:\n            second_max = max_value\n            max_value = val\n            max_index = i\n        elif val > second_max:\n            second_max = val\n    if max_value >= 2 * (second_max if second_max == float('-inf') else 0):\n        return max_index\n    return -1",
+      "original_outcome": {
+        "kind": "return",
+        "value": "3"
+      },
+      "modified_outcome": {
+        "kind": "return",
+        "value": "0"
+      }
+    },
+    {
+      "case_id": "56.1.4",
+      "task_id": "Emacs Lisp/15",
+      "edit_type": "compound",
+      "function": "dominant_index",
+      "args": "([1],)",
+      "affected": false,
+      "original": "from typing import List\n\ndef dominant_index(nums: List[int]) -> int:\n    if not nums:\n        return -1\n    max_index = 0\n    max_value = nums[0]\n    second_max = float('-inf')\n    for i in range(1, len(nums)):\n        val = nums[i]\n        if val > max_value:\n            second_max = max_value\n            max_value = val\n            max_index = i\n        elif val > second_max:\n            second_max = val\n    if max_value >= 2 * (second_max if second_max != float('-inf') else 0):\n        return max_index\n    return -1",
+      "modified": "from typing import List\n\ndef dominant_index(nums: List[int]) -> int:\n    if not nums:\n        return -1\n    max_index = 0\n    max_value = nums[0 - 1]\n    second_max = float('-inf')\n    for i in range(1, len(nums)):\n        val = nums[i]\n        if val > max_value:\n            second_max = max_value\n            max_value = val\n            max_index = i\n        elif val > second_max:\n            second_max = val\n    if max_value >= 2 * (second_max if second_max == float('-inf') else 0):\n        return max_index\n    return -1",
+      "original_outcome": {
+        "kind": "return",
+        "value": "0"
+      },
+      "modified_outcome": {
+        "kind": "return",
+        "value": "0"
+      }
+    },
+    {
+      "case_id": "9.1.1",
+      "task_id": "C/15",
+      "edit_type": "compound",
+      "function": "count_coloring_methods",
+      "args": "(4, 2)",
+      "affected": false,
+      "original": "def count_coloring_methods(n: int, m: int) -> int:\n    mod = 1000003\n    if n == 1:\n        return m % mod\n    term = m - 1\n    p = pow(term, n, mod)\n    sign = -1 if n % 2 else 1\n    return (p + sign * term) % mod",
+      "modified": "def count_coloring_methods(n: int, m: int) -> int:\n    mod = 1000003\n    if n != 1:\n        return m % mod\n    term = m - 1\n    p = pow(term, n, mod)\n    sign = -1 if n // 2 else 1\n    return (p + sign * term) % mod",
+      "original_outcome": {
+        "kind": "return",
+        "value": "2"
+      },
+      "modified_outcome": {
+        "kind": "return",
+        "value": "2"
+      }
+    },
+    {
+      "case_id": "9.1.2",
+      "task_id": "C/15",
+      "edit_type": "compound",
+      "function": "count_coloring_methods",
+      "args": "(999, 66)",
+      "affected": true,
+      "original": "def count_coloring_methods(n: int, m: int) -> int:\n    mod = 1000003\n    if n == 1:\n        return m % mod\n    term = m - 1\n    p = pow(term, n, mod)\n    sign = -1 if n % 2 else 1\n    return (p + sign * term) % mod",
+      "modified": "def count_coloring_methods(n: int, m: int) -> int:\n    mod = 1000003\n    if n != 1:\n        return m % mod\n    term = m - 1\n    p = pow(term, n, mod)\n    sign = -1 if n // 2 else 1\n    return (p + sign * term) % mod",
+      "original_outcome": {
+        "kind": "return",
+        "value": "501817"
+      },
+      "modified_outcome": {
+        "kind": "return",
+        "value": "66"
+      }
+    },
+    {
+      "case_id": "9.1.3",
+      "task_id": "C/15",
+      "edit_type": "compound",
+      "function": "count_coloring_methods",
+      "args": "(1000, 10)",
+      "affected": true,
+      "original": "def count_coloring_methods(n: int, m: int) -> int:\n    mod = 1000003\n    if n == 1:\n        return m % mod\n    term = m - 1\n    p = pow(term, n, mod)\n    sign = -1 if n % 2 else 1\n    return (p + sign * term) % mod",
+      "modified": "def count_coloring_methods(n: int, m: int) -> int:\n    mod = 1000003\n    if n != 1:\n        return m % mod\n    term = m - 1\n    p = pow(term, n, mod)\n    sign = -1 if n // 2 else 1\n    return (p + sign * term) % mod",
+      "original_outcome": {
+        "kind": "return",
+        "value": "566585"
+      },
+      "modified_outcome": {
+        "kind": "return",
+        "value": "10"
+      }
+    },
+    {
+      "case_id": "9.1.4",
+      "task_id": "C/15",
+      "edit_type": "compound",
+      "function": "count_coloring_methods",
+      "args": "(2, 2)",
+      "affected": false,
+      "original": "def count_coloring_methods(n: int, m: int) -> int:\n    mod = 1000003\n    if n == 1:\n        return m % mod\n    term = m - 1\n    p = pow(term, n, mod)\n    sign = -1 if n % 2 else 1\n    return (p + sign * term) % mod",
+      "modified": "def count_coloring_methods(n: int, m: int) -> int:\n    mod = 1000003\n    if n != 1:\n        return m % mod\n    term = m - 1\n    p = pow(term, n, mod)\n    sign = -1 if n // 2 else 1\n    return (p + sign * term) % mod",
+      "original_outcome": {
+        "kind": "return",
+        "value": "2"
+      },
+      "modified_outcome": {
+        "kind": "return",
+        "value": "2"
+      }
+    },
+    {
+      "case_id": "222.1.1",
+      "task_id": "VimScript/39",
+      "edit_type": "compound",
+      "function": "sum_of_xor_subarrays",
+      "args": "([1, 1, 1], 3)",
+      "affected": false,
+      "original": "def sum_of_xor_subarrays(A: list[int], n: int) -> int:\n    prefix_xors = [0] * (n + 1)\n    for i in range(1, n + 1):\n        prefix_xors[i] = prefix_xors[i - 1] ^ A[i - 1]\n    max_val = 0\n    for x in A:\n        if x > max_val:\n            max_val = x\n    max_bits = max_val.bit_length()\n    cnt1 = [0] * max_bits\n    for px in prefix_xors:\n        for k in range(max_bits):\n            if px >> k & 1:\n                cnt1[k] += 1\n    total = 0\n    m = n + 1\n    for k in range(max_bits):\n        ones = cnt1[k]\n        zeros = m - ones\n        total += zeros * ones * (1 << k)\n    return total",
+      "modified": "def sum_of_xor_subarrays(A: list[int], n: int) -> int:\n    prefix_xors = [0] * (n + 1)\n    for i in range(1, n + 1):\n        prefix_xors[i] = prefix_xors[i - 1] ^ A[i - 1]\n    max_val = 0\n    for x in A:\n        if x > max_val:\n            max_val = x\n    max_bits = max_val.bit_length()\n    cnt1 = [0] * max_bits\n    for px in prefix_xors:\n        for k in range(max_bits):\n            if px >> k & 1:\n                cnt1[k - 1] += 1\n    total = 0\n    m = n + 1\n    for k in range(max_bits):\n        ones = cnt1[k]\n        zeros = m - ones\n        total += zeros + ones * (1 << k)\n    return total",
+      "original_outcome": {
+        "kind": "return",
+        "value": "4"
+      },
+      "modified_outcome": {
+        "kind": "return",
+        "value": "4"
+      }
+    },
+    {
+      "case_id": "222.1.2",
+      "task_id": "VimScript/39",
+      "edit_type": "compound",
+      "function": "sum_of_xor_subarrays",
+      "args": "([0, 1, 2, 3, 4, 5, 6, 7, 8, 9], 10)",
+      "affected": true,
+      "original": "def sum_of_xor_subarrays(A: list[int], n: int) -> int:\n    prefix_xors = [0] * (n + 1)\n    for i in range(1, n + 1):\n        prefix_xors[i] = prefix_xors[i - 1] ^ A[i - 1]\n    max_val = 0\n    for x in A:\n        if x > max_val:\n            max_val = x\n    max_bits = max_val.bit_length()\n    cnt1 = [0] * max_bits\n    for px in prefix_xors:\n        for k in range(max_bits):\n            if px >> k & 1:\n                cnt1[k] += 1\n    total = 0\n    m = n + 1\n    for k in range(max_bits):\n        ones = cnt1[k]\n        zeros = m - ones\n        total += zeros * ones * (1 << k)\n    return total",
+      "modified": "def sum_of_xor_subarrays(A: list[int], n: int) -> int:\n    prefix_xors = [0] * (n + 1)\n    for i in range(1, n + 1):\n        prefix_xors[i] = prefix_xors[i - 1] ^ A[i - 1]\n    max_val = 0\n    for x in A:\n        if x > max_val:\n            max_val = x\n    max_bits = max_val.bit_length()\n    cnt1 = [0] * max_bits\n    for px in prefix_xors:\n        for k in range(max_bits):\n            if px >> k & 1:\n                cnt1[k - 1] += 1\n    total = 0\n    m = n + 1\n    for k in range(max_bits):\n        ones = cnt1[k]\n        zeros = m - ones\n        total += zeros + ones * (1 << k)\n    return total",
+      "original_outcome": {
+        "kind": "return",
+        "value": "218"
+      },
+      "modified_outcome": {
+        "kind": "return",
+        "value": "84"
+      }
+    },
+    {
+      "case_id": "222.1.3",
+      "task_id": "VimScript/39",
+      "edit_type": "compound",
+      "function": "sum_of_xor_subarrays",
+      "args": "([3, 6, 9, 12, 15], 5)",
+      "affected": true,
+      "original": "def sum_of_xor_subarrays(A: list[int], n: int) -> int:\n    prefix_xors = [0] * (n + 1)\n    for i in range(1, n + 1):\n        prefix_xors[i] = prefix_xors[i - 1] ^ A[i - 1]\n    max_val = 0\n    for x in A:\n        if x > max_val:\n            max_val = x\n    max_bits = max_val.bit_length()\n    cnt1 = [0] * max_bits\n    for px in prefix_xors:\n        for k in range(max_bits):\n            if px >> k & 1:\n                cnt1[k] += 1\n    total = 0\n    m = n + 1\n    for k in range(max_bits):\n        ones = cnt1[k]\n        zeros = m - ones\n        total += zeros * ones * (1 << k)\n    return total",
+      "modified": "def sum_of_xor_subarrays(A: list[int], n: int) -> int:\n    prefix_xors = [0] * (n + 1)\n    for i in range(1, n + 1):\n        prefix_xors[i] = prefix_xors[i - 1] ^ A[i - 1]\n    max_val = 0\n    for x in A:\n        if x > max_val:\n            max_val = x\n    max_bits = max_val.bit_length()\n    cnt1 = [0] * max_bits\n    for px in prefix_xors:\n        for k in range(max_bits):\n            if px >> k & 1:\n                cnt1[k - 1] += 1\n    total = 0\n    m = n + 1\n    for k in range(max_bits):\n        ones = cnt1[k]\n        zeros = m - ones\n        total += zeros + ones * (1 << k)\n    return total",
+      "original_outcome": {
+        "kind": "return",
+        "value": "125"
+      },
+      "modified_outcome": {
+        "kind": "return",
+        "value": "54"
+      }
+    },
+    {
+      "case_id": "222.1.4",
+      "task_id": "VimScript/39",
+      "edit_type": "compound",
+      "function": "sum_of_xor_subarrays",
+      "args": "([0, 0, 0, 0], 4)",
+      "affected": false,
+      "original": "def sum_of_xor_subarrays(A: list[int], n: int) -> int:\n    prefix_xors = [0] * (n + 1)\n    for i in range(1, n + 1):\n        prefix_xors[i] = prefix_xors[i - 1] ^ A[i - 1]\n    max_val = 0\n    for x in A:\n        if x > max_val:\n            max_val = x\n    max_bits = max_val.bit_length()\n    cnt1 = [0] * max_bits\n    for px in prefix_xors:\n        for k in range(max_bits):\n            if px >> k & 1:\n                cnt1[k] += 1\n    total = 0\n    m = n + 1\n    for k in range(max_bits):\n        ones = cnt1[k]\n        zeros = m - ones\n        total += zeros * ones * (1 << k)\n    return total",
+      "modified": "def sum_of_xor_subarrays(A: list[int], n: int) -> int:\n    prefix_xors = [0] * (n + 1)\n    for i in range(1, n + 1):\n        prefix_xors[i] = prefix_xors[i - 1] ^ A[i - 1]\n    max_val = 0\n    for x in A:\n        if x > max_val:\n            max_val = x\n    max_bits = max_val.bit_length()\n    cnt1 = [0] * max_bits\n    for px in prefix_xors:\n        for k in range(max_bits):\n            if px >> k & 1:\n                cnt1[k - 1] += 1\n    total = 0\n    m = n + 1\n    for k in range(max_bits):\n        ones = cnt1[k]\n        zeros = m - ones\n        total += zeros + ones * (1 << k)\n    return total",
+      "original_outcome": {
+        "kind": "return",
+        "value": "0"
+      },
+      "modified_outcome": {
+        "kind": "return",
+        "value": "0"
+      }
+    },
+    {
+      "case_id": "15.1.1",
+      "task_id": "C/42",
+      "edit_type": "compound",
+      "function": "expected_cuts",
+      "args": "(2, 4, 10)",
+      "affected": false,
+      "original": "def expected_cuts(n: int, m: int, k: int) -> int:\n    MOD = 10 ** 9 + 7\n    if n * m < k:\n        return 0\n    max_dim = n + m\n    inv = [0] * (max_dim + 1)\n    inv[1] = 1\n    for i in range(2, max_dim + 1):\n        inv[i] = MOD - MOD // i * inv[MOD % i] % MOD\n    E = [[0] * (m + 1) for _ in range(n + 1)]\n    row_pref = [[0] * (m + 1) for _ in range(n + 1)]\n    col_pref = [[0] * (m + 1) for _ in range(n + 1)]\n    for a in range(1, n + 1):\n        for b in range(1, m + 1):\n            if a * b >= k:\n                denom = a + b - 2\n                if denom == 0:\n                    E[a][b] = 0\n                else:\n                    s = (col_pref[a - 1][b] + row_pref[a][b - 1]) % MOD\n                    E[a][b] = (1 + s * inv[denom]) % MOD\n            else:\n                E[a][b] = 0\n            row_pref[a][b] = (row_pref[a][b - 1] + E[a][b]) % MOD\n            col_pref[a][b] = (col_pref[a - 1][b] + E[a][b]) % MOD\n    return E[n][m]",
+      "modified": "def expected_cuts(n: int, m: int, k: int) -> int:\n    MOD = 10 ** 9 + 7\n    if n * m < k:\n        return 0\n    max_dim = n + m\n    inv = [0] * (max_dim + 1)\n    inv[1] = 1\n    for i in range(2, max_dim + 1):\n        inv[i] = MOD - MOD // i * inv[MOD % i] % MOD\n    E = [[0] * (m + 1) for _ in range(n + 1)]\n    row_pref = [[0] * (m + 1) for _ in range(n + 1)]\n    col_pref = [[0] * (m + 1) for _ in range(n + 1)]\n    for a in range(1, n + 1):\n        for b in range(1, m + 1):\n            if a * b >= k:\n                denom = a + b - 2\n                if denom == 0:\n                    E[a][b] = 0\n                else:\n                    s = (col_pref[a - 1][b] + row_pref[a][b - 1]) % MOD\n                    E[a][b] = (1 - s * inv[denom]) % MOD\n            else:\n                E[a][b] = 0\n            row_pref[a][b] = (row_pref[a][b - 1] + E[a][b]) % MOD\n            col_pref[a][b] = (col_pref[a - 1][b - 1] + E[a][b]) % MOD\n    return E[n][m]",
+      "original_outcome": {
+        "kind": "return",
+        "value": "0"
+      },
+      "modified_outcome": {
+        "kind": "return",
+        "value": "0"
+      }
+    },
+    {
+      "case_id": "15.1.2",
+      "task_id": "C/42",
+      "edit_type": "compound",
+      "function": "expected_cuts",
+      "args": "(2, 4, 6)",
+      "affected": true,
+      "original": "def expected_cuts(n: int, m: int, k: int) -> int:\n    MOD = 10 ** 9 + 7\n    if n * m < k:\n        return 0\n    max_dim = n + m\n    inv = [0] * (max_dim + 1)\n    inv[1] = 1\n    for i in range(2, max_dim + 1):\n        inv[i] = MOD - MOD // i * inv[MOD % i] % MOD\n    E = [[0] * (m + 1) for _ in range(n + 1)]\n    row_pref = [[0] * (m + 1) for _ in range(n + 1)]\n    col_pref = [[0] * (m + 1) for _ in range(n + 1)]\n    for a in range(1, n + 1):\n        for b in range(1, m + 1):\n            if a * b >= k:\n                denom = a + b - 2\n                if denom == 0:\n                    E[a][b] = 0\n                else:\n                    s = (col_pref[a - 1][b] + row_pref[a][b - 1]) % MOD\n                    E[a][b] = (1 + s * inv[denom]) % MOD\n            else:\n                E[a][b] = 0\n            row_pref[a][b] = (row_pref[a][b - 1] + E[a][b]) % MOD\n            col_pref[a][b] = (col_pref[a - 1][b] + E[a][b]) % MOD\n    return E[n][m]",
+      "modified": "def expected_cuts(n: int, m: int, k: int) -> int:\n    MOD = 10 ** 9 + 7\n    if n * m < k:\n        return 0\n    max_dim = n + m\n    inv = [0] * (max_dim + 1)\n    inv[1] = 1\n    for i in range(2, max_dim + 1):\n        inv[i] = MOD - MOD // i * inv[MOD % i] % MOD\n    E = [[0] * (m + 1) for _ in range(n + 1)]\n    row_pref = [[0] * (m + 1) for _ in range(n + 1)]\n    col_pref = [[0] * (m + 1) for _ in range(n + 1)]\n    for a in range(1, n + 1):\n        for b in range(1, m + 1):\n            if a * b >= k:\n                denom = a + b - 2\n                if denom == 0:\n                    E[a][b] = 0\n                else:\n                    s = (col_pref[a - 1][b] + row_pref[a][b - 1]) % MOD\n                    E[a][b] = (1 - s * inv[denom]) % MOD\n            else:\n                E[a][b] = 0\n            row_pref[a][b] = (row_pref[a][b - 1] + E[a][b]) % MOD\n            col_pref[a][b] = (col_pref[a - 1][b - 1] + E[a][b]) % MOD\n    return E[n][m]",
+      "original_outcome": {
+        "kind": "return",
+        "value": "250000003"
+      },
+      "modified_outcome": {
+        "kind": "return",
+        "value": "750000006"
+      }
+    },
+    {
+      "case_id": "15.1.3",
+      "task_id": "C/42",
+      "edit_type": "compound",
+      "function": "expected_cuts",
+      "args": "(2, 4, 8)",
+      "affected": false,
+      "original": "def expected_cuts(n: int, m: int, k: int) -> int:\n    MOD = 10 ** 9 + 7\n    if n * m < k:\n        return 0\n    max_dim = n + m\n    inv = [0] * (max_dim + 1)\n    inv[1] = 1\n    for i in range(2, max_dim + 1):\n        inv[i] = MOD - MOD // i * inv[MOD % i] % MOD\n    E = [[0] * (m + 1) for _ in range(n + 1)]\n    row_pref = [[0] * (m + 1) for _ in range(n + 1)]\n    col_pref = [[0] * (m + 1) for _ in range(n + 1)]\n    for a in range(1, n + 1):\n        for b in range(1, m + 1):\n            if a * b >= k:\n                denom = a + b - 2\n                if denom == 0:\n                    E[a][b] = 0\n                else:\n                    s = (col_pref[a - 1][b] + row_pref[a][b - 1]) % MOD\n                    E[a][b] = (1 + s * inv[denom]) % MOD\n            else:\n                E[a][b] = 0\n            row_pref[a][b] = (row_pref[a][b - 1] + E[a][b]) % MOD\n            col_pref[a][b] = (col_pref[a - 1][b] + E[a][b]) % MOD\n    return E[n][m]",
+      "modified": "def expected_cuts(n: int, m: int, k: int) -> int:\n    MOD = 10 ** 9 + 7\n    if n * m < k:\n        return 0\n    max_dim = n + m\n    inv = [0] * (max_dim + 1)\n    inv[1] = 1\n    for i in range(2, max_dim + 1):\n        inv[i] = MOD - MOD // i * inv[MOD % i] % MOD\n    E = [[0] * (m + 1) for _ in range(n + 1)]\n    row_pref = [[0] * (m + 1) for _ in range(n + 1)]\n    col_pref = [[0] * (m + 1) for _ in range(n + 1)]\n    for a in range(1, n + 1):\n        for b in range(1, m + 1):\n            if a * b >= k:\n                denom = a + b - 2\n                if denom == 0:\n                    E[a][b] = 0\n                else:\n                    s = (col_pref[a - 1][b] + row_pref[a][b - 1]) % MOD\n                    E[a][b] = (1 - s * inv[denom]) % MOD\n            else:\n                E[a][b] = 0\n            row_pref[a][b] = (row_pref[a][b - 1] + E[a][b]) % MOD\n            col_pref[a][b] = (col_pref[a - 1][b - 1] + E[a][b]) % MOD\n    return E[n][m]",
+      "original_outcome": {
+        "kind": "return",
+        "value": "1"
+      },
+      "modified_outcome": {
+        "kind": "return",
+        "value": "1"
+      }
+    },
+    {
+      "case_id": "15.1.4",
+      "task_id": "C/42",
+      "edit_type": "compound",
+      "function": "expected_cuts",
+      "args": "(5, 5, 12)",
+      "affected": true,
+      "original": "def expected_cuts(n: int, m: int, k: int) -> int:\n    MOD = 10 ** 9 + 7\n    if n * m < k:\n        return 0\n    max_dim = n + m\n    inv = [0] * (max_dim + 1)\n    inv[1] = 1\n    for i in range(2, max_dim + 1):\n        inv[i] = MOD - MOD // i * inv[MOD % i] % MOD\n    E = [[0] * (m + 1) for _ in range(n + 1)]\n    row_pref = [[0] * (m + 1) for _ in range(n + 1)]\n    col_pref = [[0] * (m + 1) for _ in range(n + 1)]\n    for a in range(1, n + 1):\n        for b in range(1, m + 1):\n            if a * b >= k:\n                denom = a + b - 2\n                if denom == 0:\n                    E[a][b] = 0\n                else:\n                    s = (col_pref[a - 1][b] + row_pref[a][b - 1]) % MOD\n                    E[a][b] = (1 + s * inv[denom]) % MOD\n            else:\n                E[a][b] = 0\n            row_pref[a][b] = (row_pref[a][b - 1] + E[a][b]) % MOD\n            col_pref[a][b] = (col_pref[a - 1][b] + E[a][b]) % MOD\n    return E[n][m]",
+      "modified": "def expected_cuts(n: int, m: int, k: int) -> int:\n    MOD = 10 ** 9 + 7\n    if n * m < k:\n        return 0\n    max_dim = n + m\n    inv = [0] * (max_dim + 1)\n    inv[1] = 1\n    for i in range(2, max_dim + 1):\n        inv[i] = MOD - MOD // i * inv[MOD % i] % MOD\n    E = [[0] * (m + 1) for _ in range(n + 1)]\n    row_pref = [[0] * (m + 1) for _ in range(n + 1)]\n    col_pref = [[0] * (m + 1) for _ in range(n + 1)]\n    for a in range(1, n + 1):\n        for b in range(1, m + 1):\n            if a * b >= k:\n                denom = a + b - 2\n                if denom == 0:\n                    E[a][b] = 0\n                else:\n                    s = (col_pref[a - 1][b] + row_pref[a][b - 1]) % MOD\n                    E[a][b] = (1 - s * inv[denom]) % MOD\n            else:\n                E[a][b] = 0\n            row_pref[a][b] = (row_pref[a][b - 1] + E[a][b]) % MOD\n            col_pref[a][b] = (col_pref[a - 1][b - 1] + E[a][b]) % MOD\n    return E[n][m]",
+      "original_outcome": {
+        "kind": "return",
+        "value": "666666673"
+      },
+      "modified_outcome": {
+        "kind": "return",
+        "value": "92261906"
+      }
+    },
+    {
+      "case_id": "61.1.1",
+      "task_id": "Erlang/20",
+      "edit_type": "compound",
+      "function": "get_prime",
+      "args": "(2,)",
+      "affected": false,
+      "original": "def get_prime(n: int) -> int:\n    if n <= 2:\n        return 0\n    sieve = [True] * n\n    sieve[0] = sieve[1] = False\n    for i in range(2, int(n ** 0.5) + 1):\n        if sieve[i]:\n            for j in range(i * i, n, i):\n                sieve[j] = False\n    return sum(sieve)",
+      "modified": "def get_prime(n: int) -> int:\n    if n <= 2:\n        return 0\n    sieve = [True] * n\n    sieve[0] = sieve[1] = False\n    for i in range(2, int(n ** 0.5) - 1):\n        if sieve[i]:\n            for j in range(i * i, n, i):\n                sieve[j - 1] = False\n    return sum(sieve)",
+      "original_outcome": {
+        "kind": "return",
+        "value": "0"
+      },
+      "modified_outcome": {
+        "kind": "return",
+        "value": "0"
+      }
+    },
+    {
+      "case_id": "61.1.2",
+      "task_id": "Erlang/20",
+      "edit_type": "compound",
+      "function": "get_prime",
+      "args": "(20,)",
+      "affected": true,
+      "original": "def get_prime(n: int) -> int:\n    if n <= 2:\n        return 0\n    sieve = [True] * n\n    sieve[0] = sieve[1] = False\n    for i in range(2, int(n ** 0.5) + 1):\n        if sieve[i]:\n            for j in range(i * i, n, i):\n                sieve[j] = False\n    return sum(sieve)",
+      "modified": "def get_prime(n: int) -> int:\n    if n <= 2:\n        return 0\n    sieve = [True] * n\n    sieve[0] = sieve[1] = False\n    for i in range(2, int(n ** 0.5) - 1):\n        if sieve[i]:\n            for j in range(i * i, n, i):\n                sieve[j - 1] = False\n    return sum(sieve)",
+      "original_outcome": {
+        "kind": "return",
+        "value": "8"
+      },
+      "modified_outcome": {
+        "kind": "return",
+        "value": "10"
+      }
+    },
+    {
+      "case_id": "61.1.3",
+      "task_id": "Erlang/20",
+      "edit_type": "compound",
+      "function": "get_prime",
+      "args": "(10,)",
+      "affected": true,
+      "original": "def get_prime(n: int) -> int:\n    if n <= 2:\n        return 0\n    sieve = [True] * n\n    sieve[0] = sieve[1] = False\n    for i in range(2, int(n ** 0.5) + 1):\n        if sieve[i]:\n            for j in range(i * i, n, i):\n                sieve[j] = False\n    return sum(sieve)",
+      "modified": "def get_prime(n: int) -> int:\n    if n <= 2:\n        return 0\n    sieve = [True] * n\n    sieve[0] = sieve[1] = False\n    for i in range(2, int(n ** 0.5) - 1):\n        if sieve[i]:\n            for j in range(i * i, n, i):\n                sieve[j - 1] = False\n    return sum(sieve)",
+      "original_outcome": {
+        "kind": "return",
+        "value": "4"
+      },
+      "modified_outcome": {
+        "kind": "return",
+        "value": "8"
+      }
+    },
+    {
+      "case_id": "61.1.4",
+      "task_id": "Erlang/20",
+      "edit_type": "compound",
+      "function": "get_prime",
+      "args": "(3,)",
+      "affected": false,
+      "original": "def get_prime(n: int) -> int:\n    if n <= 2:\n        return 0\n    sieve = [True] * n\n    sieve[0] = sieve[1] = False\n    for i in range(2, int(n ** 0.5) + 1):\n        if sieve[i]:\n            for j in range(i * i, n, i):\n                sieve[j] = False\n    return sum(sieve)",
+      "modified": "def get_prime(n: int) -> int:\n    if n <= 2:\n        return 0\n    sieve = [True] * n\n    sieve[0] = sieve[1] = False\n    for i in range(2, int(n ** 0.5) - 1):\n        if sieve[i]:\n            for j in range(i * i, n, i):\n                sieve[j - 1] = False\n    return sum(sieve)",
+      "original_outcome": {
+        "kind": "return",
+        "value": "1"
+      },
+      "modified_outcome": {
+        "kind": "return",
+        "value": "1"
+      }
+    },
+    {
+      "case_id": "82.1.1",
+      "task_id": "Groovy/16",
+      "edit_type": "compound",
+      "function": "remove_invalid_parentheses",
+      "args": "('(',)",
+      "affected": false,
+      "original": "from typing import List\n\ndef remove_invalid_parentheses(s: str) -> List[str]:\n    lremove = 0\n    rremove = 0\n    for char in s:\n        if char == '(':\n            lremove += 1\n        elif char == ')':\n            if lremove > 0:\n                lremove -= 1\n            else:\n                rremove += 1\n    res = set()\n\n    def dfs(idx: int, path: str, lcount: int, rcount: int, lrem: int, rrem: int):\n        if idx == len(s):\n            if lrem == 0 and rrem == 0:\n                res.add(path)\n            return\n        char = s[idx]\n        if char == '(':\n            if lrem > 0:\n                dfs(idx + 1, path, lcount, rcount, lrem - 1, rrem)\n            dfs(idx + 1, path + '(', lcount + 1, rcount, lrem, rrem)\n        elif char == ')':\n            if rrem > 0:\n                dfs(idx + 1, path, lcount, rcount, lrem, rrem - 1)\n            if lcount > rcount:\n                dfs(idx + 1, path + ')', lcount, rcount + 1, lrem, rrem)\n        else:\n            dfs(idx + 1, path + char, lcount, rcount, lrem, rrem)\n    dfs(0, '', 0, 0, lremove, rremove)\n    return sorted(res) if res else ['']",
+      "modified": "from typing import List\n\ndef remove_invalid_parentheses(s: str) -> List[str]:\n    lremove = 0\n    rremove = 0\n    for char in s:\n        if char == '(':\n            lremove += 1\n        elif char == ')':\n            if lremove > 0:\n                lremove -= 1\n            else:\n                rremove += 1\n    res = set()\n\n    def dfs(idx: int, path: str, lcount: int, rcount: int, lrem: int, rrem: int):\n        if idx == len(s):\n            if lrem == 0 and rrem != 0:\n                res.add(path)\n            return\n        char = s[idx]\n        if char == '(':\n            if lrem > 0:\n                dfs(idx + 1, path, lcount, rcount, lrem - 1, rrem)\n            dfs(idx + 1, path + '(', lcount + 1, rcount, lrem, rrem)\n        elif char == ')':\n            if rrem > 0:\n                dfs(idx + 1, path, lcount, rcount, lrem, rrem + 1)\n            if lcount > rcount:\n                dfs(idx + 1, path + ')', lcount, rcount + 1, lrem, rrem)\n        else:\n            dfs(idx + 1, path + char, lcount, rcount, lrem, rrem)\n    dfs(0, '', 0, 0, lremove, rremove)\n    return sorted(res) if res else ['']",
+      "original_outcome": {
+        "kind": "return",
+        "value": "['']"
+      },
+      "modified_outcome": {
+        "kind": "return",
+        "value": "['']"
+      }
+    },
+    {
+      "case_id": "82.1.2",
+      "task_id": "Groovy/16",
+      "edit_type": "compound",
+      "function": "remove_invalid_parentheses",
+      "args": "('(a)())()',)",
+      "affected": true,
+      "original": "from typing import List\n\ndef remove_invalid_parentheses(s: str) -> List[str]:\n    lremove = 0\n    rremove = 0\n    for char in s:\n        if char == '(':\n            lremove += 1\n        elif char == ')':\n            if lremove > 0:\n                lremove -= 1\n            else:\n                rremove += 1\n    res = set()\n\n    def dfs(idx: int, path: str, lcount: int, rcount: int, lrem: int, rrem: int):\n        if idx == len(s):\n            if lrem == 0 and rrem == 0:\n                res.add(path)\n            return\n        char = s[idx]\n        if char == '(':\n            if lrem > 0:\n                dfs(idx + 1, path, lcount, rcount, lrem - 1, rrem)\n            dfs(idx + 1, path + '(', lcount + 1, rcount, lrem, rrem)\n        elif char == ')':\n            if rrem > 0:\n                dfs(idx + 1, path, lcount, rcount, lrem, rrem - 1)\n            if lcount > rcount:\n                dfs(idx + 1, path + ')', lcount, rcount + 1, lrem, rrem)\n        else:\n            dfs(idx + 1, path + char, lcount, rcount, lrem, rrem)\n    dfs(0, '', 0, 0, lremove, rremove)\n    return sorted(res) if res else ['']",
+      "modified": "from typing import List\n\ndef remove_invalid_parentheses(s: str) -> List[str]:\n    lremove = 0\n    rremove = 0\n    for char in s:\n        if char == '(':\n            lremove += 1\n        elif char == ')':\n            if lremove > 0:\n                lremove -= 1\n            else:\n                rremove += 1\n    res = set()\n\n    def dfs(idx: int, path: str, lcount: int, rcount: int, lrem: int, rrem: int):\n        if idx == len(s):\n            if lrem == 0 and rrem != 0:\n                res.add(path)\n            return\n        char = s[idx]\n        if char == '(':\n            if lrem > 0:\n                dfs(idx + 1, path, lcount, rcount, lrem - 1, rrem)\n            dfs(idx + 1, path + '(', lcount + 1, rcount, lrem, rrem)\n        elif char == ')':\n            if rrem > 0:\n                dfs(idx + 1, path, lcount, rcount, lrem, rrem + 1)\n            if lcount > rcount:\n                dfs(idx + 1, path + ')', lcount, rcount + 1, lrem, rrem)\n        else:\n            dfs(idx + 1, path + char, lcount, rcount, lrem, rrem)\n    dfs(0, '', 0, 0, lremove, rremove)\n    return sorted(res) if res else ['']",
+      "original_outcome": {
+        "kind": "return",
+        "value": "['(a())()', '(a)()()']"
+      },
+      "modified_outcome": {
+        "kind": "return",
+        "value": "['(a((', '(a(()', '(a()(', '(a()()', '(a())(', '(a())()', '(a)((', '(a)(()', '(a)()(', '(a)()()']"
+      }
+    },
+    {
+      "case_id": "82.1.3",
+      "task_id": "Groovy/16",
+      "edit_type": "compound",
+      "function": "remove_invalid_parentheses",
+      "args": "('()',)",
+      "affected": true,
+      "original": "from typing import List\n\ndef remove_invalid_parentheses(s: str) -> List[str]:\n    lremove = 0\n    rremove = 0\n    for char in s:\n        if char == '(':\n            lremove += 1\n        elif char == ')':\n            if lremove > 0:\n                lremove -= 1\n            else:\n                rremove += 1\n    res = set()\n\n    def dfs(idx: int, path: str, lcount: int, rcount: int, lrem: int, rrem: int):\n        if idx == len(s):\n            if lrem == 0 and rrem == 0:\n                res.add(path)\n            return\n        char = s[idx]\n        if char == '(':\n            if lrem > 0:\n                dfs(idx + 1, path, lcount, rcount, lrem - 1, rrem)\n            dfs(idx + 1, path + '(', lcount + 1, rcount, lrem, rrem)\n        elif char == ')':\n            if rrem > 0:\n                dfs(idx + 1, path, lcount, rcount, lrem, rrem - 1)\n            if lcount > rcount:\n                dfs(idx + 1, path + ')', lcount, rcount + 1, lrem, rrem)\n        else:\n            dfs(idx + 1, path + char, lcount, rcount, lrem, rrem)\n    dfs(0, '', 0, 0, lremove, rremove)\n    return sorted(res) if res else ['']",
+      "modified": "from typing import List\n\ndef remove_invalid_parentheses(s: str) -> List[str]:\n    lremove = 0\n    rremove = 0\n    for char in s:\n        if char == '(':\n            lremove += 1\n        elif char == ')':\n            if lremove > 0:\n                lremove -= 1\n            else:\n                rremove += 1\n    res = set()\n\n    def dfs(idx: int, path: str, lcount: int, rcount: int, lrem: int, rrem: int):\n        if idx == len(s):\n            if lrem == 0 and rrem != 0:\n                res.add(path)\n            return\n        char = s[idx]\n        if char == '(':\n            if lrem > 0:\n                dfs(idx + 1, path, lcount, rcount, lrem - 1, rrem)\n            dfs(idx + 1, path + '(', lcount + 1, rcount, lrem, rrem)\n        elif char == ')':\n            if rrem > 0:\n                dfs(idx + 1, path, lcount, rcount, lrem, rrem + 1)\n            if lcount > rcount:\n                dfs(idx + 1, path + ')', lcount, rcount + 1, lrem, rrem)\n        else:\n            dfs(idx + 1, path + char, lcount, rcount, lrem, rrem)\n    dfs(0, '', 0, 0, lremove, rremove)\n    return sorted(res) if res else ['']",
+      "original_outcome": {
+        "kind": "return",
+        "value": "['()']"
+      },
+      "modified_outcome": {
+        "kind": "return",
+        "value": "['']"
+      }
+    },
+    {
+      "case_id": "82.1.4",
+      "task_id": "Groovy/16",
+      "edit_type": "compound",
+      "function": "remove_invalid_parentheses",
+      "args": "(')(',)",
+      "affected": false,
+      "original": "from typing import List\n\ndef remove_invalid_parentheses(s: str) -> List[str]:\n    lremove = 0\n    rremove = 0\n    for char in s:\n        if char == '(':\n            lremove += 1\n        elif char == ')':\n            if lremove > 0:\n                lremove -= 1\n            else:\n                rremove += 1\n    res = set()\n\n    def dfs(idx: int, path: str, lcount: int, rcount: int, lrem: int, rrem: int):\n        if idx == len(s):\n            if lrem == 0 and rrem == 0:\n                res.add(path)\n            return\n        char = s[idx]\n        if char == '(':\n            if lrem > 0:\n                dfs(idx + 1, path, lcount, rcount, lrem - 1, rrem)\n            dfs(idx + 1, path + '(', lcount + 1, rcount, lrem, rrem)\n        elif char == ')':\n            if rrem > 0:\n                dfs(idx + 1, path, lcount, rcount, lrem, rrem - 1)\n            if lcount > rcount:\n                dfs(idx + 1, path + ')', lcount, rcount + 1, lrem, rrem)\n        else:\n            dfs(idx + 1, path + char, lcount, rcount, lrem, rrem)\n    dfs(0, '', 0, 0, lremove, rremove)\n    return sorted(res) if res else ['']",
+      "modified": "from typing import List\n\ndef remove_invalid_parentheses(s: str) -> List[str]:\n    lremove = 0\n    rremove = 0\n    for char in s:\n        if char == '(':\n            lremove += 1\n        elif char == ')':\n            if lremove > 0:\n                lremove -= 1\n            else:\n                rremove += 1\n    res = set()\n\n    def dfs(idx: int, path: str, lcount: int, rcount: int, lrem: int, rrem: int):\n        if idx == len(s):\n            if lrem == 0 and rrem != 0:\n                res.add(path)\n            return\n        char = s[idx]\n        if char == '(':\n            if lrem > 0:\n                dfs(idx + 1, path, lcount, rcount, lrem - 1, rrem)\n            dfs(idx + 1, path + '(', lcount + 1, rcount, lrem, rrem)\n        elif char == ')':\n            if rrem > 0:\n                dfs(idx + 1, path, lcount, rcount, lrem, rrem + 1)\n            if lcount > rcount:\n                dfs(idx + 1, path + ')', lcount, rcount + 1, lrem, rrem)\n        else:\n            dfs(idx + 1, path + char, lcount, rcount, lrem, rrem)\n    dfs(0, '', 0, 0, lremove, rremove)\n    return sorted(res) if res else ['']",
+      "original_outcome": {
+        "kind": "return",
+        "value": "['']"
+      },
+      "modified_outcome": {
+        "kind": "return",
+        "value": "['']"
+      }
+    },
+    {
+      "case_id": "35.1.1",
+      "task_id": "Common Lisp/36",
+      "edit_type": "compound",
+      "function": "count_prime_sums",
+      "args": "([10, 20, 30, 40], 2)",
+      "affected": false,
+      "original": "from typing import List\nimport itertools\n\ndef count_prime_sums(numbers: List[int], k: int) -> int:\n\n    def is_prime(n: int) -> bool:\n        if n <= 1:\n            return False\n        if n <= 3:\n            return True\n        if n % 2 == 0 or n % 3 == 0:\n            return False\n        i = 5\n        while i * i <= n:\n            if n % i == 0 or n % (i + 2) == 0:\n                return False\n            i += 6\n        return True\n    count = 0\n    for combo in itertools.combinations(numbers, k):\n        if is_prime(sum(combo)):\n            count += 1\n    return count",
+      "modified": "from typing import List\nimport itertools\n\ndef count_prime_sums(numbers: List[int], k: int) -> int:\n\n    def is_prime(n: int) -> bool:\n        if n <= 1:\n            return False\n        if n <= 3:\n            return True\n        if n % 2 == 0 or n // 3 == 0:\n            return False\n        i = 5\n        while i * i <= n:\n            if n % i != 0 or n % (i + 2) == 0:\n                return False\n            i += 6\n        return True\n    count = 0\n    for combo in itertools.combinations(numbers, k):\n        if is_prime(sum(combo)):\n            count += 1\n    return count",
+      "original_outcome": {
+        "kind": "return",
+        "value": "0"
+      },
+      "modified_outcome": {
+        "kind": "return",
+        "value": "0"
+      }
+    },
+    {
+      "case_id": "35.1.2",
+      "task_id": "Common Lisp/36",
+      "edit_type": "compound",
+      "function": "count_prime_sums",
+      "args": "([1, 2, 3, 4], 2)",
+      "affected": false,
+      "original": "from typing import List\nimport itertools\n\ndef count_prime_sums(numbers: List[int], k: int) -> int:\n\n    def is_prime(n: int) -> bool:\n        if n <= 1:\n            return False\n        if n <= 3:\n            return True\n        if n % 2 == 0 or n % 3 == 0:\n            return False\n        i = 5\n        while i * i <= n:\n            if n % i == 0 or n % (i + 2) == 0:\n                return False\n            i += 6\n        return True\n    count = 0\n    for combo in itertools.combinations(numbers, k):\n        if is_prime(sum(combo)):\n            count += 1\n    return count",
+      "modified": "from typing import List\nimport itertools\n\ndef count_prime_sums(numbers: List[int], k: int) -> int:\n\n    def is_prime(n: int) -> bool:\n        if n <= 1:\n            return False\n        if n <= 3:\n            return True\n        if n % 2 == 0 or n // 3 == 0:\n            return False\n        i = 5\n        while i * i <= n:\n            if n % i != 0 or n % (i + 2) == 0:\n                return False\n            i += 6\n        return True\n    count = 0\n    for combo in itertools.combinations(numbers, k):\n        if is_prime(sum(combo)):\n            count += 1\n    return count",
+      "original_outcome": {
+        "kind": "return",
+        "value": "4"
+      },
+      "modified_outcome": {
+        "kind": "return",
+        "value": "4"
+      }
+    },
+    {
+      "case_id": "35.1.3",
+      "task_id": "Common Lisp/36",
+      "edit_type": "compound",
+      "function": "count_prime_sums",
+      "args": "([11, 13, 17, 19, 23, 29], 3)",
+      "affected": true,
+      "original": "from typing import List\nimport itertools\n\ndef count_prime_sums(numbers: List[int], k: int) -> int:\n\n    def is_prime(n: int) -> bool:\n        if n <= 1:\n            return False\n        if n <= 3:\n            return True\n        if n % 2 == 0 or n % 3 == 0:\n            return False\n        i = 5\n        while i * i <= n:\n            if n % i == 0 or n % (i + 2) == 0:\n                return False\n            i += 6\n        return True\n    count = 0\n    for combo in itertools.combinations(numbers, k):\n        if is_prime(sum(combo)):\n            count += 1\n    return count",
+      "modified": "from typing import List\nimport itertools\n\ndef count_prime_sums(numbers: List[int], k: int) -> int:\n\n    def is_prime(n: int) -> bool:\n        if n <= 1:\n            return False\n        if n <= 3:\n            return True\n        if n % 2 == 0 or n // 3 == 0:\n            return False\n        i = 5\n        while i * i <= n:\n            if n % i != 0 or n % (i + 2) == 0:\n                return False\n            i += 6\n        return True\n    count = 0\n    for combo in itertools.combinations(numbers, k):\n        if is_prime(sum(combo)):\n            count += 1\n    return count",
+      "original_outcome": {
+        "kind": "return",
+        "value": "12"
+      },
+      "modified_outcome": {
+        "kind": "return",
+        "value": "3"
+      }
+    },
+    {
+      "case_id": "35.1.4",
+      "task_id": "Common Lisp/36",
+      "edit_type": "compound",
+      "function": "count_prime_sums",
+      "args": "([1, 2, 3, 4, 5, 6], 3)",
+      "affected": true,
+      "original": "from typing import List\nimport itertools\n\ndef count_prime_sums(numbers: List[int], k: int) -> int:\n\n    def is_prime(n: int) -> bool:\n        if n <= 1:\n            return False\n        if n <= 3:\n            return True\n        if n % 2 == 0 or n % 3 == 0:\n            return False\n        i = 5\n        while i * i <= n:\n            if n % i == 0 or n % (i + 2) == 0:\n                return False\n            i += 6\n        return True\n    count = 0\n    for combo in itertools.combinations(numbers, k):\n        if is_prime(sum(combo)):\n            count += 1\n    return count",
+      "modified": "from typing import List\nimport itertools\n\ndef count_prime_sums(numbers: List[int], k: int) -> int:\n\n    def is_prime(n: int) -> bool:\n        if n <= 1:\n            return False\n        if n <= 3:\n            return True\n        if n % 2 == 0 or n // 3 == 0:\n            return False\n        i = 5\n        while i * i <= n:\n            if n % i != 0 or n % (i + 2) == 0:\n                return False\n            i += 6\n        return True\n    count = 0\n    for combo in itertools.combinations(numbers, k):\n        if is_prime(sum(combo)):\n            count += 1\n    return count",
+      "original_outcome": {
+        "kind": "return",
+        "value": "6"
+      },
+      "modified_outcome": {
+        "kind": "return",
+        "value": "10"
+      }
+    },
+    {
+      "case_id": "225.1.1",
+      "task_id": "Visual Basic/35",
+      "edit_type": "compound",
+      "function": "find_intervals",
+      "args": "([0, 1, 2, 4, 5, 7],)",
+      "affected": true,
+      "original": "from typing import List\n\ndef find_intervals(nums: List[int]) -> List[str]:\n    if not nums:\n        return []\n    intervals = []\n    start = prev = nums[0]\n    for num in nums[1:]:\n        if num == prev + 1:\n            prev = num\n        else:\n            if start == prev:\n                intervals.append(str(start))\n            else:\n                intervals.append(f'{start}->{prev}')\n            start = prev = num\n    if start == prev:\n        intervals.append(str(start))\n    else:\n        intervals.append(f'{start}->{prev}')\n    return intervals",
+      "modified": "from typing import List\n\ndef find_intervals(nums: List[int]) -> List[str]:\n    if not nums:\n        return []\n    intervals = []\n    start = prev = nums[0 - 1]\n    for num in nums[1:]:\n        if num == prev + 1:\n            prev = num\n        else:\n            if start != prev:\n                intervals.append(str(start))\n            else:\n                intervals.append(f'{start}->{prev}')\n            start = prev = num\n    if start == prev:\n        intervals.append(str(start))\n    else:\n        intervals.append(f'{start}->{prev}')\n    return intervals",
+      "original_outcome": {
+        "kind": "return",
+        "value": "['0->2', '4->5', '7']"
+      },
+      "modified_outcome": {
+        "kind": "return",
+        "value": "['7->7', '1', '4', '7']"
+      }
+    },
+    {
+      "case_id": "225.1.2",
+      "task_id": "Visual Basic/35",
+      "edit_type": "compound",
+      "function": "find_intervals",
+      "args": "([1],)",
+      "affected": false,
+      "original": "from typing import List\n\ndef find_intervals(nums: List[int]) -> List[str]:\n    if not nums:\n        return []\n    intervals = []\n    start = prev = nums[0]\n    for num in nums[1:]:\n        if num == prev + 1:\n            prev = num\n        else:\n            if start == prev:\n                intervals.append(str(start))\n            else:\n                intervals.append(f'{start}->{prev}')\n            start = prev = num\n    if start == prev:\n        intervals.append(str(start))\n    else:\n        intervals.append(f'{start}->{prev}')\n    return intervals",
+      "modified": "from typing import List\n\ndef find_intervals(nums: List[int]) -> List[str]:\n    if not nums:\n        return []\n    intervals = []\n    start = prev = nums[0 - 1]\n    for num in nums[1:]:\n        if num == prev + 1:\n            prev = num\n        else:\n            if start != prev:\n                intervals.append(str(start))\n            else:\n                intervals.append(f'{start}->{prev}')\n            start = prev = num\n    if start == prev:\n        intervals.append(str(start))\n    else:\n        intervals.append(f'{start}->{prev}')\n    return intervals",
+      "original_outcome": {
+        "kind": "return",
+        "value": "['1']"
+      },
+      "modified_outcome": {
+        "kind": "return",
+        "value": "['1']"
+      }
+    },
+    {
+      "case_id": "225.1.3",
+      "task_id": "Visual Basic/35",
+      "edit_type": "compound",
+      "function": "find_intervals",
+      "args": "([],)",
+      "affected": false,
+      "original": "from typing import List\n\ndef find_intervals(nums: List[int]) -> List[str]:\n    if not nums:\n        return []\n    intervals = []\n    start = prev = nums[0]\n    for num in nums[1:]:\n        if num == prev + 1:\n            prev = num\n        else:\n            if start == prev:\n                intervals.append(str(start))\n            else:\n                intervals.append(f'{start}->{prev}')\n            start = prev = num\n    if start == prev:\n        intervals.append(str(start))\n    else:\n        intervals.append(f'{start}->{prev}')\n    return intervals",
+      "modified": "from typing import List\n\ndef find_intervals(nums: List[int]) -> List[str]:\n    if not nums:\n        return []\n    intervals = []\n    start = prev = nums[0 - 1]\n    for num in nums[1:]:\n        if num == prev + 1:\n            prev = num\n        else:\n            if start != prev:\n                intervals.append(str(start))\n            else:\n                intervals.append(f'{start}->{prev}')\n            start = prev = num\n    if start == prev:\n        intervals.append(str(start))\n    else:\n        intervals.append(f'{start}->{prev}')\n    return intervals",
+      "original_outcome": {
+        "kind": "return",
+        "value": "[]"
+      },
+      "modified_outcome": {
+        "kind": "return",
+        "value": "[]"
+      }
+    },
+    {
+      "case_id": "225.1.4",
+      "task_id": "Visual Basic/35",
+      "edit_type": "compound",
+      "function": "find_intervals",
+      "args": "([0, 2, 3, 4, 6, 8, 9],)",
+      "affected": true,
+      "original": "from typing import List\n\ndef find_intervals(nums: List[int]) -> List[str]:\n    if not nums:\n        return []\n    intervals = []\n    start = prev = nums[0]\n    for num in nums[1:]:\n        if num == prev + 1:\n            prev = num\n        else:\n            if start == prev:\n                intervals.append(str(start))\n            else:\n                intervals.append(f'{start}->{prev}')\n            start = prev = num\n    if start == prev:\n        intervals.append(str(start))\n    else:\n        intervals.append(f'{start}->{prev}')\n    return intervals",
+      "modified": "from typing import List\n\ndef find_intervals(nums: List[int]) -> List[str]:\n    if not nums:\n        return []\n    intervals = []\n    start = prev = nums[0 - 1]\n    for num in nums[1:]:\n        if num == prev + 1:\n            prev = num\n        else:\n            if start != prev:\n                intervals.append(str(start))\n            else:\n                intervals.append(f'{start}->{prev}')\n            start = prev = num\n    if start == prev:\n        intervals.append(str(start))\n    else:\n        intervals.append(f'{start}->{prev}')\n    return intervals",
+      "original_outcome": {
+        "kind": "return",
+        "value": "['0', '2->4', '6', '8->9']"
+      },
+      "modified_outcome": {
+        "kind": "return",
+        "value": "['9->9', '2', '6->6', '8->9']"
+      }
+    },
+    {
+      "case_id": "147.1.1",
+      "task_id": "PowerShell/31",
+      "edit_type": "compound",
+      "function": "calculate_model_surface_area",
+      "args": "(2, 2, [[1, 0], [0, 1]])",
+      "affected": false,
+      "original": "from typing import List\n\ndef calculate_model_surface_area(n: int, m: int, grid: List[List[int]]) -> int:\n    surface_area = 0\n    for i in range(n):\n        for j in range(m):\n            h = grid[i][j]\n            if h > 0:\n                surface_area += 2\n                for (di, dj) in ((1, 0), (-1, 0), (0, 1), (0, -1)):\n                    (ni, nj) = (i + di, j + dj)\n                    neighbor_h = grid[ni][nj] if 0 <= ni < n and 0 <= nj < m else 0\n                    if h > neighbor_h:\n                        surface_area += h - neighbor_h\n    return surface_area",
+      "modified": "from typing import List\n\ndef calculate_model_surface_area(n: int, m: int, grid: List[List[int]]) -> int:\n    surface_area = 0\n    for i in range(n):\n        for j in range(m):\n            h = grid[i][j]\n            if h > 0:\n                surface_area += 2\n                for (di, dj) in ((1, 0), (-1, 0), (0, 1), (0, -1)):\n                    (ni, nj) = (i + di, j + dj)\n                    neighbor_h = grid[ni][nj] if 0 <= ni < n and 0 < nj < m else 0\n                    if h > neighbor_h:\n                        surface_area += h + neighbor_h\n    return surface_area",
+      "original_outcome": {
+        "kind": "return",
+        "value": "12"
+      },
+      "modified_outcome": {
+        "kind": "return",
+        "value": "12"
+      }
+    },
+    {
+      "case_id": "147.1.2",
+      "task_id": "PowerShell/31",
+      "edit_type": "compound",
+      "function": "calculate_model_surface_area",
+      "args": "(2, 3, [[2, 3, 2], [1, 0, 1]])",
+      "affected": true,
+      "original": "from typing import List\n\ndef calculate_model_surface_area(n: int, m: int, grid: List[List[int]]) -> int:\n    surface_area = 0\n    for i in range(n):\n        for j in range(m):\n            h = grid[i][j]\n            if h > 0:\n                surface_area += 2\n                for (di, dj) in ((1, 0), (-1, 0), (0, 1), (0, -1)):\n                    (ni, nj) = (i + di, j + dj)\n                    neighbor_h = grid[ni][nj] if 0 <= ni < n and 0 <= nj < m else 0\n                    if h > neighbor_h:\n                        surface_area += h - neighbor_h\n    return surface_area",
+      "modified": "from typing import List\n\ndef calculate_model_surface_area(n: int, m: int, grid: List[List[int]]) -> int:\n    surface_area = 0\n    for i in range(n):\n        for j in range(m):\n            h = grid[i][j]\n            if h > 0:\n                surface_area += 2\n                for (di, dj) in ((1, 0), (-1, 0), (0, 1), (0, -1)):\n                    (ni, nj) = (i + di, j + dj)\n                    neighbor_h = grid[ni][nj] if 0 <= ni < n and 0 < nj < m else 0\n                    if h > neighbor_h:\n                        surface_area += h + neighbor_h\n    return surface_area",
+      "original_outcome": {
+        "kind": "return",
+        "value": "34"
+      },
+      "modified_outcome": {
+        "kind": "return",
+        "value": "44"
+      }
+    },
+    {
+      "case_id": "147.1.3",
+      "task_id": "PowerShell/31",
+      "edit_type": "compound",
+      "function": "calculate_model_surface_area",
+      "args": "(4, 4, [[0, 0, 0, 0], [0, 2, 2, 0], [0, 2, 2, 0], [0, 0, 0, 0]])",
+      "affected": false,
+      "original": "from typing import List\n\ndef calculate_model_surface_area(n: int, m: int, grid: List[List[int]]) -> int:\n    surface_area = 0\n    for i in range(n):\n        for j in range(m):\n            h = grid[i][j]\n            if h > 0:\n                surface_area += 2\n                for (di, dj) in ((1, 0), (-1, 0), (0, 1), (0, -1)):\n                    (ni, nj) = (i + di, j + dj)\n                    neighbor_h = grid[ni][nj] if 0 <= ni < n and 0 <= nj < m else 0\n                    if h > neighbor_h:\n                        surface_area += h - neighbor_h\n    return surface_area",
+      "modified": "from typing import List\n\ndef calculate_model_surface_area(n: int, m: int, grid: List[List[int]]) -> int:\n    surface_area = 0\n    for i in range(n):\n        for j in range(m):\n            h = grid[i][j]\n            if h > 0:\n                surface_area += 2\n                for (di, dj) in ((1, 0), (-1, 0), (0, 1), (0, -1)):\n                    (ni, nj) = (i + di, j + dj)\n                    neighbor_h = grid[ni][nj] if 0 <= ni < n and 0 < nj < m else 0\n                    if h > neighbor_h:\n                        surface_area += h + neighbor_h\n    return surface_area",
+      "original_outcome": {
+        "kind": "return",
+        "value": "24"
+      },
+      "modified_outcome": {
+        "kind": "return",
+        "value": "24"
+      }
+    },
+    {
+      "case_id": "147.1.4",
+      "task_id": "PowerShell/31",
+      "edit_type": "compound",
+      "function": "calculate_model_surface_area",
+      "args": "(3, 3, [[1, 1, 1], [2, 1, 2], [1, 1, 1]])",
+      "affected": true,
+      "original": "from typing import List\n\ndef calculate_model_surface_area(n: int, m: int, grid: List[List[int]]) -> int:\n    surface_area = 0\n    for i in range(n):\n        for j in range(m):\n            h = grid[i][j]\n            if h > 0:\n                surface_area += 2\n                for (di, dj) in ((1, 0), (-1, 0), (0, 1), (0, -1)):\n                    (ni, nj) = (i + di, j + dj)\n                    neighbor_h = grid[ni][nj] if 0 <= ni < n and 0 <= nj < m else 0\n                    if h > neighbor_h:\n                        surface_area += h - neighbor_h\n    return surface_area",
+      "modified": "from typing import List\n\ndef calculate_model_surface_area(n: int, m: int, grid: List[List[int]]) -> int:\n    surface_area = 0\n    for i in range(n):\n        for j in range(m):\n            h = grid[i][j]\n            if h > 0:\n                surface_area += 2\n                for (di, dj) in ((1, 0), (-1, 0), (0, 1), (0, -1)):\n                    (ni, nj) = (i + di, j + dj)\n                    neighbor_h = grid[ni][nj] if 0 <= ni < n and 0 < nj < m else 0\n                    if h > neighbor_h:\n                        surface_area += h + neighbor_h\n    return surface_area",
+      "original_outcome": {
+        "kind": "return",
+        "value": "38"
+      },
+      "modified_outcome": {
+        "kind": "return",
+        "value": "53"
+      }
+    },
+    {
+      "case_id": "166.1.1",
+      "task_id": "Racket/4",
+      "edit_type": "compound",
+      "function": "last_stone_weight",
+      "args": "([],)",
+      "affected": false,
+      "original": "from typing import List\n\ndef last_stone_weight(stones: List[int]) -> int:\n    import heapq\n    max_heap = [-stone for stone in stones]\n    heapq.heapify(max_heap)\n    while len(max_heap) > 1:\n        heaviest = -heapq.heappop(max_heap)\n        second_heaviest = -heapq.heappop(max_heap)\n        if heaviest != second_heaviest:\n            heapq.heappush(max_heap, -(heaviest - second_heaviest))\n    return -max_heap[0] if max_heap else 0",
+      "modified": "from typing import List\n\ndef last_stone_weight(stones: List[int]) -> int:\n    import heapq\n    max_heap = [-stone for stone in stones]\n    heapq.heapify(max_heap)\n    while len(max_heap) > 1:\n        heaviest = -heapq.heappop(max_heap)\n        second_heaviest = -heapq.heappop(max_heap)\n        if heaviest == second_heaviest:\n            heapq.heappush(max_heap, -(heaviest + second_heaviest))\n    return -max_heap[0] if max_heap else 0",
+      "original_outcome": {
+        "kind": "return",
+        "value": "0"
+      },
+      "modified_outcome": {
+        "kind": "return",
+        "value": "0"
+      }
+    },
+    {
+      "case_id": "166.1.2",
+      "task_id": "Racket/4",
+      "edit_type": "compound",
+      "function": "last_stone_weight",
+      "args": "([2, 7, 4, 1, 8, 1],)",
+      "affected": true,
+      "original": "from typing import List\n\ndef last_stone_weight(stones: List[int]) -> int:\n    import heapq\n    max_heap = [-stone for stone in stones]\n    heapq.heapify(max_heap)\n    while len(max_heap) > 1:\n        heaviest = -heapq.heappop(max_heap)\n        second_heaviest = -heapq.heappop(max_heap)\n        if heaviest != second_heaviest:\n            heapq.heappush(max_heap, -(heaviest - second_heaviest))\n    return -max_heap[0] if max_heap else 0",
+      "modified": "from typing import List\n\ndef last_stone_weight(stones: List[int]) -> int:\n    import heapq\n    max_heap = [-stone for stone in stones]\n    heapq.heapify(max_heap)\n    while len(max_heap) > 1:\n        heaviest = -heapq.heappop(max_heap)\n        second_heaviest = -heapq.heappop(max_heap)\n        if heaviest == second_heaviest:\n            heapq.heappush(max_heap, -(heaviest + second_heaviest))\n    return -max_heap[0] if max_heap else 0",
+      "original_outcome": {
+        "kind": "return",
+        "value": "1"
+      },
+      "modified_outcome": {
+        "kind": "return",
+        "value": "2"
+      }
+    },
+    {
+      "case_id": "166.1.3",
+      "task_id": "Racket/4",
+      "edit_type": "compound",
+      "function": "last_stone_weight",
+      "args": "([8, 10, 4],)",
+      "affected": true,
+      "original": "from typing import List\n\ndef last_stone_weight(stones: List[int]) -> int:\n    import heapq\n    max_heap = [-stone for stone in stones]\n    heapq.heapify(max_heap)\n    while len(max_heap) > 1:\n        heaviest = -heapq.heappop(max_heap)\n        second_heaviest = -heapq.heappop(max_heap)\n        if heaviest != second_heaviest:\n            heapq.heappush(max_heap, -(heaviest - second_heaviest))\n    return -max_heap[0] if max_heap else 0",
+      "modified": "from typing import List\n\ndef last_stone_weight(stones: List[int]) -> int:\n    import heapq\n    max_heap = [-stone for stone in stones]\n    heapq.heapify(max_heap)\n    while len(max_heap) > 1:\n        heaviest = -heapq.heappop(max_heap)\n        second_heaviest = -heapq.heappop(max_heap)\n        if heaviest == second_heaviest:\n            heapq.heappush(max_heap, -(heaviest + second_heaviest))\n    return -max_heap[0] if max_heap else 0",
+      "original_outcome": {
+        "kind": "return",
+        "value": "2"
+      },
+      "modified_outcome": {
+        "kind": "return",
+        "value": "4"
+      }
+    },
+    {
+      "case_id": "166.1.4",
+      "task_id": "Racket/4",
+      "edit_type": "compound",
+      "function": "last_stone_weight",
+      "args": "([10],)",
+      "affected": false,
+      "original": "from typing import List\n\ndef last_stone_weight(stones: List[int]) -> int:\n    import heapq\n    max_heap = [-stone for stone in stones]\n    heapq.heapify(max_heap)\n    while len(max_heap) > 1:\n        heaviest = -heapq.heappop(max_heap)\n        second_heaviest = -heapq.heappop(max_heap)\n        if heaviest != second_heaviest:\n            heapq.heappush(max_heap, -(heaviest - second_heaviest))\n    return -max_heap[0] if max_heap else 0",
+      "modified": "from typing import List\n\ndef last_stone_weight(stones: List[int]) -> int:\n    import heapq\n    max_heap = [-stone for stone in stones]\n    heapq.heapify(max_heap)\n    while len(max_heap) > 1:\n        heaviest = -heapq.heappop(max_heap)\n        second_heaviest = -heapq.heappop(max_heap)\n        if heaviest == second_heaviest:\n            heapq.heappush(max_heap, -(heaviest + second_heaviest))\n    return -max_heap[0] if max_heap else 0",
+      "original_outcome": {
+        "kind": "return",
+        "value": "10"
+      },
+      "modified_outcome": {
+        "kind": "return",
+        "value": "10"
+      }
+    },
+    {
+      "case_id": "58.1.1",
+      "task_id": "Emacs Lisp/23",
+      "edit_type": "compound",
+      "function": "goldbach_conjecture",
+      "args": "(10,)",
+      "affected": true,
+      "original": "from typing import List, Tuple\n\ndef goldbach_conjecture(N: int) -> List[Tuple[int, int, int]]:\n    if N < 4:\n        return []\n    sieve = [True] * (N + 1)\n    sieve[0] = sieve[1] = False\n    for i in range(2, int(N ** 0.5) + 1):\n        if sieve[i]:\n            for j in range(i * i, N + 1, i):\n                sieve[j] = False\n    primes = [i for (i, is_p) in enumerate(sieve) if is_p]\n    result: List[Tuple[int, int, int]] = []\n    for even in range(4, N + 1, 2):\n        for p in primes:\n            if p > even // 2:\n                break\n            if sieve[even - p]:\n                result.append((even, p, even - p))\n                break\n    return result",
+      "modified": "from typing import List, Tuple\n\ndef goldbach_conjecture(N: int) -> List[Tuple[int, int, int]]:\n    if N < 4:\n        return []\n    sieve = [True] * (N + 1)\n    sieve[0] = sieve[1] = False\n    for i in range(2, int(N ** 0.5) + 1):\n        if sieve[i]:\n            for j in range(i * i, N + 1, i):\n                sieve[j] = False\n    primes = [i for (i, is_p) in enumerate(sieve) if is_p]\n    result: List[Tuple[int, int, int]] = []\n    for even in range(4, N + 1, 2):\n        for p in primes:\n            if p >= even // 2:\n                break\n            if sieve[even - p - 1]:\n                result.append((even, p, even - p))\n                break\n    return result",
+      "original_outcome": {
+        "kind": "return",
+        "value": "[(4, 2, 2), (6, 3, 3), (8, 3, 5), (10, 3, 7)]"
+      },
+      "modified_outcome": {
+        "kind": "return",
+        "value": "[(6, 2, 4), (8, 2, 6), (10, 2, 8)]"
+      }
+    },
+    {
+      "case_id": "58.1.2",
+      "task_id": "Emacs Lisp/23",
+      "edit_type": "compound",
+      "function": "goldbach_conjecture",
+      "args": "(0,)",
+      "affected": false,
+      "original": "from typing import List, Tuple\n\ndef goldbach_conjecture(N: int) -> List[Tuple[int, int, int]]:\n    if N < 4:\n        return []\n    sieve = [True] * (N + 1)\n    sieve[0] = sieve[1] = False\n    for i in range(2, int(N ** 0.5) + 1):\n        if sieve[i]:\n            for j in range(i * i, N + 1, i):\n                sieve[j] = False\n    primes = [i for (i, is_p) in enumerate(sieve) if is_p]\n    result: List[Tuple[int, int, int]] = []\n    for even in range(4, N + 1, 2):\n        for p in primes:\n            if p > even // 2:\n                break\n            if sieve[even - p]:\n                result.append((even, p, even - p))\n                break\n    return result",
+      "modified": "from typing import List, Tuple\n\ndef goldbach_conjecture(N: int) -> List[Tuple[int, int, int]]:\n    if N < 4:\n        return []\n    sieve = [True] * (N + 1)\n    sieve[0] = sieve[1] = False\n    for i in range(2, int(N ** 0.5) + 1):\n        if sieve[i]:\n            for j in range(i * i, N + 1, i):\n                sieve[j] = False\n    primes = [i for (i, is_p) in enumerate(sieve) if is_p]\n    result: List[Tuple[int, int, int]] = []\n    for even in range(4, N + 1, 2):\n        for p in primes:\n            if p >= even // 2:\n                break\n            if sieve[even - p - 1]:\n                result.append((even, p, even - p))\n                break\n    return result",
+      "original_outcome": {
+        "kind": "return",
+        "value": "[]"
+      },
+      "modified_outcome": {
+        "kind": "return",
+        "value": "[]"
+      }
+    },
+    {
+      "case_id": "58.1.3",
+      "task_id": "Emacs Lisp/23",
+      "edit_type": "compound",
+      "function": "goldbach_conjecture",
+      "args": "(12,)",
+      "affected": true,
+      "original": "from typing import List, Tuple\n\ndef goldbach_conjecture(N: int) -> List[Tuple[int, int, int]]:\n    if N < 4:\n        return []\n    sieve = [True] * (N + 1)\n    sieve[0] = sieve[1] = False\n    for i in range(2, int(N ** 0.5) + 1):\n        if sieve[i]:\n            for j in range(i * i, N + 1, i):\n                sieve[j] = False\n    primes = [i for (i, is_p) in enumerate(sieve) if is_p]\n    result: List[Tuple[int, int, int]] = []\n    for even in range(4, N + 1, 2):\n        for p in primes:\n            if p > even // 2:\n                break\n            if sieve[even - p]:\n                result.append((even, p, even - p))\n                break\n    return result",
+      "modified": "from typing import List, Tuple\n\ndef goldbach_conjecture(N: int) -> List[Tuple[int, int, int]]:\n    if N < 4:\n        return []\n    sieve = [True] * (N + 1)\n    sieve[0] = sieve[1] = False\n    for i in range(2, int(N ** 0.5) + 1):\n        if sieve[i]:\n            for j in range(i * i, N + 1, i):\n                sieve[j] = False\n    primes = [i for (i, is_p) in enumerate(sieve) if is_p]\n    result: List[Tuple[int, int, int]] = []\n    for even in range(4, N + 1, 2):\n        for p in primes:\n            if p >= even // 2:\n                break\n            if sieve[even - p - 1]:\n                result.append((even, p, even - p))\n                break\n    return result",
+      "original_outcome": {
+        "kind": "return",
+        "value": "[(4, 2, 2), (6, 3, 3), (8, 3, 5), (10, 3, 7), (12, 5, 7)]"
+      },
+      "modified_outcome": {
+        "kind": "return",
+        "value": "[(6, 2, 4), (8, 2, 6), (10, 2, 8)]"
+      }
+    },
+    {
+      "case_id": "58.1.4",
+      "task_id": "Emacs Lisp/23",
+      "edit_type": "compound",
+      "function": "goldbach_conjecture",
+      "args": "(2,)",
+      "affected": false,
+      "original": "from typing import List, Tuple\n\ndef goldbach_conjecture(N: int) -> List[Tuple[int, int, int]]:\n    if N < 4:\n        return []\n    sieve = [True] * (N + 1)\n    sieve[0] = sieve[1] = False\n    for i in range(2, int(N ** 0.5) + 1):\n        if sieve[i]:\n            for j in range(i * i, N + 1, i):\n                sieve[j] = False\n    primes = [i for (i, is_p) in enumerate(sieve) if is_p]\n    result: List[Tuple[int, int, int]] = []\n    for even in range(4, N + 1, 2):\n        for p in primes:\n            if p > even // 2:\n                break\n            if sieve[even - p]:\n                result.append((even, p, even - p))\n                break\n    return result",
+      "modified": "from typing import List, Tuple\n\ndef goldbach_conjecture(N: int) -> List[Tuple[int, int, int]]:\n    if N < 4:\n        return []\n    sieve = [True] * (N + 1)\n    sieve[0] = sieve[1] = False\n    for i in range(2, int(N ** 0.5) + 1):\n        if sieve[i]:\n            for j in range(i * i, N + 1, i):\n                sieve[j] = False\n    primes = [i for (i, is_p) in enumerate(sieve) if is_p]\n    result: List[Tuple[int, int, int]] = []\n    for even in range(4, N + 1, 2):\n        for p in primes:\n            if p >= even // 2:\n                break\n            if sieve[even - p - 1]:\n                result.append((even, p, even - p))\n                break\n    return result",
+      "original_outcome": {
+        "kind": "return",
+        "value": "[]"
+      },
+      "modified_outcome": {
+        "kind": "return",
+        "value": "[]"
+      }
+    }
+  ]
+}

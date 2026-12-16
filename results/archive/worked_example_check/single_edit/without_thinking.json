@@ -1,0 +1,317 @@
+{
+  "config": {
+    "dataset_sha256": "d3d7bf06d5eb508c9df856fbc657696ec3b4bb844d562ec9be12d2444d1dbe2e",
+    "runner_sha256": "d23751b2b03030835502eb3ebf6d9761055375ecd701c702d329ab9bfd1b1fbf",
+    "model": "qwen3.5:9b",
+    "model_digest": "d63f830f28d515fefea546f213fca7a75e9dd5176ef51a6deabc952d1c99a911",
+    "ollama_version": "0.40.16",
+    "options": {
+      "temperature": 0,
+      "seed": 42,
+      "num_ctx": 8192,
+      "num_predict": 2048
+    },
+    "think": false,
+    "variant": "92.1"
+  },
+  "cases": [
+    {
+      "case_id": "92.1.1",
+      "task_id": "Haskell/35",
+      "edit_type": "comparison",
+      "affected": false,
+      "predictions": {
+        "direct": {
+          "affected": true,
+          "calls": [
+            {
+              "response": "{\"affected\": true}",
+              "thinking_present": false,
+              "stop_reason": "stop",
+              "prompt_tokens": 425,
+              "output_tokens": 5,
+              "duration_seconds": 0.177645042
+            }
+          ]
+        },
+        "marked": {
+          "affected": true,
+          "calls": [
+            {
+              "response": "{\"affected\": true}",
+              "thinking_present": false,
+              "stop_reason": "stop",
+              "prompt_tokens": 519,
+              "output_tokens": 5,
+              "duration_seconds": 1.309767958
+            }
+          ]
+        },
+        "predict_outputs": {
+          "affected": false,
+          "calls": [
+            {
+              "response": "{\"kind\": \"return\", \"value\": 28}",
+              "thinking_present": false,
+              "stop_reason": "stop",
+              "prompt_tokens": 344,
+              "output_tokens": 13,
+              "duration_seconds": 0.978783625
+            },
+            {
+              "response": "{\"kind\": \"return\", \"value\": 28}",
+              "thinking_present": false,
+              "stop_reason": "stop",
+              "prompt_tokens": 344,
+              "output_tokens": 13,
+              "duration_seconds": 1.001095
+            }
+          ]
+        }
+      }
+    },
+    {
+      "case_id": "92.1.2",
+      "task_id": "Haskell/35",
+      "edit_type": "comparison",
+      "affected": true,
+      "predictions": {
+        "direct": {
+          "affected": true,
+          "calls": [
+            {
+              "response": "{\"affected\": true}",
+              "thinking_present": false,
+              "stop_reason": "stop",
+              "prompt_tokens": 425,
+              "output_tokens": 5,
+              "duration_seconds": 1.129570875
+            }
+          ]
+        },
+        "marked": {
+          "affected": true,
+          "calls": [
+            {
+              "response": "{\"affected\": true}",
+              "thinking_present": false,
+              "stop_reason": "stop",
+              "prompt_tokens": 519,
+              "output_tokens": 5,
+              "duration_seconds": 0.493379708
+            }
+          ]
+        },
+        "predict_outputs": {
+          "affected": false,
+          "calls": [
+            {
+              "response": "{\"kind\": \"return\", \"value\": 29}",
+              "thinking_present": false,
+              "stop_reason": "stop",
+              "prompt_tokens": 344,
+              "output_tokens": 13,
+              "duration_seconds": 0.824607917
+            },
+            {
+              "response": "{\"kind\": \"return\", \"value\": 29}",
+              "thinking_present": false,
+              "stop_reason": "stop",
+              "prompt_tokens": 344,
+              "output_tokens": 13,
+              "duration_seconds": 0.83975825
+            }
+          ]
+        }
+      }
+    },
+    {
+      "case_id": "92.1.3",
+      "task_id": "Haskell/35",
+      "edit_type": "comparison",
+      "affected": false,
+      "predictions": {
+        "direct": {
+          "affected": false,
+          "calls": [
+            {
+              "response": "{\"affected\": false}",
+              "thinking_present": false,
+              "stop_reason": "stop",
+              "prompt_tokens": 426,
+              "output_tokens": 5,
+              "duration_seconds": 0.247553583
+            }
+          ]
+        },
+        "marked": {
+          "affected": false,
+          "calls": [
+            {
+              "response": "{\"affected\": false}",
+              "thinking_present": false,
+              "stop_reason": "stop",
+              "prompt_tokens": 520,
+              "output_tokens": 5,
+              "duration_seconds": 0.428313125
+            }
+          ]
+        },
+        "predict_outputs": {
+          "affected": false,
+          "calls": [
+            {
+              "response": "{\"kind\": \"return\", \"value\": 31}",
+              "thinking_present": false,
+              "stop_reason": "stop",
+              "prompt_tokens": 345,
+              "output_tokens": 13,
+              "duration_seconds": 0.572630208
+            },
+            {
+              "response": "{\"kind\": \"return\", \"value\": 31}",
+              "thinking_present": false,
+              "stop_reason": "stop",
+              "prompt_tokens": 345,
+              "output_tokens": 13,
+              "duration_seconds": 0.733724625
+            }
+          ]
+        }
+      }
+    },
+    {
+      "case_id": "92.1.4",
+      "task_id": "Haskell/35",
+      "edit_type": "comparison",
+      "affected": true,
+      "predictions": {
+        "direct": {
+          "affected": true,
+          "calls": [
+            {
+              "response": "{\"affected\": true}",
+              "thinking_present": false,
+              "stop_reason": "stop",
+              "prompt_tokens": 425,
+              "output_tokens": 5,
+              "duration_seconds": 1.106950459
+            }
+          ]
+        },
+        "marked": {
+          "affected": true,
+          "calls": [
+            {
+              "response": "{\"affected\": true}",
+              "thinking_present": false,
+              "stop_reason": "stop",
+              "prompt_tokens": 519,
+              "output_tokens": 5,
+              "duration_seconds": 0.540571
+            }
+          ]
+        },
+        "predict_outputs": {
+          "affected": false,
+          "calls": [
+            {
+              "response": "{\"kind\": \"return\", \"value\": 28}",
+              "thinking_present": false,
+              "stop_reason": "stop",
+              "prompt_tokens": 344,
+              "output_tokens": 13,
+              "duration_seconds": 0.900860083
+            },
+            {
+              "response": "{\"kind\": \"return\", \"value\": 28}",
+              "thinking_present": false,
+              "stop_reason": "stop",
+              "prompt_tokens": 344,
+              "output_tokens": 13,
+              "duration_seconds": 0.821973333
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "overall": {
+    "direct": {
+      "cases": 4,
+      "correct": 3,
+      "balanced_accuracy": 0.75,
+      "f1": 0.8,
+      "missed_change_rate": 0.0,
+      "false_alarm_rate": 0.5,
+      "invalid_responses": 0,
+      "model_calls": 4,
+      "prompt_tokens": 1701,
+      "output_tokens": 20
+    },
+    "marked": {
+      "cases": 4,
+      "correct": 3,
+      "balanced_accuracy": 0.75,
+      "f1": 0.8,
+      "missed_change_rate": 0.0,
+      "false_alarm_rate": 0.5,
+      "invalid_responses": 0,
+      "model_calls": 4,
+      "prompt_tokens": 2077,
+      "output_tokens": 20
+    },
+    "predict_outputs": {
+      "cases": 4,
+      "correct": 2,
+      "balanced_accuracy": 0.5,
+      "f1": 0.0,
+      "missed_change_rate": 1.0,
+      "false_alarm_rate": 0.0,
+      "invalid_responses": 0,
+      "model_calls": 8,
+      "prompt_tokens": 2754,
+      "output_tokens": 104
+    }
+  },
+  "by_edit_type": {
+    "comparison": {
+      "direct": {
+        "cases": 4,
+        "correct": 3,
+        "balanced_accuracy": 0.75,
+        "f1": 0.8,
+        "missed_change_rate": 0.0,
+        "false_alarm_rate": 0.5,
+        "invalid_responses": 0,
+        "model_calls": 4,
+        "prompt_tokens": 1701,
+        "output_tokens": 20
+      },
+      "marked": {
+        "cases": 4,
+        "correct": 3,
+        "balanced_accuracy": 0.75,
+        "f1": 0.8,
+        "missed_change_rate": 0.0,
+        "false_alarm_rate": 0.5,
+        "invalid_responses": 0,
+        "model_calls": 4,
+        "prompt_tokens": 2077,
+        "output_tokens": 20
+      },
+      "predict_outputs": {
+        "cases": 4,
+        "correct": 2,
+        "balanced_accuracy": 0.5,
+        "f1": 0.0,
+        "missed_change_rate": 1.0,
+        "false_alarm_rate": 0.0,
+        "invalid_responses": 0,
+        "model_calls": 8,
+        "prompt_tokens": 2754,
+        "output_tokens": 104
+      }
+    }
+  }
+}
